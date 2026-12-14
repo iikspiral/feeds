@@ -29,6 +29,6 @@ jobs:
         run: |
           git config user.name "feeds-bot"
           git config user.email "iikspiral@users.noreply.github.com"
-          git add feeds/modelscope-papers.xml
-          git diff --cached --quiet || git commit -m "update modelscope papers feed"
+          git add feeds/
+          git diff --cached --quiet || git commit -m "update feeds (modelscope papers + github trending)"
           git push

@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>ModelScope Papers</title>
+    <link>https://modelscope.cn/papers</link>
+    <description>魔搭社区论文雷达（自建，每 2 小时更新）</description>
+    <lastBuildDate>Mon, 14 Dec 2026 06:51:31 +0000</lastBuildDate>
+    <item>
+      <title>Qwen-Image-2.1: A General, Fast, and Strong Open Image Generation Foundation Model｜Qwen-Image-2.1：一个通用、快速且强大的开放图像生成基础模型</title>
+      <link>https://modelscope.cn/papers/2612.18943</link>
+      <guid isPermaLink="false">modelscope-2612.18943</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+      <description>⭐4.7 影响力480 | 计算机视觉、图像生成、图像编辑、扩散模型、多模态
+Qwen-Image-2.1 是由 Qwen-Image Team 提出的开放图像生成基础模型，旨在统一文本到图像生成、单图与多图编辑以及透明图像生成。该模型采用潜在对齐的 RGB 与 RGBA VAE、解耦的 RGB–RGBA 后训练流程（包含光栅中心强化学习与透明度感知持续训练），并通过策略蒸馏将多种能力整合至单一模型。架构上引入混合粒度因果注意力机制，使文本与图像 token 分别使用不同粒度的因果掩码，结合时间步不变条件前缀与 KV 缓存复用，大幅降低推理延迟。在 LMArena 基准中，Qwen-Image-2.1 在开源模型的文本到图像生成和单图编辑排名中均位列第一。</description>
+    </item>
+    <item>
+      <title>Action-Conditioned Video World Model as a Generalist Robotic Data Platform｜动作条件视频世界模型作为通用机器人数据平台</title>
+      <link>https://modelscope.cn/papers/2612.18985</link>
+      <guid isPermaLink="false">modelscope-2612.18985</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+      <description>⭐4.5 影响力430 | 计算机视觉、机器人学习、视频生成、世界模型、具身智能
+本文提出了 Echo-RoboWorld，一个基于动作条件视频世界模型的通用机器人数据平台。该平台将 MiniMax H3 视频生成模型适配于机器人头部相机视角，通过场景文本描述和同步的双臂末端执行器（EEF）轨迹来条件化生成未来视频。生成的视频被打包为经过审计的“H-packs”，包含完整视频片段、原始指令动作及来源溯源信息。研究还引入了 ERWBench 基准用于评估运动一致性，并通过 Mixture-H 数据集扩展和 RoboTwin 微调实验验证了生成数据在策略训练中的有效性。</description>
+    </item>
+    <item>
+      <title>Lento 1.0: Unlocking Real-time Generalist Robot-Use Agents via Minimal-Complete Interfaces｜Lento 1.0：通过最小完备接口实现实时通用机器人使用智能体</title>
+      <link>https://modelscope.cn/papers/2612.18627</link>
+      <guid isPermaLink="false">modelscope-2612.18627</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+      <description>⭐4.7 影响力450 | 机器人学、具身智能、视觉语言模型、智能体系统、强化学习与控制
+本文提出了 Lento 1.0，一个基于 Qwen3.8-27B 视觉语言模型（VLM）的开源实时通用机器人使用智能体（RUA）。研究定义了“最小完备智能体-机器人接口”（Min ARI），揭示了接口表达能力与学习方差之间的倒U型权衡关系。Lento 1.0 在纯仿真环境中通过约6.6k条闭环轨迹进行无思维链（CoT-free）的监督微调，将语义空间定位、3D相对运动和闭环自纠错三大核心能力内化到策略中。配合提出的 RUAInfer 推理服务系统，实现了多模型云端加速与云边协同，在物理机器人上达到亚秒级端到端延迟。实验表明，Lento 在8个仿真基准、6个通用多模态基准和3种物理机器人上均超越了现有开源 RUA，并接近闭源 GPT-6 Astra 的性能，同时保留了预训练的多模态世界知识。</description>
+    </item>
+    <item>
+      <title>Practice to Recover, Learn to Practice: Recursive Self-Improvement of Assembly Recovery through Real-to-Sim Practice｜实践以恢复，学习以实践：通过真实到仿真实践实现装配恢复的递归自我改进</title>
+      <link>https://modelscope.cn/papers/2612.18043</link>
+      <guid isPermaLink="false">modelscope-2612.18043</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+      <description>⭐4.5 影响力430 | 机器人学、人工智能、装配操作、仿真到真实迁移、强化学习
+本文提出了RePract，一个用于机器人装配恢复自我改进的真实-仿真-真实（real-to-sim-to-real）框架。该框架将恢复技能学习与自适应实践生成相结合，形成“实践以恢复，学习以实践”的闭环。系统从冻结的标称装配程序出发，利用激光轮廓仪检测物理部署中的几何偏差并收集失败记录，据此筛选能复现观测失败类别的仿真模型，在选定的仿真环境中生成恢复状态。独立的编码智能体迭代优化候选恢复程序，并通过保留的仿真状态进行验证选择。同时，实践生成器根据仿真中的恢复增益和部署失败的减少情况持续更新，从而不断提升机器人在精密装配任务中的接触失败恢复能力。</description>
+    </item>
+    <item>
+      <title>Can We Linearize Transformers without Training? An Analysis of Random Feature Approximation for Attention Maps｜无需训练即可线性化 Transformer？注意力映射的随机特征近似分析</title>
+      <link>https://modelscope.cn/papers/2612.18631</link>
+      <guid isPermaLink="false">modelscope-2612.18631</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+      <description>⭐4.4 影响力400 | 机器学习、自然语言处理、注意力机制、Transformer架构、理论分析
+本文从理论上分析了使用随机特征（RF）对因果 softmax 注意力进行免训练线性化的根本局限性。作者证明了对于任何无偏 RF 构造，其最坏情况下的均方误差（MSE）随输入范数界的平方呈指数级增长，且在预训练大语言模型（如 Qwen3-4B、Qwen3-8B、Qwen3-14B）中常见的注意力结构下同样存在指数级下界。实验表明，仅恢复少量具有最大近似误差的查询-键对的精确计算，即可将下游任务准确率恢复至基线水平，为免训练线性化提供了可行的混合解码思路。</description>
+    </item>
+    <item>
+      <title>MolParser-2-Evolving: A Self-Evolving OCSR System without Human Annotation｜MolParser-2-Evolving：一种无需人工标注的自进化OCSR系统</title>
+      <link>https://modelscope.cn/papers/2612.18167</link>
+      <guid isPermaLink="false">modelscope-2612.18167</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+      <description>⭐4.6 影响力430 | 人工智能、计算机视觉、光学化学结构识别、科学文献分析、分子信息学
+本文提出了MolParser-2-Evolving（MolParser-2-Evo），一个推理驱动的自进化光学化学结构识别（OCSR）框架，在运行过程中无需逐样本的人工标注。该系统通过三个耦合的进化循环——表示进化、数据与模型进化以及审计进化——联合推进了化学分子表示、训练数据和识别能力的发展。MolParser-2-Evo采用双异构识别器架构，结合基于多模态大语言模型（MLLM）的MolParser OCSR Auditor进行多阶段验证，并引入了扩展的E-SMILES 2.0表示法以支持复杂的立体化学和Markush结构。实验表明，该方法在多个基准测试上达到了最先进的准确率，且完全摆脱了对人工标注数据的依赖。</description>
+    </item>
+    <item>
+      <title>WaveRL: Reinforcement Learning for Expressive Speech Distillation in Large Audio Language Models｜WaveRL：面向大型音频语言模型表现力语音蒸馏的强化学习</title>
+      <link>https://modelscope.cn/papers/2612.18324</link>
+      <guid isPermaLink="false">modelscope-2612.18324</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+      <description>⭐4.5 影响力430 | 语音处理、强化学习、语音合成、大型音频语言模型、知识蒸馏
+本文提出 WaveRL，一种基于强化学习的语音蒸馏框架，旨在将专业 TTS 模型的表现力语音生成能力迁移至大型音频语言模型（LALM）。WaveRL 以波形作为通用接口，无需共享语音词表或显式 token 对齐。具体而言，学生模型生成的语音被解码为波形后由冻结的 TTS 教师重新编码，教师计算条件对数似然作为声学奖励，并结合语义奖励与语音质量约束，通过 GRPO 算法优化学生策略。实验在 Fun-Audio-Chat-8B 和 StepAudio2-mini 上验证了该方法在提升语音表现力的同时保留了通用交互能力。</description>
+    </item>
+    <item>
+      <title>Benchmarking and Improving Robot Policies under Timing Shifts of Uncontrolled Partners｜在非受控伙伴时序偏移下对机器人策略的基准测试与改进</title>
+      <link>https://modelscope.cn/papers/2612.17541</link>
+      <guid isPermaLink="false">modelscope-2612.17541</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+      <description>⭐4.5 影响力430 | 机器人学、人工智能、双臂操作、模仿学习、基准测试
+本文提出了CollaParte基准，用于评估双臂机器人在非受控伙伴发生暂停或变速等时序偏移时的策略鲁棒性。研究发现，基于动作分块（action chunking）的策略存在“动作泄漏”问题，导致机器人在等待期间提前执行后续动作而失败。为此，作者提出了Fermata方法，包含Fermata-hold、Fermata-mask和Fermata-gate三种修复策略，在仿真和真实物理双臂YAM机器人上均显著提升了策略在长暂停条件下的成功率。</description>
+    </item>
+    <item>
+      <title>A Comprehensive Evaluation Framework for Conversational Home Energy Management Systems｜面向对话式家庭能源管理系统的综合评估框架</title>
+      <link>https://modelscope.cn/papers/2610.00073</link>
+      <guid isPermaLink="false">modelscope-2610.00073</guid>
+      <pubDate>Fri, 04 Sep 2026 00:00:00 +0000</pubDate>
+      <description>⭐4.3 影响力400 | 人机交互、智能家居、自然语言处理、能源管理、评估框架
+本文提出了一种基于目标-问题-度量（GQM）方法论的综合评估框架，用于系统性地评估集成大语言模型（LLM）的对话式家庭能源管理系统（HEMS）。该框架包含23项指标，涵盖任务性能、事实准确性、交互质量、控制能力和系统效率五个维度。研究采用LLM-as-judge自动化评分管线，并通过三名人类编码员进行校准验证，在970段多轮对话上对比了四种HEMS配置（包括多智能体架构HEMA），证明了该框架能够有效区分不同架构的性能差异并捕捉传统基准无法发现的故障模式。</description>
+    </item>
+    <item>
+      <title>Agentic AI for Staged Three-Dimensional Finite-Element Tunnel Modelling｜面向分阶段三维有限元隧道建模的 Agentic AI</title>
+      <link>https://modelscope.cn/papers/2610.00056</link>
+      <guid isPermaLink="false">modelscope-2610.00056</guid>
+      <pubDate>Fri, 04 Sep 2026 00:00:00 +0000</pubDate>
+      <description>⭐4.6 影响力420 | 计算工程、岩土工程、隧道工程、AI智能体、有限元分析
+本文提出了一种基于大语言模型（LLM）的多智能体框架，通过 Model Context Protocol（MCP）服务器驱动 PLAXIS 3D 实现端到端的三维盾构隧道有限元建模自动化。系统包含编排、几何、计算和验证四个智能体，配备15个可检查、可消融的领域知识技能模块以及带溯源标记的规范输入阶段。在曼谷地层条件下的12个单隧道基准问题上，该系统以平均6.1分钟完成全部12个模型的构建（人工专家需24.6分钟），且所有模型均通过独立审计。消融实验表明，领域知识模块是可靠性的决定性因素，移除后成功率为零；而基础模型能力存在阈值效应。该研究揭示了 Agentic FE 自动化的可靠性瓶颈在于规范读取而非代码生成。</description>
+    </item>
+  </channel>
+</rss>

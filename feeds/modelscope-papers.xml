@@ -4,7 +4,15 @@
     <title>ModelScope Papers</title>
     <link>https://modelscope.cn/papers</link>
     <description>魔搭社区论文雷达（自建，每 2 小时更新）</description>
-    <lastBuildDate>Mon, 14 Dec 2026 06:52:20 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 08:13:17 +0000</lastBuildDate>
+    <item>
+      <title>CoWISE: Jointly Training LLM Agents and World Models to Express and Use World Information｜CoWISE：联合训练大语言模型智能体与世界模型以表达和利用世界信息</title>
+      <link>https://modelscope.cn/papers/2612.18226</link>
+      <guid isPermaLink="false">modelscope-2612.18226</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+      <description>⭐4.5 影响力430 | 自然语言处理、智能体、世界模型、强化学习、交互式决策
+本文提出CoWISE框架，在单一共享骨干网络中联合训练大语言模型（LLM）智能体与世界模型。与以往要求世界模型复现真实环境观测的方法不同，CoWISE通过冷启动阶段让模型学习多种文本和代码形式的预测，随后在联合强化学习（基于GRPO）中由智能体的任务结果来选择有用的预测形式。实验表明，仅使用7B和9B参数的骨干模型，CoWISE在ALFWorld、ScienceWorld、WebShop和HotpotQA四个基准上全面超越所有基线方法以及多个前沿API调用模型，且智能体能够内化世界模型的能力，在独立推理和噪声观测下均保持鲁棒性。</description>
+    </item>
     <item>
       <title>Qwen-Image-2.1: A General, Fast, and Strong Open Image Generation Foundation Model｜Qwen-Image-2.1：一个通用、快速且强大的开放图像生成基础模型</title>
       <link>https://modelscope.cn/papers/2612.18943</link>
@@ -62,28 +70,20 @@ Qwen-Image-2.1 是由 Qwen-Image Team 提出的开放图像生成基础模型，
 本文提出 WaveRL，一种基于强化学习的语音蒸馏框架，旨在将专业 TTS 模型的表现力语音生成能力迁移至大型音频语言模型（LALM）。WaveRL 以波形作为通用接口，无需共享语音词表或显式 token 对齐。具体而言，学生模型生成的语音被解码为波形后由冻结的 TTS 教师重新编码，教师计算条件对数似然作为声学奖励，并结合语义奖励与语音质量约束，通过 GRPO 算法优化学生策略。实验在 Fun-Audio-Chat-8B 和 StepAudio2-mini 上验证了该方法在提升语音表现力的同时保留了通用交互能力。</description>
     </item>
     <item>
+      <title>SwingState: Benchmarking How AI Forecasters Search, Revise and Commit to Decisions｜SwingState：基准测试AI预测智能体如何搜索、修正并做出决策</title>
+      <link>https://modelscope.cn/papers/2612.17741</link>
+      <guid isPermaLink="false">modelscope-2612.17741</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+      <description>⭐4.5 影响力430 | 人工智能、自然语言处理、机器学习、预测智能体、AI安全与对齐
+本文提出了SwingState，一个面向AI预测智能体的能力与安全基准。该基准通过纵向追踪七个前沿大语言模型在2026年美国中期选举506场竞选中的预测表现，评估智能体在“搜索”、“修正”和“承诺”三个阶段的决策行为。研究采用前瞻性数据收集与受控反事实回放框架，结合Polymarket预测市场价格作为基线，揭示了AI智能体在查询构建、过早停止搜索以及信念修正僵化等方面的系统性弱点，并发现将不同模型的搜索与阅读能力组合可超越单一模型的表现。</description>
+    </item>
+    <item>
       <title>Benchmarking and Improving Robot Policies under Timing Shifts of Uncontrolled Partners｜在非受控伙伴时序偏移下对机器人策略的基准测试与改进</title>
       <link>https://modelscope.cn/papers/2612.17541</link>
       <guid isPermaLink="false">modelscope-2612.17541</guid>
       <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
       <description>⭐4.5 影响力430 | 机器人学、人工智能、双臂操作、模仿学习、基准测试
 本文提出了CollaParte基准，用于评估双臂机器人在非受控伙伴发生暂停或变速等时序偏移时的策略鲁棒性。研究发现，基于动作分块（action chunking）的策略存在“动作泄漏”问题，导致机器人在等待期间提前执行后续动作而失败。为此，作者提出了Fermata方法，包含Fermata-hold、Fermata-mask和Fermata-gate三种修复策略，在仿真和真实物理双臂YAM机器人上均显著提升了策略在长暂停条件下的成功率。</description>
-    </item>
-    <item>
-      <title>A Comprehensive Evaluation Framework for Conversational Home Energy Management Systems｜面向对话式家庭能源管理系统的综合评估框架</title>
-      <link>https://modelscope.cn/papers/2610.00073</link>
-      <guid isPermaLink="false">modelscope-2610.00073</guid>
-      <pubDate>Fri, 04 Sep 2026 00:00:00 +0000</pubDate>
-      <description>⭐4.3 影响力400 | 人机交互、智能家居、自然语言处理、能源管理、评估框架
-本文提出了一种基于目标-问题-度量（GQM）方法论的综合评估框架，用于系统性地评估集成大语言模型（LLM）的对话式家庭能源管理系统（HEMS）。该框架包含23项指标，涵盖任务性能、事实准确性、交互质量、控制能力和系统效率五个维度。研究采用LLM-as-judge自动化评分管线，并通过三名人类编码员进行校准验证，在970段多轮对话上对比了四种HEMS配置（包括多智能体架构HEMA），证明了该框架能够有效区分不同架构的性能差异并捕捉传统基准无法发现的故障模式。</description>
-    </item>
-    <item>
-      <title>Agentic AI for Staged Three-Dimensional Finite-Element Tunnel Modelling｜面向分阶段三维有限元隧道建模的 Agentic AI</title>
-      <link>https://modelscope.cn/papers/2610.00056</link>
-      <guid isPermaLink="false">modelscope-2610.00056</guid>
-      <pubDate>Fri, 04 Sep 2026 00:00:00 +0000</pubDate>
-      <description>⭐4.6 影响力420 | 计算工程、岩土工程、隧道工程、AI智能体、有限元分析
-本文提出了一种基于大语言模型（LLM）的多智能体框架，通过 Model Context Protocol（MCP）服务器驱动 PLAXIS 3D 实现端到端的三维盾构隧道有限元建模自动化。系统包含编排、几何、计算和验证四个智能体，配备15个可检查、可消融的领域知识技能模块以及带溯源标记的规范输入阶段。在曼谷地层条件下的12个单隧道基准问题上，该系统以平均6.1分钟完成全部12个模型的构建（人工专家需24.6分钟），且所有模型均通过独立审计。消融实验表明，领域知识模块是可靠性的决定性因素，移除后成功率为零；而基础模型能力存在阈值效应。该研究揭示了 Agentic FE 自动化的可靠性瓶颈在于规范读取而非代码生成。</description>
     </item>
   </channel>
 </rss>

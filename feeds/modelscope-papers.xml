@@ -4,406 +4,406 @@
     <title>ModelScope Papers</title>
     <link>https://modelscope.cn/papers</link>
     <description>魔搭社区论文雷达（自建，每 2 小时更新）</description>
-    <lastBuildDate>Tue, 15 Dec 2026 05:23:47 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 02:29:30 +0000</lastBuildDate>
     <item>
-      <title>ListFold: Field-Agnostic Polynomial Commitment with Improved Mutual Correlated Agreement｜ListFold：具有改进互相关一致性的域无关多项式承诺方案</title>
-      <link>https://modelscope.cn/papers/2612.20259</link>
-      <guid isPermaLink="false">modelscope-2612.20259</guid>
-      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
-      <description>⭐4.7 影响力430 | 密码学、零知识证明、多项式承诺、纠错码、交互式预言机证明
-本文提出了 ListFold，一种面向可折叠线性码的域无关多项式承诺方案（PCS）与交互式预言机证明（IOPP）。其核心贡献在于通过三次域外（OOD）采样技术，将一般线性码的互相关一致性（MCA）从先前的 1.5-Johnson 半径提升至完整的 Johnson 半径，无需依赖评估域中的大乘法子群结构。理论分析证明了约束线性码的列表可解码性与 MCA 性质，并给出了完备性、可靠性与知识可靠性的严格证明。实验表明，在相同可折叠码上，ListFold 相比 Basefold 可将证明大小缩减至多 3.3 倍，验证速度提升最高 1.7 倍，查询次数从 255 次降至 83 次。</description>
+      <title>The Metacognitive Anatomy of Multi-Turn Failures in LLMs｜LLM 多轮对话失败的元认知解剖</title>
+      <link>https://modelscope.cn/papers/2612.22939</link>
+      <guid isPermaLink="false">modelscope-2612.22939</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <description>⭐4.6 影响力450 | 自然语言处理、大语言模型、元认知、多轮对话、可解释性
+本文首次系统研究了大型语言模型（LLMs）在多轮对话中的元认知能力及其与多轮失败模式之间的行为与内部表征关联。作者借鉴认知心理学范式，设计了涵盖前瞻性、并发性和回顾性三个阶段的八种元认知判断类型，在五个开源 LLM 和四个多轮任务基准上逐轮进行诱导与量化评估。结合线性探针、J-Lens、PCA 等可解释性方法，研究发现：LLMs 的言语化元认知判断普遍脆弱且领域特定；但模型内部隐藏状态中线性可解码出丰富的元认知对齐信息与失败模式信号（探针 AUROC 最高达 0.96），而言语化方向仅能解释约 6.8%–11.8% 的隐藏状态方差，揭示了内部监控与语言表达之间的瓶颈。此外，多轮失败模式的内部信号具有领域特异性，且言语化元认知信号的退化往往先于行为失败的发生。</description>
     </item>
     <item>
-      <title>Embedding Propagation Physics in Neural Operators for Multi-Source Sound Localization Across Microphone Arrays｜神经算子中嵌入传播物理用于跨麦克风阵列的多声源定位</title>
-      <link>https://modelscope.cn/papers/2612.20261</link>
-      <guid isPermaLink="false">modelscope-2612.20261</guid>
-      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
-      <description>⭐4.5 影响力400 | 机器学习、音频信号处理、声源定位、神经算子、波达方向估计
-本文提出了GKNO（Geometry-Kernel Neural Operator），一种将远场声波传播物理直接嵌入架构的神经算子模型，用于跨任意麦克风阵列几何的多声源到达方向（DOA）估计。GKNO通过无参数的导向核对每对麦克风的相位进行对齐，仅学习特征聚合过程，结合麦克风对间的注意力机制、方向条件帧加权以及方位圆上的傅里叶层，实现了阵列大小无关性、旋转等变性和任意角分辨率推理。在模拟混响场景和真实录音上，GKNO以0.91M参数量取得了最优性能，并能零样本泛化至未见过的阵列几何。</description>
+      <title>Don't Retrain, Re-Frame: Kinematic Re-Anchoring as a Geometric Interface for Spatial Generalization of Frozen VLAs｜无需重训，只需重构：运动学重锚定作为冻结VLA空间泛化的几何接口</title>
+      <link>https://modelscope.cn/papers/2612.22954</link>
+      <guid isPermaLink="false">modelscope-2612.22954</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <description>⭐4.5 影响力400 | 机器人学、计算机视觉、具身智能、视觉-语言-动作模型、空间泛化
+本文提出了一种无需训练、与模型无关的几何接口方法——测试时运动学重锚定（Kinematic Re-Anchoring），用于解决冻结的视觉-语言-动作（VLA）策略在物体偏离训练位置时失效的问题。该方法将空间泛化失败归因为坐标系框架错误而非技能缺失，通过高层规划器（System 2）每回合发送一次物体身份和空间偏移量，底层包装器（System 1）在不改变VLA权重的情况下，将状态和图像映射回训练坐标系，并通过机器人运动学将动作映射回来，同时根据搬运进度动态切换锚点。实验表明，仅需约5毫米精度的偏移信息即可恢复大部分演示技能，且每步计算开销低于1%。</description>
     </item>
     <item>
-      <title>Contract Topoi for Compositional Design｜用于组合设计的 Contract Topoi</title>
-      <link>https://modelscope.cn/papers/2612.20266</link>
-      <guid isPermaLink="false">modelscope-2612.20266</guid>
-      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
-      <description>⭐4.4 影响力400 | 范畴论、形式化验证、逻辑学、嵌入式与网络物理系统、组合系统设计
-本文提出将假设-保证（assume-guarantee）契约的代数理论推广至拓扑斯（topos）框架，以支持直觉主义逻辑与高阶逻辑下的组合系统设计。作者证明了契约代数本质上是 Bunched Implications（BI）代数，并引入 Sierpiński 代数作为契约代数在直觉主义逻辑中的函子化推广。论文定义了“contract topoi”概念，证明任意布尔拓扑斯的箭头拓扑斯都是其上的 contract topos，并在该结构中恢复了组合、商、合并与分离四种契约运算。此外，本文将传统的“假设-保证”推理重新解释为直觉主义的“归责-保证”推理，为嵌入式系统、控制理论和程序验证等领域的组合设计提供了更通用的范畴论基础。</description>
+      <title>From Zero to Evolved: Autonomous Model Development for Self-Improvement with Zevo｜从零到进化：基于 Zevo 的自主模型开发与自我改进</title>
+      <link>https://modelscope.cn/papers/2612.22933</link>
+      <guid isPermaLink="false">modelscope-2612.22933</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <description>⭐4.7 影响力430 | 人工智能、自然语言处理、多智能体系统、自动化机器学习、大语言模型
+本文提出了 Zevo，一个开源的、可自我改进的多智能体系统，用于自动化语言模型开发的迭代生命周期。Zevo 通过编排器与多个专业智能体（数据、基础设施、训练、推理、注册）协同工作，利用基于工单的通信机制管理任务依赖和持久化执行状态。系统支持四种可配置的工作流模式和四个渐进式的训练自主级别（L1至L4），能够在无需预设计算预算的情况下，根据验证反馈自主调整实验策略、数据组合、训练方法甚至起始模型。此外，作者还引入了 ZevoBench 基准框架，包含50个评估集，用于系统性地研究自主模型改进。在涵盖通用指令微调以及数学、医学、法律领域的14次运行中，Zevo 完成了139次训练迭代，其演化出的模型在独立保留测试集上平均超越起始模型11.79个百分点，超越人类训练参考基线4.57个百分点。</description>
     </item>
     <item>
-      <title>Asymptotically Optimal Control Synthesis for Unknown Stochastic Systems via Interval Set-Valued MDP Abstraction｜基于区间集值MDP抽象的未知随机系统渐近最优控制综合</title>
-      <link>https://modelscope.cn/papers/2612.20254</link>
-      <guid isPermaLink="false">modelscope-2612.20254</guid>
-      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
-      <description>⭐4.5 影响力400 | 控制系统、形式化方法、随机系统、强化学习、马尔可夫决策过程
-本文提出了一种面向未知动态与扰动分布的随机系统的数据驱动控制综合框架。作者引入了区间集值马尔可夫决策过程（ISMDP）这一新型不确定马尔可夫决策过程（UMDP）类，将集值马尔可夫决策过程（SMDP）的转移结构与区间不确定性相结合，从而分离离散化误差与统计学习误差。该框架通过从轨迹数据构建ISMDP抽象，利用鲁棒值迭代进行控制器综合，并设计了专门的抽象-细化算法，在有限时间内实现渐近最优性，同时提供高置信度的满足概率上下界保证。实验表明该方法在数值基准上显著优于传统的区间马尔可夫决策过程（IMDP）方法。</description>
+      <title>Scaling Native Robot Control in Foundation Models from Pre-Training to Real-Time Deployment｜SPAR：从预训练到实时部署扩展基础模型中的原生机器人控制</title>
+      <link>https://modelscope.cn/papers/2612.22941</link>
+      <guid isPermaLink="false">modelscope-2612.22941</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <description>⭐4.7 影响力430 | 机器人学、具身智能、视觉语言模型、强化学习、实时推理
+本文提出 SPAR（Scaling Pre-training for native Agentic Robot-use），一套面向视觉语言模型（VLM）的全生命周期原生机器人控制训练与推理范式。SPAR 将机器人视为“机器人使用智能体”（RUA），无需外部工具或连续动作头，直接在原生 token 空间中输出末端执行器位姿目标。其完整流程包括：基于约50万条真实轨迹构建闭环物理数据引擎、约45B token 的具身持续预训练（CPT）、278K 上下文的多源多任务与 VLM 协同监督微调（Co-SFT）、以及采用前沿折扣策略优化（FDPO）的多轮强化学习。在推理端，通过混合循环-KV 前缀缓存、零权重后缀推测解码、状态保护混合量化及持久化 C++/CUDA 大内核融合，在单张消费级 RTX 5090D GPU 上将每步延迟压缩至 92.0 ms（&gt;10 Hz），实现双臂机器人的实时闭环控制。</description>
     </item>
     <item>
-      <title>From ICL to SFT: Rethinking Workload-Adapted Enterprise NL-to-SQL with Fine-Tuned SLMs｜从 ICL 到 SFT：重新思考基于微调 SLM 的工作负载自适应企业级 NL-to-SQL</title>
-      <link>https://modelscope.cn/papers/2612.20252</link>
-      <guid isPermaLink="false">modelscope-2612.20252</guid>
-      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
-      <description>⭐4.2 影响力400 | 自然语言处理、数据库、文本转SQL、小语言模型微调、企业级应用
-本文探讨了在企业级自然语言转 SQL（NL-to-SQL）任务中，使用经过监督微调（SFT）的小型语言模型（SLM）替代依赖上下文学习（ICL）的专有大型语言模型（LLM）的可行性。作者提出了一种三阶段合成数据生成流水线，利用 LLM 生成合成 SQL、自然语言问题及思维链（CoT），以增强有限历史工作负载下的训练数据。实验在 BirdBench-dev 和 Science Benchmark 的 14 个真实企业数据库上进行，结果表明，基于 QLoRA 微调的 OmniSQL-7B 模型在匹配甚至超越 Gemini 2.5-flash ICL 执行准确率的同时，将推理延迟降低了 100 倍以上。此外，研究还发现强化学习（如 GRPO）在此场景下相比 SFT 并无显著优势且计算成本高昂。</description>
+      <title>Provenance Tracing for World Models: Was This Agent Trained in My World Model?｜世界模型的溯源追踪：该智能体是否在我的世界模型中训练？</title>
+      <link>https://modelscope.cn/papers/2612.22953</link>
+      <guid isPermaLink="false">modelscope-2612.22953</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <description>⭐4.6 影响力430 | 机器学习、强化学习、世界模型、模型水印、溯源追踪
+本文提出了DreamPrint，这是首个用于验证已部署强化学习智能体是否源自特定世界模型的溯源追踪框架。该方法通过秘密密钥在世界模型中选择锚点潜在状态与锚点动作，并在服务的世界模型中引入基于奖励或基于动力学的偏好信号，使在该模型内通过想象训练的智能体自动吸收此行为水印。审计者可通过直接审计、观测审计和轨迹审计三种方式，在无需访问智能体权重、梯度或训练数据的情况下，利用错误密钥零假设进行单侧检验，从而高置信度地判定智能体的来源。实验在DRAMA、STORM、TWISTER、HI和Dreamer 4五个涵盖Mamba、Transformer、扩散模型及流匹配架构的世界模型上展开，结果表明该方法具有极高的检测率、极低的误报率，且对策略蒸馏、权重剪枝、量化及干净奖励微调等攻击具备强鲁棒性，同时不影响智能体的任务性能。</description>
     </item>
     <item>
-      <title>Towards Generalizable Medical Vision-Language Models for Pathology Classification via Reinforcement Learning｜通过强化学习实现可泛化的医学视觉语言模型用于病理分类</title>
-      <link>https://modelscope.cn/papers/2612.20265</link>
-      <guid isPermaLink="false">modelscope-2612.20265</guid>
-      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
-      <description>⭐4.4 影响力420 | 计算机视觉、自然语言处理、医学影像分析、强化学习、视觉语言模型
-本文揭示了在多项选择题（MCQ）格式下训练的医学视觉语言模型（VLMs）存在严重的捷径学习问题，即在选项打乱或要求从完整词汇表中识别病理时性能急剧下降。为此，作者提出了一种两阶段训练框架：首先通过全词汇表监督微调（FV-SFT）结合LoRA将模型从选项字母选择转变为直接命名病理实体；随后利用组相对策略优化（GRPO）进行强化学习，并设计了包含格式奖励和诊断奖励的复合奖励函数。此外，论文还引入了Rank-DDx和Rank-Swap方法以生成排序的鉴别诊断列表。实验表明，该方法显著提升了全词汇表top-1准确率，降低了模型对选项排列的敏感性，并证明了模型对图像内容的真实依赖。</description>
+      <title>From Singularity Induced Bifurcations to Subsynchronous Oscillations in Power Systems With Large Data Center Loads｜从奇异诱导分岔到含大型数据中心负荷电力系统中的次同步振荡</title>
+      <link>https://modelscope.cn/papers/2612.22909</link>
+      <guid isPermaLink="false">modelscope-2612.22909</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <description>⭐4.6 影响力430 | 电力系统、电磁暂态仿真、非线性动力学、分岔分析、次同步振荡
+本文研究了大型数据中心作为恒功率负荷接入电力系统时引发的稳定性问题。在相量模型中，恒功率负荷可能导致奇异诱导分岔（SIB），即特征值穿越无穷大。作者通过严格的数学理论证明，当恢复电磁暂态（EMT）网络动态后，SIB会转化为Hopf分岔，从而在低于SIB阈值的负荷水平下引发15至22 Hz的次同步振荡（SSO）。研究基于Kundur两区域系统和240节点西部互联系统进行了大量数值验证与参数扫描，量化了相量模型的误差边界，并提出了无需EMT模型即可评估相量模型可信度的方法。此外，论文还分析了锁相环（PLL）速度、构网型（GFM）逆变器替代以及电流限制器对稳定极限的影响，为高比例数据中心负荷电网的规划与运行提供了理论依据和实用建议。</description>
     </item>
     <item>
-      <title>Execution-Aligned Residual Force Control with Causal Model-Error Correction in Nonstationary Contact｜非平稳接触下基于因果模型误差校正的执行对齐残余力控制</title>
-      <link>https://modelscope.cn/papers/2612.20256</link>
-      <guid isPermaLink="false">modelscope-2612.20256</guid>
-      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
-      <description>⭐4.2 影响力400 | 机器人学、力控制、控制系统、因果推断、物理仿真
-本文提出了一种面向非平稳接触环境的执行对齐残余力控制方法，结合因果模型误差校正机制。该方法在MuJoCo仿真环境中使用Franka Panda七轴机器人，通过仅对已到达并执行的参考信号进行四参数在线递推最小二乘拟合，实现预测偏差的因果校正。系统采用内层笛卡尔阻抗控制与外层力PI控制的双环架构，并在有限候选菜单中进行短视域（300毫秒）预测优化。实验表明，因果点策略相比校正反馈基线在主窗口力跟踪均方误差上取得小幅改善，但动态经验不确定性惩罚未能带来额外控制收益。</description>
+      <title>FiGen: Fine-Grained Generation for Interaction-Enhanced Pre-Ranking in Short-Video Search｜FiGen：面向短视频搜索交互增强预排序的细粒度生成框架</title>
+      <link>https://modelscope.cn/papers/2612.22932</link>
+      <guid isPermaLink="false">modelscope-2612.22932</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <description>⭐4.4 影响力430 | 信息检索、推荐系统、短视频搜索、预排序、生成式对齐
+本文提出 FiGen（Fine-grained Generative alignment），一种用于短视频搜索预排序阶段的细粒度生成式对齐框架。针对传统双塔架构缺乏早期跨侧交互、现有判别式对齐方法因依赖平均表示而丢失语义多样性的问题，FiGen 将跨塔对齐重新建模为条件生成任务。该方法采用基于 CVAE 的双向 Q2V 和 V2Q 生成器，通过 Inter-Level 生成捕捉不同相关性层级间的差异，并通过 Intra-Level 生成建模同一层级内的语义多样性；同时引入目标感知交叉注意力机制自适应聚合生成的细粒度表示。FiGen 在保持双塔模型离线预计算优势的前提下，显著提升了预排序效果，并已在快手搜索系统中上线部署。</description>
     </item>
     <item>
-      <title>Mean-Field Control for Generative Modeling: Sinkhorn Penalization and Convergence Analysis｜面向生成建模的均值场控制：Sinkhorn 惩罚与收敛性分析</title>
-      <link>https://modelscope.cn/papers/2612.20238</link>
-      <guid isPermaLink="false">modelscope-2612.20238</guid>
-      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
-      <description>⭐4.4 影响力350 | 机器学习、生成模型、最优传输、均值场控制、随机控制
-本文提出了一种基于随机动力学的生成建模框架，将初始概率分布通过受控随机微分方程传输至目标分布。该问题被形式化为均值场控制问题，其中终端分布通过 Sinkhorn 散度惩罚项与目标分布进行软约束匹配。运行成本包含控制的动能以及边际律的非局部交互能量。最优性条件由耦合的 Hamilton–Jacobi–Bellman（HJB）与 Fokker–Planck（FP）偏微分方程组刻画，并通过 Hopf–Cole 变换和 Schauder 不动点定理求解。论文证明了在任意有限惩罚参数下解的存在性与唯一性、惩罚泛函向硬约束问题的 Γ-收敛性、经验目标测度下的收敛性，以及最优控制在 L² 意义下的定量收敛速率。</description>
+      <title>BigRabbit: Concurrent Local MoE Serving with Dynamic Right-Sized Batching｜BigRabbit：基于动态合适批处理的并发本地 MoE 服务</title>
+      <link>https://modelscope.cn/papers/2612.22935</link>
+      <guid isPermaLink="false">modelscope-2612.22935</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <description>⭐4.7 影响力430 | 大语言模型推理、混合专家模型、系统优化、并发调度、GPU 内存管理
+BigRabbit 是一个面向消费级 GPU 的混合专家（MoE）模型本地推理服务引擎。针对 MoE 模型权重超出显存、需依赖专家卸载的场景，现有引擎在请求状态与专家缓存竞争显存时无法找到最优批处理大小，导致解码吞吐量大幅下降。BigRabbit 提出了一种性能模型，证明每 token 解码时间存在唯一的最优批处理大小（并发峰值），并设计了在线学习算法仅通过两个工作负载参数实时追踪该峰值。系统利用 CUDA VMM 构建统一 GPU 内存池，在不复制数据或重捕获 CUDA 图的前提下动态重映射物理内存块，结合轻量级调度器对请求进行暂停、恢复和准入控制，从而在整个服务过程中保持“合适大小”的运行批次。实验表明，BigRabbit 的平均解码时间仅比离线最优调度高 1.4%，在多智能体任务中相比 Strata 等基线最高实现 6.58 倍加速。</description>
     </item>
     <item>
-      <title>Late-time OTOCs of circuits with non-Abelian symmetries｜具有非阿贝尔对称性电路的晚期OTOCs</title>
-      <link>https://modelscope.cn/papers/2612.20255</link>
-      <guid isPermaLink="false">modelscope-2612.20255</guid>
-      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
-      <description>⭐4.4 影响力380 | 量子物理、量子信息、量子混沌、随机量子电路、自由概率论
-本文将电荷守恒随机电路的晚期乱序关联函数（OTOCs）理论从U(1)对称性推广至任意紧致对称群（非阿贝尔情形）。核心贡献在于证明了对于各对称扇区内Haar随机的酉算符，四点OTOC遵循一个精确公式，其结构为在对称性生成的代数上的融合自由概率。论文推导了二阶及任意高阶OTOC的解析表达式，给出了SU(2)对称性下自旋-1/2系统的显式多项式结果，并证明了在大N极限下OTOC收敛于两个自由对称性的矩。此外，还分析了有限群的晚期信号指数衰减特性以及局部对称电路的收敛行为。</description>
+      <title>SuperSafe: Safe Humanoid Whole-Body Control via Constrained Reinforcement Learning｜SuperSafe：基于约束强化学习的安全人形机器人全身控制</title>
+      <link>https://modelscope.cn/papers/2612.22962</link>
+      <guid isPermaLink="false">modelscope-2612.22962</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <description>⭐4.6 影响力450 | 机器人学、强化学习、人形机器人控制、安全关键系统、运动跟踪
+本文提出了 SuperSafe，一个用于人形机器人全身安全控制的框架。该框架将人形运动跟踪建模为安全约束最优控制问题，并通过双层优化求解其上方图形式（epigraph form）。SuperSafe 联合合成安全跟踪策略及其候选前向不变集作为安全证书，采用基于可微世界模型的 EF-BPTT 算法进行训练。实验表明，单一策略能够在物理 Unitree G1 人形机器人上零样本迁移并跟踪 LAFAN1 数据集中的40个动作片段，同时在动态障碍物环境中保持高躲避率与安全性。</description>
     </item>
     <item>
-      <title>BHASHAVEDA: Benchmarking Cultural Knowledge and Contextual Understanding Across Languages｜BHASHAVEDA：跨语言文化知识与上下文理解基准测试</title>
-      <link>https://modelscope.cn/papers/2612.20240</link>
-      <guid isPermaLink="false">modelscope-2612.20240</guid>
-      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
-      <description>⭐4.4 影响力420 | 自然语言处理、多模态评估、文化知识推理、基准测试、多语言理解
-本文提出了 BHASHAVEDA，一个用于评估大型语言模型（LLMs）和视觉语言模型（VLMs）在多语言环境下文化知识与上下文推理能力的基准测试。该基准包含1782个人工策划的文化场景和约21384个多语言问答对，覆盖英语、印地语和孟加拉语。BHASHAVEDA 涵盖八个文化维度（如节日、仪式饮食、服饰、民间传说等），并特别关注区域和社区内部的文化差异。其构建流程包括基于来源的提取、人工验证与去偏、场景生成以及针对模型文化盲点的人工干预问题（Q4）设计。实验表明，提供情境证据能提升模型的语义相似度，但无法完全消除无依据的主张和文化扁平化现象。</description>
+      <title>Silent Completion: What Language Models Do with Unstated Physical Premises｜Silent Completion：语言模型如何处理未声明的物理前提</title>
+      <link>https://modelscope.cn/papers/2612.22952</link>
+      <guid isPermaLink="false">modelscope-2612.22952</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <description>⭐4.4 影响力430 | 自然语言处理、人工智能、物理推理、大语言模型评估、信号检测
+本文研究了前沿大语言模型在求解物理问题时对未明确声明的理想化前提（如“无摩擦”“均匀杆”）所表现出的“静默补全”行为。作者提出了一种匹配缺陷协议，为每道物理题构建前提删除版本与矛盾注入版本，并使用信号检测论指标 d′ 评估四个前沿模型的缺陷检测能力。研究发现，模型能近乎完美地识别物理矛盾，但对缺失前提的标记率仅略高于随机水平；要求模型显式比较两种解读可恢复部分检测能力，而要求先陈述假设虽能提高前提披露率，却同时增加了误报且未改善实际检测。论文还发布了相应的语料库与评估流水线，并建议物理基准测试应同时记录答案一致性、假设披露和缺陷标记三项信号。</description>
     </item>
     <item>
-      <title>Sharp minimax rates for estimating Gaussian mixture scores under tail constraints｜尾约束下高斯混合得分估计的尖锐极小极大速率</title>
-      <link>https://modelscope.cn/papers/2612.20249</link>
-      <guid isPermaLink="false">modelscope-2612.20249</guid>
-      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
-      <description>⭐4.6 影响力430 | 统计学、信息论、机器学习、非参数统计、得分估计
-本文研究了在尾部约束条件下，从n个独立观测中估计d维高斯位置混合模型得分函数的尖锐极小极大速率。通过Tweedie公式，该得分风险等价于经验贝叶斯去噪的极小极大个体遗憾。论文针对一般尾部约束、幂矩约束和指数矩约束分别给出了精确的收敛速率，解决了Polyanskiy和Wu（2021）提出的关于标量正态均值问题中Jiang和Zhang（2009）上界紧致性的开放问题，并消除了Hundrieser和Manole（2026）先前结果中的对数因子。方法上，上界证明采用基于网格立方体的加权多项式拟合与局部到全局的参数传递策略，下界证明则通过Hermite扰动构造贝叶斯风险下界。</description>
+      <title>AtomHarness: Atomic-Level Harnessing for Efficient Agentic Robots｜AtomHarness：面向高效智能体机器人的原子级控制框架</title>
+      <link>https://modelscope.cn/papers/2612.22959</link>
+      <guid isPermaLink="false">modelscope-2612.22959</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <description>⭐4.4 影响力400 | 机器人学、人工智能、自然语言处理、具身智能、机器人操作
+AtomHarness 是一种用于机器人操作的高效智能体框架，其核心思想是将复杂操作任务分解为可验证的原子动作（atoms）。系统通过规划器将指令转化为目标谓词，由脚本化控制器（harness）和冻结的视觉-语言-动作模型（VLA，即 π0.5）协同执行原子动作，并在每个交接点进行物理效果检查。大语言模型（LLM）智能体仅在原子执行失败后才被调用进行恢复，从而避免了传统方法中每步调用 LLM 的高昂开销。该方法无需任务记忆、特定任务代码或 VLA 微调，在 LIBERO-PRO 和 RoboTwin 2.0 基准上显著提升了冻结 VLA 的成功率，同时将 LLM 调用次数和输入 token 数量降低了一个数量级以上。</description>
     </item>
     <item>
-      <title>Parallax: Monocular Depth Estimation with Decoder-Conditioned Scale-Space Detail Attention｜Parallax：基于解码器条件尺度空间细节注意力的单目深度估计</title>
-      <link>https://modelscope.cn/papers/2612.20247</link>
-      <guid isPermaLink="false">modelscope-2612.20247</guid>
-      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
-      <description>⭐4.2 影响力350 | 计算机视觉、深度学习、单目深度估计、密集预测、注意力机制
-本文提出了 Parallax，一个用于室内外多样化环境的单目相对深度估计模型。Parallax 将冻结的 DINOv2-Small 视觉 Transformer 中间特征与全分辨率卷积编码器相融合，并引入了尺度空间细节注意力（SSDA）机制，利用粗粒度解码器上下文在跳跃连接处选择并行空间尺度，从而有效区分深度边界与表面外观变化。模型采用渐进式多阶段训练策略，结合实测深度、合成渲染几何以及教师生成的伪标签，在超过924万张图像上进行训练，能够在白天、夜晚和雨天等复杂条件下生成连贯且边缘清晰的相对深度图。</description>
+      <title>Jacobian-Based versus Unscented Nonlinear Recursive Input-Rejection Estimation: Joint Identification of Stiffness, Damping, and Bouc-Wen Hysteresis｜基于雅可比与无迹非线性递归输入拒绝估计：刚度、阻尼与Bouc–Wen滞回的联合辨识</title>
+      <link>https://modelscope.cn/papers/2612.22960</link>
+      <guid isPermaLink="false">modelscope-2612.22960</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <description>⭐4.2 影响力400 | 结构健康监测、状态估计、非线性系统辨识、卡尔曼滤波、土木工程
+本文针对未知激励下的仅输出结构状态-参数辨识问题，提出了一种非线性递归输入拒绝估计器（NRIRE）的无迹实现。该方法利用两次无迹变换（UT）替代一阶雅可比矩传播，同时严格保留代数输入拒绝约束，无需对未知外力建立演化模型或显式估计。研究在两个三层剪切建筑基准（线性机械系统与含Bouc–Wen滞回的非线性系统）上进行了数值验证，结果表明无迹方法在受损高噪声滞回场景下可显著降低参数辨识误差，但在健康低噪声场景下雅可比方法略优，两者各有适用情境。</description>
     </item>
     <item>
-      <title>Dirtflow: Adapting 3D Generative Models for Minecraft World Editing｜Dirtflow：面向 Minecraft 世界编辑的3D生成模型适配</title>
-      <link>https://modelscope.cn/papers/2612.20237</link>
-      <guid isPermaLink="false">modelscope-2612.20237</guid>
-      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
-      <description>⭐4.2 影响力380 | 计算机视觉、三维生成、体素建模、游戏内容生成、文本到三维
-Dirtflow 是一个基于文本提示和周围方块上下文在 Minecraft 中生成与编辑建筑结构的系统。该方法将预训练的 TRELLIS 1.0 三维生成骨干网络进行领域适配，用分类读出层替换原有的网格与外观解码器，直接在 64³ 画布上预测 29,669 种合法 Minecraft 方块状态。系统采用两阶段连续流匹配流程：结构阶段提出占据位置，材质阶段分配具体方块类型，并结合 RePaint 式采样保持受保护区域不变。训练语料包含约 41.2 万条经视觉语言模型标注的 Minecraft 示意图，在 6 块 L4 GPU 上完成微调。实验表明该模型可生成可辨识的房屋与树木、补全残缺结构并适应现有地形，但在细节一致性和复杂指令遵循方面仍存在不足。</description>
+      <title>Reins: Agentic Autonomous Driving｜Reins：智能体驱动的自动驾驶</title>
+      <link>https://modelscope.cn/papers/2612.22840</link>
+      <guid isPermaLink="false">modelscope-2612.22840</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <description>⭐4.5 影响力430 | 自动驾驶、计算机视觉、机器人学、智能体系统、视觉语言模型
+本文提出了 Reins，一个用于智能体自动驾驶的评估框架与工具链。该方法将自动驾驶任务转化为通用前沿大语言模型（如 Gemini 4 Neon、GPT-6.2 Sol、Claude Opus 5.5）的智能体工具调用问题。在 CARLA 仿真器中，智能体接收摄像头图像和路线航点，自主调用深度估计、语义分割等感知工具，编写 Python 代码进行轨迹规划与碰撞检测，并最终提交驾驶决策。Reins 提供了一套隔离协议、操作指南和标准化接口，使未经微调的前沿模型能够在 Bench2Drive 和 Fail2Drive 等闭环基准上实现甚至超越专用视觉-语言-动作（VLA）模型的性能，尤其在长尾罕见场景中展现出卓越的泛化能力。</description>
     </item>
     <item>
-      <title>U-tagging: Estimating &amp; Communicating Claim-Level Uncertainty in Language Models via Markup｜U-tagging：通过标记语言估计与传达语言模型中声明级别的不确定性</title>
-      <link>https://modelscope.cn/papers/2612.20219</link>
-      <guid isPermaLink="false">modelscope-2612.20219</guid>
-      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
-      <description>⭐4.5 影响力430 | 人工智能、自然语言处理、不确定性估计、可信AI、人机交互
-本文提出了 U-tagging（不确定性标签）框架，旨在不修改目标大语言模型的前提下，将声明级别的不确定性信息以标记语言（markup）形式编码到模型响应中。该方法基于“忠实不确定性”原则，通过对模型进行多次采样生成信念状态摘要，从而判断各声明的可靠程度，并支持根据用户偏好动态渲染为视觉、语言或数值等形式。研究在四个数据集和四个黑白盒模型上对比了六种标注方法，证明忠实 U-tagging 变体在多数场景下优于基线方法；同时展示了可通过监督微调较小本地模型来摊销推理计算成本。此外，一项包含39名参与者的人类评估研究表明，个性化且可交互的不确定性展示能显著提升用户判断的准确性与信心。</description>
+      <title>ImPress: Imitation Learning from VR Human Demonstrations via Contact Pressure-Guided Retargeting｜ImPress：通过接触压力引导重定向从VR人类演示中进行模仿学习</title>
+      <link>https://modelscope.cn/papers/2612.22931</link>
+      <guid isPermaLink="false">modelscope-2612.22931</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <description>⭐4.6 影响力450 | 机器人学、模仿学习、灵巧操作、虚拟现实、接触力学
+本文提出了ImPress，一个以接触压力为核心的模仿学习框架，用于从沉浸式虚拟现实（VR）人类演示中学习灵巧机器人操作。操作员在物理模拟器内的VR环境中直接演示操作任务，系统无需对人手或物体进行仪器化改造即可记录密集的手-物及物-物接触压力场。ImPress利用这些压力场引导基于模型预测路径积分（MPPI）的重定向过程，生成适用于不同机器人末端执行器的抓取与运动轨迹。随后，系统在重定向成功的轨迹上训练扩散策略（Diffusion Policy），并通过接触引导的强化学习（DPPO）进行微调，使策略能够泛化到未见过的物体配置和受扰动的物理环境中。此外，本文还发布了包含7100个演示、覆盖71个接触密集型操作任务的ImPress数据集。</description>
     </item>
     <item>
-      <title>Ambiguity-aware breast tumor cellularity estimation via self-ensemble label distribution learning｜基于自集成标签分布学习的模糊感知乳腺肿瘤细胞密度估计</title>
-      <link>https://modelscope.cn/papers/2612.20242</link>
-      <guid isPermaLink="false">modelscope-2612.20242</guid>
-      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
-      <description>⭐4.4 影响力430 | 计算机视觉、医学图像分析、标签分布学习、肿瘤细胞密度估计
-本文提出了一种名为SLDL（Self-ensemble Label Distribution Learning）的自集成标签分布学习框架，用于解决乳腺肿瘤细胞密度（TC）估计中的标注者间与标注者内模糊性问题。该框架包含四个核心贡献：一是提出专家感知条件变分自编码器（EC-VAE）结合注意力多评估者融合策略来利用标注者间模糊性；二是设计基于模板的标签分布生成方法（TLDG），根据临床TC标注模板自动构建标签分布以建模标注者内模糊性；三是提出受限分布损失（RDL），结合单峰正则化与均值回归损失解决传统KL散度导致的目标不匹配和多峰分布问题；四是首次同时利用两种标签模糊性进行乳腺TC估计。实验在BreastPathQ数据集上验证了该方法的有效性，取得了显著优于现有方法的性能。</description>
+      <title>Code-Switching Ability Emerges From Bilingual Pre-Training｜语码转换能力从双语预训练中涌现</title>
+      <link>https://modelscope.cn/papers/2612.22901</link>
+      <guid isPermaLink="false">modelscope-2612.22901</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <description>⭐4.6 影响力430 | 自然语言处理、多语言建模、语码转换、缩放定律、大语言模型
+本文首次通过受控实验证明，仅在单语语料库上进行预训练的双语语言模型能够自发涌现语码转换（code-switching）这一组合泛化能力。作者使用GPT-2架构在英语和德语单语数据上训练了多种规模的模型，并提出了一种新的评估指标Switch BPB来衡量语码转换性能。研究发现，规模达到232M参数以上的双语模型在语码转换表现上优于仅在语码转换数据上训练的52M专家模型；语码转换能力随模型规模和数据量呈现可预测的缩放规律；引入少量混合语言数据可进一步提升模型区分人类可接受语码转换的能力。此外，论文还在中英双语对上进行了复现实验，发现脚本共享对语码转换能力的涌现具有重要影响。</description>
     </item>
     <item>
-      <title>Brain Tumor Detection using intraoperative Ultrasound (ioUS)｜基于术中超声（ioUS）的脑肿瘤检测</title>
-      <link>https://modelscope.cn/papers/2612.20243</link>
-      <guid isPermaLink="false">modelscope-2612.20243</guid>
-      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
-      <description>⭐4.2 影响力400 | 计算机视觉、医学图像分析、深度学习、目标检测、图像分割
-本文提出了一种用于术中超声（ioUS）图像的实时自动化胶质瘤分割流水线，通过模型链式调用（Model Chaining）策略将目标检测与图像分割相结合。研究在BraTioUS多中心数据集上系统评估了YOLO26、nnU-Net和MedSAM2三种先进架构，利用YOLO26生成边界框来提示MedSAM2或裁剪nnU-Net的输入区域。实验表明，该链式方法显著提升了MedSAM2的分割性能（平均DSC从0.572提升至0.908），同时大幅缩短了nnU-Net的训练收敛时间，为神经外科医生提供了高效的术中肿瘤切除辅助工具。</description>
+      <title>Just-in-Time Worlds: An Agentic World Model That Grows Where You Go｜Just-in-Time Worlds：一种随用户探索而动态生长的智能体世界模型</title>
+      <link>https://modelscope.cn/papers/2612.22951</link>
+      <guid isPermaLink="false">modelscope-2612.22951</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <description>⭐4.6 影响力450 | 计算机视觉、人工智能、世界模型、视频生成、智能体系统
+本文提出了 JiT-World，一个无需预先构建、能够随用户探索方向实时生长的智能体世界模型。JiT-World 通过二维边界框（2D boxes）作为统一接口，将大语言模型驱动的代码智能体与流式视频生成模型连接起来。智能体负责规划新区域并控制 NPC 行为，世界引擎维护包含三维包围盒的持久化世界状态以记录视野外的动态变化，视频模型则根据投影后的二维框、文本描述及历史画面检索结果生成连续的视频片段。该方法避免了昂贵的三维标注和网格重建，支持开放式探索、精细交互以及视野外状态的持续更新。</description>
     </item>
     <item>
-      <title>Sustainable Intervention Points: A Framework for Designing High-Leverage Human Roles in AI Pipelines｜Sustainable Intervention Points：在 AI 流水线中设计高杠杆人类角色的框架</title>
-      <link>https://modelscope.cn/papers/2612.20213</link>
-      <guid isPermaLink="false">modelscope-2612.20213</guid>
-      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
-      <description>⭐4.3 影响力380 | 人机交互、人工智能系统设计、人在回路、MLOps、可信人工智能
-本文提出了 Sustainable Intervention Points（SIPS）框架，旨在解决传统 Human-in-the-Loop（HITL）方法将人类置于流水线末端进行被动审查所导致的自动化偏见、警觉性下降和技能退化等问题。该框架引入了“杠杆率”（Leverage, L）概念，即单个人类操作所能实质性改变的下游决策数量，并据此构建了四个层级的人类干预分类体系（从战略控制到机械审查）。核心贡献是提出了 SIPS 复合评分指标，通过整合质量、杠杆率、学习信号、认知负荷、技能保留和人类错误惩罚等六个维度，以乘法形式量化评估不同干预配置的长期可持续性。此外，论文还提出了一套包含流水线映射、基线测量、已知错误测试、配置优化和纵向验证的五阶段实证方法论，并在信用风险评估和 AI 辅助内容管理两个领域进行了案例说明。</description>
+      <title>Unified Weakly Modular Function Guarantees｜统一的弱模函数近似保证</title>
+      <link>https://modelscope.cn/papers/2612.22912</link>
+      <guid isPermaLink="false">modelscope-2612.22912</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <description>⭐4.5 影响力400 | 机器学习、组合优化、子模优化、理论计算机科学、形式化验证
+本文针对在基数约束下最大化单调集函数的批贪心算法，提出了一套统一的理论分析框架。作者利用次模比、超模比、广义曲率和逆广义曲率四个参数，证明了批贪心算法在弱模函数上可达到至少 1/α(1-e^{-αγη}) 的近似比，从而解决了 Jagalur-Mohan 和 Marzouk (2021) 提出的开放问题。该统一框架不仅涵盖了六个已知的近似保证，还引入了基于逆曲率的新保证。所有主要定理均使用 Lean 4 证明助手进行了形式化验证。实验涵盖贝叶斯 A-最优设计、批主动学习、梯度匹配等多个任务，结果表明新保证显著优于已有基线，且批贪心算法在保持接近最优性能的同时大幅减少了计算轮数。</description>
     </item>
     <item>
-      <title>Curriculum label distribution learning for imbalanced medical image segmentation｜面向不平衡医学图像分割的课程标签分布学习</title>
-      <link>https://modelscope.cn/papers/2612.20241</link>
-      <guid isPermaLink="false">modelscope-2612.20241</guid>
-      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
-      <description>⭐4.4 影响力420 | 计算机视觉、医学图像分析、图像分割、标签分布学习、课程学习
-本文提出了一种课程标签分布学习（CLDL）框架，旨在解决基于标签分布学习（LDL）的医学图像分割任务中存在的标签分布不平衡问题。该框架包含三个核心组件：区域标签分布学习（R-LDL）通过区域频率统计构建更平衡的标签分布；面向任务的学习课程（TCL）将分割任务分解为多个不同难度的标签分布估计任务以实现由易到难的学习；先验感知模块（PPM）利用较易阶段生成的区域分布和边界先验来指导较难阶段的特征学习。实验表明，CLDL在BraTS2018和MM-WHS2017数据集上均显著优于现有方法。</description>
+      <title>PRIORA: Integrating Multimodal Reasoning and Learned Action Priors for Generalist Robot Manipulation｜PRIORA：融合多模态推理与学习动作先验的通用机器人操作系统</title>
+      <link>https://modelscope.cn/papers/2612.22936</link>
+      <guid isPermaLink="false">modelscope-2612.22936</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <description>⭐4.5 影响力430 | 机器人学、具身智能、多模态大语言模型、机器人操作、智能体系统
+PRIORA 是一个面向通用机器人操作的智能体框架，旨在将多模态大语言模型（MLLM）的推理能力与动作基础模型（如 WALL-OSS 1.0 Lite）的学习先验相结合。该框架无需更新底层模型参数，通过共享的末端执行器动作接口协调两者：动作模型提出候选运动轨迹，MLLM（GPT-6.3 Astra）利用指尖轨迹投影、相对运动描述和空间接地等多模态证据对候选动作进行审查、编辑或替换，并动态调整语言指令以引导后续动作生成。系统支持 PASS、EDIT、WRITE、SPLIT 和 REPLAN 五种决策模式，并在执行过程中进行碰撞检测与抓取监控。在 RoboDojo 基准测试中，PRIORA-Full 在五个能力维度上平均成功率达 85.28%，显著优于现有基线方法。</description>
     </item>
     <item>
-      <title>A Residual-Compatible Framework for Immersed Finite Element Methods for Interface Problems｜面向界面问题浸入式有限元方法的残差相容框架</title>
-      <link>https://modelscope.cn/papers/2612.20222</link>
-      <guid isPermaLink="false">modelscope-2612.20222</guid>
-      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
-      <description>⭐4.4 影响力380 | 计算数学、数值分析、有限元方法、界面问题、偏微分方程数值解
-本文提出了一种用于求解椭圆界面问题的残差相容浸入式有限元方法（RC-IFE）框架。与传统通过局部多项式空间强制施加传输条件的方法不同，该框架直接从底层变分公式出发，利用弱形式自然导出的界面残差来组织局部逼近空间和自由度的定义。论文构造了最低阶的残差相容浸入式有限元，证明了其单解性和基于局部插值矩阵的一致稳定性，并开发了结合对称内罚稳定化与非协调边耦合的稳定Galerkin格式。理论分析建立了网格依赖能量范数下的一阶先验误差估计，数值实验验证了L2范数下的二阶收敛性以及在间断迹和高系数对比度情况下的鲁棒性。</description>
+      <title>Exact (Min-Cost) Arborescence Packing and Tree Packing in Almost-Linear Time｜几乎线性时间内的精确（最小代价）Arborescence Packing 与 Tree Packing</title>
+      <link>https://modelscope.cn/papers/2612.22926</link>
+      <guid isPermaLink="false">modelscope-2612.22926</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <description>⭐4.7 影响力450 | 理论计算机科学、图算法、组合优化、网络流
+本文提出了在几乎线性时间 m^{1+o(1)} 内求解有向图中最小代价 k-arborescence packing 和无向图中最小代价 k-tree packing 的随机化算法。该方法扩展了此前用于有向最小割的迭代引导树采样框架，通过引入最小代价混合流子程序，在 O(log^2 n) 轮迭代后收敛至最优解。此外，论文还提出了一种基于 link-cut trees 的组合树交换算法，可在 O(kn log^2 n) 时间内将完全 k-交集中的生成树重新划分为以根为起点的 arborescences，从而显著改进了 Gabow、Bhalgat 等人的经典结果，消除了对连通度参数 k 的重度依赖。</description>
     </item>
     <item>
-      <title>Trustworthy materials discovery from machine learning at a fraction of ab initio cost｜以极小第一性原理计算成本实现可信的机器学习材料发现</title>
-      <link>https://modelscope.cn/papers/2612.20220</link>
-      <guid isPermaLink="false">modelscope-2612.20220</guid>
-      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
-      <description>⭐4.6 影响力400 | 机器学习、材料科学、统计推断、计算化学、药物发现
-本文提出了 AuditMatML，一种自适应共形选择框架，通过结合先导引导筛选与目标池审计来控制机器学习驱动材料发现中的错误发现率（FDR）。该框架在涵盖晶体、催化剂、金属有机框架、分子和蛋白质的127万候选条目上进行了评估，并在预注册的 Quantum ESPRESSO 验证实验中确认了335个新稳定晶体，显著优于历史先验筛选方法。同时，论文发布了包含92个验证/测试池的 AuditMatML-Bench 基准。</description>
+      <title>A System Identification Approach to Analyzing T-Wave Amplitude Heart Rate Adaptation: A Case Study in Myocardial Infarction Detection｜基于系统辨识方法分析T波振幅心率适应性：心肌梗死检测案例研究</title>
+      <link>https://modelscope.cn/papers/2612.22916</link>
+      <guid isPermaLink="false">modelscope-2612.22916</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <description>⭐4.2 影响力400 | 生物医学信号处理、心电图分析、系统辨识、心血管疾病检测、时间序列建模
+本文提出一种受试者特异性的系统辨识框架，用于从动态心电图（Holter ECG）中刻画T波振幅（T-amp）对心率的适应性动态。该方法将RR间期到T-amp的映射建模为序列到序列（Seq2Seq）问题，分别采用线性FIR模型、LSTM和Mamba架构进行逐拍重建。通过在标准化心率轨迹（模拟Bruce方案）下驱动训练好的模型，提取可跨受试者比较的动态响应特征向量，并将其用于既往心肌梗死（MI）患者的分类。实验表明，动态响应特征在外部测试集上的AUROC显著优于传统静态平均T-amp基线。</description>
     </item>
     <item>
-      <title>More Than Meets the Eye: When Text Overrides Correct Visual Answers in Multimodal LLMs｜More Than Meets the Eye：当文本覆盖多模态大语言模型中的正确视觉答案时</title>
-      <link>https://modelscope.cn/papers/2612.20239</link>
-      <guid isPermaLink="false">modelscope-2612.20239</guid>
-      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
-      <description>⭐4.4 影响力430 | 计算机视觉、人工智能、多模态大语言模型、视觉问答、模型鲁棒性
-本文揭示了多模态大语言模型（MLLMs）中的一种“视觉覆盖”（Visual Overwrite）现象，即模型在仅凭图像能正确回答问题的情况下，会因一句误导性文本提示而转向错误答案。作者提出了EyeWitness配对评估框架，包含1000道开放式VQA问题和14种实验条件，对12个开源及API模型进行了系统测试。研究通过视觉干预、解码器层分析和激活补丁等方法探究了文本如何取代视觉证据，并提出了一种基于退化图像对比的推理时缓解策略，以恢复被覆盖的正确答案。</description>
+      <title>Rigorous Hausdorff dimension estimates for continued fractions in $\mathbb{R}^d$ and applications to dimension spectra｜ℝ^d 中连分数的严格 Hausdorff 维数估计及其在维数谱中的应用</title>
+      <link>https://modelscope.cn/papers/2612.22903</link>
+      <guid isPermaLink="false">modelscope-2612.22903</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <description>⭐4.4 影响力400 | 数学、动力系统、数值分析、分形几何、Hausdorff 维数
+本文利用 Clifford 代数将实数与复数全字母表连分数理论推广至任意维度 d。作者获得了相应 Perron–Frobenius 算子正特征函数的锐利导数估计，证明了在任意维度下最优有界畸变常数 K=4，并将 Falk–Nussbaum 方法扩展至高维以计算共形迭代函数系统（CIFS）极限集的 Hausdorff 维数上下界。通过 Python 与 Arb 区间算术库进行严格数值验证，给出了二维至五维全字母表连分数系统的 Hausdorff 维数精确区间，并证明了二维和三维连分数系统的维数谱是完整的。</description>
     </item>
     <item>
-      <title>Deletion Tuning for JEPA World Models: Subtractive Adaptation for Robot Control｜面向JEPA世界模型的删除微调：机器人控制中的减法适配</title>
-      <link>https://modelscope.cn/papers/2612.20225</link>
-      <guid isPermaLink="false">modelscope-2612.20225</guid>
-      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
-      <description>⭐4.4 影响力400 | 机器人学、人工智能、世界模型、参数高效微调、视觉运动控制
-本文提出了一种名为Deletion Tuning的纯减法适配方法，用于将预训练的RoboJEPA机器人世界模型迁移至新视角、光照或视觉设置下的任务。该方法通过Wanda显著性初始化可学习的逐元素二值掩码，仅作用于MLP上投影权重，在不改变任何预训练权重的前提下实现高效适配。实验表明，在4B参数规模下，Deletion Tuning仅需删除不到1%的权重即可恢复98.5%的全量微调（FFT）性能增益，同时将源域DROID-100上的灾难性遗忘降低5.5倍，且推理时零额外计算开销，掩码压缩后仅需33–41 MiB存储。</description>
+      <title>A 1.94281-Approximation for $k$-MST｜k-MST 问题的 1.94281-近似算法</title>
+      <link>https://modelscope.cn/papers/2612.22839</link>
+      <guid isPermaLink="false">modelscope-2612.22839</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <description>⭐4.7 影响力450 | 理论计算机科学、组合优化、近似算法、图算法
+本文针对带非负有理边权的连通无向图上的 k-最小生成树问题（k-MST），提出了一种确定性多项式时间 1.94281-近似算法。该算法通过改进经典的 Goemans-Williamson 原始-对偶增长与剪枝方法，引入奖收集保证中的节省参数 κ，将奖收集 Steiner 树（PCST）归约至 k-MST，并结合规模插值、多尺度度量测试以及颜色编码动态规划等技术，在固定精度参数下实现了严格小于 2 的近似比。此外，论文还在附录中给出了通过交换两棵购买树将近似比进一步降至 1.93135 的思路。</description>
     </item>
     <item>
-      <title>EgoShift: Bounding the Action-Only Shortcut in Egocentric Spatial Updating for Vision-Language Models｜EgoShift：界定视觉语言模型自我中心空间更新中的纯动作捷径</title>
-      <link>https://modelscope.cn/papers/2612.20218</link>
-      <guid isPermaLink="false">modelscope-2612.20218</guid>
-      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
-      <description>⭐4.4 影响力380 | 计算机视觉、人工智能、视觉语言模型、空间推理、基准测试
-本文提出了 EgoShift 基准，用于评估视觉语言模型（VLM）在相机转动后追踪物体位置的能力。研究揭示了现有基准中存在的“纯动作捷径”问题，即模型仅凭文本中描述的转向角度即可猜对答案而无需观察图像。作者通过几何推导预先计算了该捷径的理论得分上限，并据此构建了包含12,786个问题的测试集。实验评估了36个系统，发现在90°和180°大角度转向时，所有前沿模型的准确率均低于50%，且大多退化为无图像时的默认回答，而经过训练的人类标注者表现远优于模型。</description>
+      <title>Training-Seed Sensitivity in NeuralBoneReg: A Training- Free Distance-Grid Alternative｜NeuralBoneReg中的训练种子敏感性：一种无需训练的距离网格替代方案</title>
+      <link>https://modelscope.cn/papers/2612.22913</link>
+      <guid isPermaLink="false">modelscope-2612.22913</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <description>⭐4.3 影响力400 | 计算机视觉、医学图像分析、点云配准、计算机辅助手术
+本文研究了在计算机辅助骨科手术中，将术前骨骼模型与术中不完整且含噪点云进行配准时，NeuralBoneReg方法对随机训练种子的敏感性问题。作者提出了一种无需训练的预计算点云距离网格（PDG）方法作为替代方案，通过构建规则的笛卡尔网格并利用KD树存储欧氏距离，结合三线性插值实现快速查询。实验表明，仅改变UDF训练种子就会导致成功率出现8.9至12.4个百分点的波动，而PDG方法在SpineDepth和UltraBonesHip数据集上不仅显著提升了配准成功率，还大幅降低了运行时间和显存占用，展现出更高的稳定性和实用性。</description>
     </item>
     <item>
-      <title>The Price of Anarchy for First-Price Auctions: A Short Proof of the $1 - 1/e^{2}$ Lower Bound｜一价拍卖无政府代价：$1-1/e^{2}$ 下界的简短证明</title>
-      <link>https://modelscope.cn/papers/2612.20236</link>
-      <guid isPermaLink="false">modelscope-2612.20236</guid>
-      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
-      <description>⭐4.1 影响力430 | 博弈论、计算经济学、机制设计、拍卖理论
-本文针对一价拍卖（First-Price Auctions）中的无政府代价（Price of Anarchy, PoA）问题，给出了已知下界 $1-1/e^{2}$ 的一个大幅简化的证明。此前 Jin 和 Lu（JACM'23）通过复杂的变分分析与最坏情况实例刻画证明了该下界是紧的。本文保留了原证明中基于均衡出价累积分布函数（CDF）的等价重构部分，但用一个更简洁的论证替代了原本冗长的第二部分。具体而言，论文通过引理5将社会福利损失上界约束为一个期望损失函数，并借助引理6引入分段势函数结合均值不等式完成放缩，最终直接推导出定理1：一价拍卖的期望福利至少为最优期望福利的 $1-1/e^{2}$ 倍。这是一篇纯理论性的博弈论与计算经济学短文。</description>
+      <title>Automated discovery of quantum-enhanced telescopes｜量子增强望远镜的自动化发现</title>
+      <link>https://modelscope.cn/papers/2612.22914</link>
+      <guid isPermaLink="false">modelscope-2612.22914</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <description>⭐4.5 影响力430 | 量子计算、人工智能、量子光学、自动化实验设计、恒星干涉测量
+本文提出了一种利用自动化实验设计发现量子增强恒星干涉测量方案的方法。研究团队使用基于JAX的量子光学模拟器esQueranto，对包含44个可调参数的广义参数化光学拟设进行梯度优化，以最大化每颗接收恒星光子的经典Fisher信息（CFI）。该方法自动发现，在每个光子数分辨探测器前放置单模压缩器，可将原本因双光子聚束而被丢弃的检测事件转化为有用信号。在最优压缩强度（r≈0.6585，即5.72 dB）下，新方案的CFI从被动测量的0.50提升至0.721，提取了72.1%的可用相位信息，且无需增加分布式量子资源。该工作展示了局部主动光学元件在量子辅助恒星干涉测量中的潜力，并验证了自动化实验设计在产出可物理解释机制方面的有效性。</description>
     </item>
     <item>
-      <title>Fixing the Errors That Flip Answers: Output-Weighted Low-Rank Correction for Quantized Vision-Language Models｜修复翻转答案的错误：量化视觉语言模型的输出加权低秩校正</title>
-      <link>https://modelscope.cn/papers/2612.20204</link>
-      <guid isPermaLink="false">modelscope-2612.20204</guid>
-      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
-      <description>⭐4.4 影响力400 | 计算机视觉、自然语言处理、多模态大模型、模型量化、低秩校正
-本文提出OQER（Output-Weighted Quantization Error Reconstruction）方法，一种无需训练的低秩校正技术，用于修复低比特量化视觉语言模型（VLM）中的量化误差。该方法通过结合输入激活统计量与输出梯度二阶矩，对量化残差进行加权截断SVD分解，在有限存储预算下优先修复影响答案边界的误差方向，从而最大化与FP16教师模型的答案一致性。实验表明，在3比特LLaVA-1.5-7B上，OQER以极小的额外存储开销显著优于现有激活加权校正方法。</description>
+      <title>The minimax regret of convex bandits on an interval｜区间上凸 Bandit 问题的极小极大遗憾</title>
+      <link>https://modelscope.cn/papers/2612.22929</link>
+      <guid isPermaLink="false">modelscope-2612.22929</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <description>⭐4.5 影响力400 | 机器学习、在线学习、Bandit 算法、凸优化、理论分析
+本文研究了一维区间上凸 Bandit 优化问题的极小极大期望遗憾。作者证明了在 T 轮博弈中，当凸损失函数从 [0,1] 映射到 [0,1] 时，针对事后最佳固定点的极小极大期望遗憾的阶为 √(T log(2T))。即使在博弈前固定的确定性二次多项式序列下，该速率依然成立。对于固定的未知损失函数且噪声条件方差有界的情形，遗憾阶可严格改进至 √T。论文通过基于块的检验论证给出下界，并利用 Bubeck 等人的贝叶斯约化方法结合二进区间上的线性权重外推割线来证明上界，最后使用 Lean 4 对上下界进行了形式化验证。</description>
     </item>
     <item>
-      <title>Monitoring Quantitative Robustness｜Monitoring Quantitative Robustness：监测定量鲁棒性</title>
-      <link>https://modelscope.cn/papers/2612.20215</link>
-      <guid isPermaLink="false">modelscope-2612.20215</guid>
-      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
-      <description>⭐4.5 影响力460 | 机器学习、运行时验证、鲁棒性监测、公平性、形式化方法
-本文提出了一种用于监测黑盒决策系统鲁棒性与个体公平性的新型运行时验证框架。其核心创新在于引入了定量不一致性分数（ic-score），该分数基于局部 Lipschitz 常数，将鲁棒性从传统的二元判定转化为连续谱度量，无需手动设定距离阈值。作者设计了基于 k-近邻搜索的任意时间（anytime）局部与全局监测算法，能够在处理输入输出流时逐步收紧分数的上下界，并支持在任意时刻中断以获取有效近似。此外，框架还引入了时间折扣机制以应对模型动态更新或重训练带来的历史依赖问题。实验表明，该监测器可在合理计算资源下处理数百万条真实数据流，并在图像分类、表格公平性及大语言模型决策等多个场景中有效量化鲁棒性程度。</description>
+      <title>TorchTomo: Differentiable Scan Geometry for CT Self-Calibration and Motion Recovery｜TorchTomo：用于CT自校准与运动恢复的可微扫描几何</title>
+      <link>https://modelscope.cn/papers/2612.22915</link>
+      <guid isPermaLink="false">modelscope-2612.22915</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <description>⭐4.4 影响力400 | 计算机视觉、医学影像、图像重建、可微编程、几何校准
+本文提出了TorchTomo，一个基于PyTorch和CUDA的开源可微分算子库，专为二维计算机断层扫描（CT）设计。该库将每视角角度、探测器与源偏移以及扇束距离作为前向投影器、精确离散伴随算子、反投影和滤波反投影（FBP）四个算子的可训练参数。通过结合这些算子的几何梯度，TorchTomo实现了无需真实参考数据的自校准和逐视角运动估计。实验表明，该方法在旋转中心校准上达到了0.031像素箱以内的精度，且比精细网格搜索快2.5至3.5倍；在模拟运动中联合估计位移和角度可将角度误差大致减半，重建PSNR与真实几何相差不到0.04 dB。此外，其CUDA实现的几何梯度计算仅需毫秒级时间，比现有方法快30至60倍，伴随缺陷低至约10^{-10}。</description>
     </item>
     <item>
-      <title>Multi-Resolution Generation of Electronic Health Records｜电子健康记录的多分辨率生成</title>
-      <link>https://modelscope.cn/papers/2612.20196</link>
-      <guid isPermaLink="false">modelscope-2612.20196</guid>
-      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
-      <description>⭐4.4 影响力430 | 机器学习、医疗健康、电子健康记录、时间序列生成、临床预测
-本文提出了 MuRGEHR（Multiple Resolution Generation of Electronic Health Records）框架，用于高效生成多时间分辨率的电子健康记录（EHR）。MuRGEHR 将 EHR 时间序列建模为表示不同时间分辨率的层次化 token 序列，采用从粗到细的方式生成未来临床轨迹。该模型是一个仅解码器的 Transformer，包含4层、4个注意力头、隐藏维度256，使用加权二元交叉熵损失进行训练。在 MIMIC-IV、EHR-SHOT 和 Hospital A 三个数据集上的实验表明，MuRGEHR 在风险分层等下游临床任务中取得了与事件流基线相当的性能，同时显著降低了生成计算成本（token 数量和推理延迟），并支持基于多分辨率一致性的不确定性估计。</description>
+      <title>L1 Optimal Control of Positive Systems with Jump Diffusions｜带跳跃扩散的正系统 $L_{1}$ 最优控制</title>
+      <link>https://modelscope.cn/papers/2612.22870</link>
+      <guid isPermaLink="false">modelscope-2612.22870</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <description>⭐4.4 影响力430 | 控制理论、随机控制、正系统、最优控制、运筹学
+本文提出了一类受乘性布朗噪声和状态/输入依赖的随机离散事件（跳跃扩散）驱动的正系统的 $L_{1}$ 最优控制问题。研究证明了正象限的前向不变性，并针对有限时域和长期平均无限时域问题给出了显式解：有限时域的值函数关于状态是仿射的，最优策略为切换线性状态反馈；无限时域的最优平均成本与初始状态无关，可通过线性规划求解代数方程获得静态线性状态反馈。此外，论文证明了值函数和最优策略仅依赖于事件的平均效应，并通过种群收获和医院感染控制两个应用实例验证了方法的有效性。</description>
     </item>
     <item>
-      <title>PHABS: A Handheld Haptic Device for Force-Annotated Bimanual Teleoperation Data｜PHABS：一种用于力标注双臂遥操作数据的手持式触觉设备</title>
-      <link>https://modelscope.cn/papers/2612.20216</link>
-      <guid isPermaLink="false">modelscope-2612.20216</guid>
-      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
-      <description>⭐4.4 影响力430 | 机器人学、人机交互、触觉反馈、遥操作、模仿学习
-本文提出了PHABS（Portable Haptic Assisted Bimanual System），一种重1.94千克的手持式自接地触觉设备，专为双臂遥操作数据采集设计。该设备通过共享导轨上的两个夹持器，同时渲染双手间的内部挤压力与单手握力，解决了现有遥操作接口缺乏力反馈导致操作员施加过大力量、损坏易碎物体并污染训练数据的问题。PHABS采用maxon直流电机与T-Motor云台电机驱动，结合Teensy 4.1微控制器与多传感器融合，在500 Hz控制回路下实现低延迟力渲染。基于MuJoCo仿真环境的10人用户研究表明，内部力反馈将中位施力从5.81 N降至3.02 N，握力反馈将易碎鸡蛋的捏碎率从33%降至6%，显著提升了遥操作演示数据的质量与安全性。</description>
+      <title>Auditing the Winner: An Upper Bound on What Critic Disagreement Adds Beyond the Selector on SWE-Agent Trajectories｜审计胜出者：SWE-Agent 轨迹上评论者分歧相比选择器所能增加的上界</title>
+      <link>https://modelscope.cn/papers/2612.22849</link>
+      <guid isPermaLink="false">modelscope-2612.22849</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <description>⭐4.3 影响力380 | 软件工程、代码智能体、奖励模型、模型评估、静默失败检测
+本文针对基于 best-of-n 选择的代码智能体（SWE-Agent）轨迹，系统评估了使用独立评论者面板的分歧度作为静默失败检测信号的有效性。研究在 SWE-bench Verified 和 SWE-bench Multilingual 两个基准的46个仓库上发现，35%至45%被提交的轨迹属于静默失败（智能体声称完成、评分模型认可但测试未通过）。通过预注册实验与留一仓库交叉验证，结果表明将评论者分歧度加入选择器分数后，AUROC 增量接近于零甚至为负，未能提供可复制的检测增益。论文提出了一种可复用的选择条件验证协议，并揭示了经典静态分析特征同样无法有效区分该群体中的通过与失败轨迹。</description>
     </item>
     <item>
-      <title>Aspirational Safety: Appraising OpenAI's Safety Case for Frontier AI Training｜愿景式安全：评估 OpenAI 前沿 AI 训练的安全论证</title>
-      <link>https://modelscope.cn/papers/2612.20208</link>
-      <guid isPermaLink="false">modelscope-2612.20208</guid>
-      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
-      <description>⭐4.2 影响力400 | 人工智能安全、AI 治理、安全论证、可信 AI、系统工程
-本文系统评估了 OpenAI 提出的前沿 AI 模型训练安全论证框架（Safety Case Framework, SCF）。作者采用目标结构化表示法（Goal Structuring Notation, GSN）对 SCF 中的技术保障措施模块进行建模，涵盖对齐训练、隔离与监控三大防线。研究指出该框架在顶层安全声明、危害界定及不可接受伤害识别等方面仍存在不足，并强调需要清晰定义、开放且可审计的安全论证来为嵌入式评估人员和外部审计人员提供系统性风险审查依据。</description>
+      <title>Spotlight-WAM: Interaction Grounding for Few-Shot Robot Manipulation｜Spotlight-WAM：面向少样本机器人操作的交互接地方法</title>
+      <link>https://modelscope.cn/papers/2612.22905</link>
+      <guid isPermaLink="false">modelscope-2612.22905</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <description>⭐4.5 影响力420 | 机器人学、计算机视觉、少样本学习、机器人操作、世界模型
+本文提出了Spotlight-WAM，一种通过“交互接地”（interaction grounding）先验提升世界-动作模型（WAMs）在少样本机器人操作任务中性能的方法。该方法利用有符号距离场（SDF）构建接地图，显式指定每个子任务阶段应操作的“活动目标”，并将该图同时作为策略输入和联合预测目标。此外，论文设计了一个免训练的接地估计器，结合视觉语言模型（VLM）、指向模型和视频分割模型来识别与跟踪目标。实验表明，在LIBERO、RoboTwin基准及真实双臂机器人上，仅使用单条演示即可大幅降低目标选择错误率，其收益可与大规模机器人预训练相媲美且具有互补性。</description>
     </item>
     <item>
-      <title>Quadratic Lower Bound for Recursive Teaching Dimension of Finite VC Classes｜有限VC类递归教学维度的二次下界</title>
-      <link>https://modelscope.cn/papers/2612.20212</link>
-      <guid isPermaLink="false">modelscope-2612.20212</guid>
-      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
-      <description>⭐4.6 影响力400 | 机器学习、计算学习理论、组合数学、VC维度、教学维度
-本文解决了Simon和Zilles在COLT 2015提出的一个开放问题，证明了对于足够大的整数d，存在VC维度为d的有限概念类，其最小教学维度达到Ω(d²)。由此确立了有限VC维度为d的概念类的最大递归教学维度（RTD）恰好为Θ(d²)，与Hu等人此前给出的O(d²)上界相匹配，并证明了Compton等人研究的贪心教学算法的最优性。论文通过基于有限域的纯组合构造方法完成了该理论证明。</description>
+      <title>DeepPCB: Can AI Models Function as Practical PCB Co-Designers?｜DeepPCB：AI模型能否作为实用的PCB协同设计者？</title>
+      <link>https://modelscope.cn/papers/2612.22897</link>
+      <guid isPermaLink="false">modelscope-2612.22897</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <description>⭐4.4 影响力400 | 人工智能、电子设计自动化、基准测试、印刷电路板设计、大语言模型评估
+本文提出了DeepPCB基准测试，旨在评估AI大语言模型在印刷电路板（PCB）布局设计中的实际工程能力。该基准包含从11个开源硬件设计中提取的14个PCB布局任务，由电气工程师定义了107项针对元件放置和布线的工程标准。研究评估了六个AI模型（包括GPT-6.2 Astra、Claude Fable 5.2等）在KiCad环境中独立完成布局的能力。结果表明，虽然97%的布局实现了完全连接并通过了设计规则检查（DRC），但仅有31%的布局满足所有适用的工程标准，揭示了当前AI模型在综合应用电气、热管理和信号完整性等工程知识方面的显著不足。</description>
     </item>
     <item>
-      <title>Where Does AI Fit? Integrating Generative AI into Academic Work｜AI 应置于何处：将生成式 AI 融入学术工作</title>
-      <link>https://modelscope.cn/papers/2612.20210</link>
-      <guid isPermaLink="false">modelscope-2612.20210</guid>
-      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
-      <description>⭐4 影响力380 | 人机交互、生成式人工智能、学术信息行为、定性研究
-本文通过半结构化访谈研究了17名来自不同学科背景的学术工作者（包括教师、研究生、学术支持人员和图书馆员）如何将生成式 AI（GAI）整合到学术工作中。研究探讨了 GAI 在信息发现、学术写作、编程支持和教学准备中的应用，以及用户如何评估 AI 生成的内容并决定限制或避免使用 AI 的情境。论文提出了针对学术 AI 工具的设计建议，强调应使验证过程更便捷、让 AI 的修改可见且可逆，从而帮助用户保持对学术判断的控制权。</description>
+      <title>Convergence of explicit finite volume schemes for stochastic scalar conservation laws with superlinear flux and linearly growing multiplicative noise｜具有超线性通量和线性增长乘性噪声的随机标量守恒律显式有限体积格式的收敛性</title>
+      <link>https://modelscope.cn/papers/2612.22866</link>
+      <guid isPermaLink="false">modelscope-2612.22866</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <description>⭐4.4 影响力400 | 应用数学、数值分析、随机偏微分方程、有限体积方法、守恒律
+本文研究了在N维环面上，由柱状Wiener过程驱动的、具有超线性通量和线性增长乘性噪声的随机标量守恒律的显式有限体积格式的收敛性问题。由于超线性通量和线性增长的噪声系数导致无法获得逐路径的L∞界，传统的CFL条件中的常数变为随机且无界的。作者借鉴了SDE和抛物型SPDE中的截断策略，引入了截断水平随网格尺寸趋于无穷的截断显式有限体积格式，并采用略强于标准确定性CFL条件的时间步长限制。通过联合界论证证明了截断被触发的概率随网格细化趋于零，从而截断格式与原格式以趋于1的概率一致。最终证明了截断格式在Lp空间中收敛到唯一的动力学解，原格式依概率收敛到同一解，并为Cauchy问题提供了构造性的存在性证明。</description>
     </item>
     <item>
-      <title>AlignTac: Learning Precise Contact Geometry and Pose from Sparse Labels｜AlignTac：从稀疏标签中学习精确的接触几何与位姿</title>
-      <link>https://modelscope.cn/papers/2612.20198</link>
-      <guid isPermaLink="false">modelscope-2612.20198</guid>
-      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
-      <description>⭐4.4 影响力420 | 机器人学、计算机视觉、机器学习、触觉感知、位姿估计
-AlignTac 是一种面向视觉触觉传感器的自监督学习方法，旨在仅使用少量标定接触样本即可学习精确的接触深度、表面法线和物体位姿。该方法通过网格到图像的配准（渲染-比较细化）训练一个轻量级对齐器，利用未标定图像生成伪标签，并结合置信度门控机制筛选高质量密集监督信号。在传感器重新安装后，仅需每个物体 25 个标定触点（约 8% 的标签量），AlignTac 即可超越使用全量标定数据训练的基线模型，并支持测试时对齐（TTA）进一步提升位姿估计精度。</description>
+      <title>Attaining the limits of quantum hypothesis testing: Optimal errors up to constant factors｜达到量子假设检验的极限：常数因子内的最优误差</title>
+      <link>https://modelscope.cn/papers/2612.22836</link>
+      <guid isPermaLink="false">modelscope-2612.22836</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <description>⭐4.6 影响力450 | 量子信息、量子假设检验、信息论、数学物理
+本文研究了量子假设检验（量子Stein引理）中区分两个量子态的问题。作者证明了假设检验相对熵的三阶渐近展开，确定了在固定有限维量子态、支撑包含及正相对熵方差条件下，最优第二类误差概率的对数修正项为(1/2)log n，且余项为O(1)。该结果通过Schur-Weyl对偶性构造显式测量方案实现，并进一步应用于经典通信、纠缠辅助经典通信、量子通信和私密通信的一次性编码界改进，以及非对称样本复杂度的精确刻画。</description>
     </item>
     <item>
-      <title>On Measuring Alignment and Pluralism in Large Language Models｜大语言模型中对齐与多元主义的度量研究</title>
-      <link>https://modelscope.cn/papers/2612.20197</link>
-      <guid isPermaLink="false">modelscope-2612.20197</guid>
-      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
-      <description>⭐4.2 影响力400 | 自然语言处理、大语言模型评估、模型对齐、多元主义、心理健康
-本文提出了一种用于衡量大语言模型（LLM）‘多元对齐’能力的评估框架，旨在区分模型间真正的语义共识与机械的重复记忆模式。作者引入了三个互补指标：Purity（纯度，通过聚类嵌入参考响应来衡量模型间的语义一致性）、Discoverable Memorization Score（DMS，可发现记忆分数，通过前缀条件生成衡量模型对自身响应的复现程度）以及ParaScore（释义分数，衡量模型在释义条件下的语义保持能力）。研究在心理健康数据集IMHI和价值观数据集ValuePrism上对LLaMA、Mistral、Ministral、Phi和Pythia等多个模型家族进行了评估，揭示了不同提示条件和前缀长度下模型响应多样性与一致性的复杂模式。</description>
+      <title>Where Zero Coverage Stops Binding: Single-Shot Routing from 0.27B to 4.3B｜零覆盖何时不再受限：从0.27B到4.3B的单次路由研究</title>
+      <link>https://modelscope.cn/papers/2612.22896</link>
+      <guid isPermaLink="false">modelscope-2612.22896</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <description>⭐4.2 影响力350 | 机器学习、自然语言处理、模型路由、小型语言模型、基准评测
+本文研究了在全部由小型语言模型（SLM，参数量从0.27B到4.3B）组成的模型池中，单次路由（single-shot routing）所能获得的理论准确率上限。作者指出，‘零覆盖’（即池中所有模型均无法正确回答的样本比例）是限制路由增益的核心瓶颈。在约0.3B参数规模的模型池中，43%至63%的样本处于零覆盖状态；当规模提升至约4B时，GSM8K上的零覆盖率降至5.1%，但MATH-500上仍高达21.6%。论文提出了一种难度感知的排列检验零假设方法，用于检测多项选择题中因随机猜测而虚高的联合准确率，并在四个基准测试上对22个指令微调模型进行了全面评估。研究表明，归一化神谕差距随模型规模增长主要源于零覆盖集的缩小，而非模型间互补性的增强。</description>
     </item>
     <item>
-      <title>Visual Reasoning in Foundation Models: A Unified Decision-Theoretic Framework, Empirical Analysis, and Research Roadmap｜基础模型中的视觉推理：统一决策理论框架、实证分析与研究路线图</title>
-      <link>https://modelscope.cn/papers/2612.20089</link>
-      <guid isPermaLink="false">modelscope-2612.20089</guid>
-      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
-      <description>⭐4.6 影响力440 | 计算机视觉、多模态大模型、视觉推理、强化学习、智能体视觉
-本文将视觉推理形式化为受计算约束的主动感知推断，提出了一个统一的决策理论框架（率-失真-计算目标函数），将多模态基础、潜在推理、智能体视觉、视频推理和高效推理五大研究方向统一在同一数学表述下。论文对1039篇文献和127个开源仓库进行了系统性审计，从理论上证明了仅依赖结果的强化学习中的梯度归因失衡、连续潜在状态的反馈带宽与坍塌权衡、有界记忆视频压缩的错误下界以及固定感知下的认知过度思考等问题，并提出了包含六个可检验开放问题的2026至2028年条件门控研究路线图。</description>
+      <title>Adaptive Skyrmion Transport Through Disordered Pinning Landscapes Using Reinforcement Learning｜基于强化学习的无序钉扎景观中自适应 Skyrmion 输运</title>
+      <link>https://modelscope.cn/papers/2612.22908</link>
+      <guid isPermaLink="false">modelscope-2612.22908</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <description>⭐4.2 影响力400 | 凝聚态物理、机器学习、强化学习、自旋电子学、Skyrmion 动力学
+本文提出了一种基于强化学习（RL）的控制器，用于在无需预先了解缺陷位置或属性的情况下，实现磁性 Skyrmion 在无序钉扎景观中的可靠自适应输运。该控制器仅根据近期 Skyrmion 运动和先前施加的电流方向来动态调整驱动电流方向。研究表明，仅在单缺陷上训练的策略可通过迁移学习和课程学习泛化至多缺陷景观，且对未见过的缺陷强度和空间范围具有鲁棒性。与朴素恒定方向驱动相比，RL 控制器的成功率大幅提升，其平均输运时间接近拥有完整景观信息的全知数值优化最短时间基准。</description>
     </item>
     <item>
-      <title>Beyond Performance: Evaluating LLM Explanations and Errors in CrowdRE Requirement Classification｜超越性能：评估 CrowdRE 需求分类中 LLM 的解释与错误</title>
-      <link>https://modelscope.cn/papers/2612.18255</link>
-      <guid isPermaLink="false">modelscope-2612.18255</guid>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-      <description>⭐4.2 影响力400 | 软件工程、自然语言处理、需求工程、大语言模型评估、文本分类
-本文针对众包需求工程（CrowdRE）场景，系统评估了四款开源大语言模型（Gemma-3-12B、Gemma-3-27B、Llama-3.3-70B、Qwen2.5-72B）在软件需求领域分类任务中的表现。研究不仅关注传统的分类性能指标（Macro-F1），还首次引入解释质量评估（CTC、BERTScore、ROUGE-L），并对879个错误分类实例进行了基于解释的错误分析，提出了包含幻觉、表面特征依赖、错误逻辑规则和分解推理失败四类错误的分类体系。实验涵盖二分类、三分类、四分类和五分类共七项任务，并对比了增强零样本（EZS）、少样本推理（FSR）和事实核查清单（FCL）三种提示策略的效果。</description>
+      <title>The Integrality Gap for Path TSP is 3/2｜Path TSP 的整数性间隙为 3/2</title>
+      <link>https://modelscope.cn/papers/2612.22861</link>
+      <guid isPermaLink="false">modelscope-2612.22861</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <description>⭐4.7 影响力350 | 理论计算机科学、组合优化、图论、近似算法、旅行商问题
+本文证明了度量 s-t Path TSP（路径旅行商问题）的标准 Held–Karp 线性规划松弛的整数性间隙恰好为 3/2，匹配了已知的下界并改进了 Zhong（2020）提出的 1.5273 的上界。证明是构造性的：作者提出了一个确定性多项式时间算法，能够将任意可行的 LP 解舍入为一条从 s 到 t、访问每个顶点恰好一次且代价不超过 3/2 倍 LP 目标值的哈密顿路径。该工作还引入了加强的圈分解引理（Cycle Decomposition Lemma），并利用加权拟阵交和分层最短路计算实现了算法的去随机化。此外，该结果还将 Prize-Collecting Stroll 问题的 LP 相对近似比改进至 1.6659。</description>
     </item>
     <item>
-      <title>DartMoQP: A Unified Framework for Mixed-Precision Quantization and Pruning of Mixture-of-Experts Models｜DartMoQP：面向混合专家模型的混合精度量化与剪枝统一框架</title>
-      <link>https://modelscope.cn/papers/2612.18252</link>
-      <guid isPermaLink="false">modelscope-2612.18252</guid>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-      <description>⭐4.5 影响力400 | 人工智能、自然语言处理、模型压缩、混合专家模型、量化与剪枝
-本文提出 DartMoQP，一个面向混合专家（MoE）架构的统一混合精度量化与结构化剪枝框架。该框架在微专家粒度上运行，将0比特（即剪枝）视为常规位宽候选，并在量化器自身的代理损失空间中进行定价；通过在对数域拟合二次函数来外推0比特损失，无需额外前向传播。框架采用输入流形感知的灵敏度度量（针对旋转量化器使用内积损失，针对逐行量化器使用Hessian感知损失），并通过精确的全局动态规划算法在各微专家之间分配比特预算，同时施加非递增位宽约束以保证部署规整性。实验表明，DartMoQP 在五个 MoE 模型上于0.5至3 bpw范围内均达到最优性能，并提供了基于 Triton 的原型混合精度推理内核。</description>
+      <title>BlitzRank++ with Decision Models: Effective Reranking at Lower Cost｜BlitzRank++与决策模型：以更低成本实现高效重排序</title>
+      <link>https://modelscope.cn/papers/2612.22833</link>
+      <guid isPermaLink="false">modelscope-2612.22833</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <description>⭐4.5 影响力470 | 信息检索、重排序、决策模型、自然语言处理
+本文提出了BlitzRank++，一种增强的列表式调度算法，通过自适应选择候选子集并利用分数差距和循环打破边距来解决冲突比较。该算法与决策模型（如Jev、pplx-decider等）结合使用，无需任务特定微调即可实现高效重排序。研究在TREC DL、BEIR、BRIGHT和Mr. TyDi四个基准的24个数据集上进行了全面评估，结果表明最便宜的决策模型pplx-decider在四基准平均nDCG@10上分别超越Cohere Rerank 5 Pro和Voyage rerank-3达1.8和0.6个点，且API成本仅为其59%和52%。</description>
     </item>
     <item>
-      <title>One More Look and It'll Explode: LLM-Controlled Robots Lose Reachable Goals Before They Look Again｜再看一眼就会爆炸：LLM控制的机器人在再次观察前失去可达目标</title>
-      <link>https://modelscope.cn/papers/2612.18240</link>
-      <guid isPermaLink="false">modelscope-2612.18240</guid>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-      <description>⭐4.5 影响力400 | 机器人学、大语言模型、运动规划、可达性分析、具身智能
-本文研究了大语言模型（LLM）控制机器人进行快速精确操作时，因推理延迟高而动作执行快所导致的“可达性”（reachability）丧失问题。作者发现GPT、Gemini和Claude等LLM在首次下达命令时，往往会在获得下一次传感器读数前就使原本可达的目标变得不可达。为此，论文提出了iKUN（Intervene to Keep goals reachable Until the Next observation）系统，通过基于开发布局的“影子”机制和冻结门控规则，在不增加额外模型调用的前提下替换高风险的首次命令。理论上，论文建立了覆盖定律、视界定律和保持定理，形式化刻画了信息延迟对成功率的影响。实验表明，iKUN将首步损失从57降至20（共189个决策），成功率提升13.0个百分点，每次模型调用的成功数提高26%，且仅需2.8毫秒CPU时间。</description>
+      <title>Neural Learnability and Verifier Information Efficiency of Substructural Logic Under Zero-Code Pretraining Priors｜零代码预训练先验下子结构逻辑的神经可学习性与验证器信息效率</title>
+      <link>https://modelscope.cn/papers/2612.22881</link>
+      <guid isPermaLink="false">modelscope-2612.22881</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <description>⭐4.4 影响力400 | 机器学习、自然语言处理、代码生成、量子计算、形式化验证
+本文研究了Transformer语言模型在零代码预训练先验下是否真正习得子结构逻辑不变量（无限制的结构使用、仿射的最多一次所有权以及线性的恰好一次量子资源守恒）。作者将规范稳定器有向无环图（ResourceFlowDAG）一对一编译为Structural Python、Affine Rust和Linear Stim三种同构表示，并在TPU v5e上训练受控的1B参数DataDecide检查点。通过四路形式化验证器和反事实反捷径测试套件，论文揭示了仿射所有权的3.9倍词元冗长税如何导致生成截断，并证明线性Stim电路下的资源违规率（RVR）是分布外泛化的主要失败模式。研究还利用残差流线性探针分析了模型的潜在状态跟踪能力，并为子结构LLM评估提出了三项方法论指南。</description>
     </item>
     <item>
-      <title>A Periodic Fundamental Lemma and Exact Input Reconstruction｜周期性基本引理与精确输入重构</title>
-      <link>https://modelscope.cn/papers/2612.18256</link>
-      <guid isPermaLink="false">modelscope-2612.18256</guid>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-      <description>⭐4.5 影响力430 | 控制理论、信号处理、数据驱动控制、线性系统、系统辨识
-本文提出了Willems基本引理的周期性对应版本——Periodic Fundamental Lemma，并建立了在无需显式系统模型的情况下从输出数据精确重构输入的条件。研究针对离散时间线性时不变（LTI）系统，利用循环矩阵和离散傅里叶变换（DFT）将周期轨迹的行为空间分解为独立频率分量，证明了在联合输入-输出秩条件成立时，记录周期的循环移位可以张成系统的周期行为空间。此外，论文给出了基于快速傅里叶变换（FFT）的高效频域重构算法，其计算和存储开销均优于时域伪逆方法，并探讨了该理论在已知周期零动态攻击安全分析中的应用。</description>
+      <title>SeeNN Visualizer: A Holistic Way to Interpret Convolutional Neural Networks｜SeeNN Visualizer：一种整体解释卷积神经网络的方法</title>
+      <link>https://modelscope.cn/papers/2612.22894</link>
+      <guid isPermaLink="false">modelscope-2612.22894</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <description>⭐4 影响力350 | 人机交互、计算机视觉、可解释人工智能、神经网络可视化、深度学习
+本文提出了 SeeNN Visualizer，一个开源的交互式 Web 可视化与可解释性工具，专门用于实时观察和分析卷积神经网络（CNN）的训练过程。受 TensorFlow Playground 启发，该系统弥补了现有 CNN 可视化工具仅关注静态权重的不足，允许用户在训练过程中实时监控卷积核的演化、调整网络架构与超参数、选择不同数据集，并通过自定义输入绘制来观察各层激活响应。此外，系统利用 UMAP 将测试集和用户自定义输入投影到二维潜在空间，直观展示训练对数据聚类的影响。用户研究结果表明，该工具在帮助理解 CNN 抽象概念方面具有较高的教育价值。</description>
     </item>
     <item>
-      <title>On Policy Gradient Dynamics in Linear Quadratic Games｜线性二次博弈中的策略梯度动力学研究</title>
-      <link>https://modelscope.cn/papers/2612.18251</link>
-      <guid isPermaLink="false">modelscope-2612.18251</guid>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-      <description>⭐4.4 影响力400 | 控制理论、博弈论、多智能体强化学习、策略梯度、线性二次博弈
-本文分析了无限时域一般和线性二次（LQ）博弈中策略梯度（PG）动力学的收敛性与闭环稳定性。研究涵盖连续时间（CT）与离散时间（DT）系统，推导了博弈Hessian矩阵的闭式表达，证明了PG动力学的驻点恰好是反馈纳什均衡（FNE）。论文揭示了在局部单调或类势博弈中，局部收敛性与所选度量无关；同时通过数值方法验证了极限环可由FNE的Hopf分岔产生。此外，本文证明了vanilla PG可能在有限时间内丧失闭环稳定性，而natural PG和quasi-Newton PG在任何有限增益下均能保持闭环稳定性，为多智能体强化学习中的策略优化提供了重要的理论保障。</description>
+      <title>AE3-TL: Faster and More Exact Page-Level Table Extraction with a Real-Time Detection Transformer｜AE3-TL：基于实时检测Transformer的更快更精确页面级表格提取</title>
+      <link>https://modelscope.cn/papers/2612.22892</link>
+      <guid isPermaLink="false">modelscope-2612.22892</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <description>⭐4.3 影响力380 | 计算机视觉、文档理解、表格提取、目标检测
+本文提出AE3-TL模型，将D-FINE实时检测Transformer与用于标题和脚注的关系头相结合，实现页面级表格提取。该模型从ImageNet骨干网络出发，经过表格裁剪、全页面和链接三个阶段训练，在PubTables-v2基准的所有六项指标上均显著超越前代最佳模型POTATR，同时推理速度提升3.0倍。</description>
     </item>
     <item>
-      <title>Transforming Commodity IP Cameras into Smart Biometric Vision Nodes: A Production Hybrid Edge-Cloud Architecture for Real-Time Face Recognition｜将普通IP摄像头转化为智能生物识别视觉节点：用于实时人脸识别的生产级混合边缘-云架构</title>
-      <link>https://modelscope.cn/papers/2612.18253</link>
-      <guid isPermaLink="false">modelscope-2612.18253</guid>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-      <description>⭐4 影响力350 | 计算机视觉、人工智能、人脸识别、边缘计算、活体检测
-本文介绍了TrackingFace（生产版本v2.2.x），一个已部署的商业软件平台，旨在将普通的IP/CCTV摄像头转化为自主的智能生物识别视觉节点。该系统采用三模式混合边缘-云架构（云端、双影子基准测试、本地边缘），在标准CPU工作站上通过ONNX Runtime运行本地识别模型，并与AWS云端人脸识别并行工作。系统集成了SCRFD-10G和YuNet人脸检测器、四层演示攻击检测（PAD）流水线、选择性Conv-only INT8量化技术（将AdaFace IR-101推理速度提升约9倍），以及离线SQLite队列等生产级工程特性，实现了无需专用硬件即可进行实时、隐私保护的人脸识别与考勤管理。</description>
+      <title>Interpretability (Propositional and Mechanistic) Needs Behavior｜可解释性（命题性与机制性）需要行为</title>
+      <link>https://modelscope.cn/papers/2612.22864</link>
+      <guid isPermaLink="false">modelscope-2612.22864</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <description>⭐4.1 影响力380 | 人工智能、可解释性、大语言模型、AI行为科学、机制可解释性
+本文批判了当前用于向大语言模型（LLMs）归因信念、欲望或意图等命题态度的机制可解释性方法，指出仅依赖内部表征探测的测试不够严格。作者提出了生态敏感行为分析（Ecologically Sensitive Behavioral Analysis, ESBA）框架，主张在深入底层机制之前，应优先通过系统性地操纵部署语境并观察行为来生成和约束假设。该框架定义了LLM生态的四个变异维度（权重与系统指令、提示词、可供性、上下文窗口），并给出了区分信念与接受、欲望与训练倾向、承诺失败与Plan B推理的析因实验设计。</description>
     </item>
     <item>
-      <title>Parameter-Adaptive Value Function Approximation using Differentiable MPC｜基于可微 MPC 的参数自适应值函数近似</title>
-      <link>https://modelscope.cn/papers/2612.18248</link>
-      <guid isPermaLink="false">modelscope-2612.18248</guid>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-      <description>⭐4.5 影响力450 | 控制理论、模型预测控制、可微优化、最优控制、系统工程
-本文提出了一种无需训练的算法，利用可微优化导出的基于灵敏度的一阶泰勒展开，在系统参数发生变化时高效地自适应模型预测控制（MPC）的值函数近似。该方法避免了昂贵的完全重新计算过程，适用于学习 MPC 和随机值函数等数据驱动构造，并提供了严格的理论精度保证。数值实验表明，该方法能在极短的计算时间内恢复因参数扰动导致的性能损失。</description>
+      <title>Recovering Smooth Signals from Noisy Adaptive Measurements｜从含噪自适应测量中恢复光滑信号</title>
+      <link>https://modelscope.cn/papers/2612.22873</link>
+      <guid isPermaLink="false">modelscope-2612.22873</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <description>⭐4.4 影响力400 | 信息论、应用数学、信号处理、形式化验证
+本文研究了在n次自适应连续测量中，有一次测量精确、其余测量误差不超过1/2的条件下，如何从Sobolev椭球（等价于H^1_0(0,π)单位球）中恢复光滑信号的问题。作者证明了当精确测量最先进行时最优最坏情况L^2恢复误差为O(1/n)，最后进行时为O(2^{-n})。论文给出了等精度与非等精度情形下的上下界估计，统一了已有结果并解决了过渡区间问题，同时使用Lean 4证明助手对核心定理进行了形式化验证。</description>
     </item>
     <item>
-      <title>Imagine Beyond, Plan the Next: Future-Context Planning with Latent World Models｜超越想象，规划下一步：基于潜在世界模型的未来上下文规划</title>
-      <link>https://modelscope.cn/papers/2612.18243</link>
-      <guid isPermaLink="false">modelscope-2612.18243</guid>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-      <description>⭐4.4 影响力400 | 机器人学、视觉规划、潜在世界模型、长时域任务规划、强化学习
-本文提出了 Future Context Planning（FCP），一种用于长时域视觉规划的闭环框架。FCP 通过冻结的潜在世界模型将未来上下文生成与近期子目标求解解耦：Future Context Generator（FCG）利用条件流匹配联合预测有序的未来潜在状态序列以表示候选任务延续；Future-Guided Subgoal Solver（FGSS）则在固定未来上下文的条件下生成下一个局部目标。该方法在六个仿真操作与导航环境以及物理机器人 PushT 实验中均显著优于 SAGE、LeWM、H-JEPA 等基线方法。</description>
+      <title>Improved Approximation Ratio for the (1,2)-TSP via an Asymptotically Tight Analysis of $k$-Opt｜通过 k-Opt 的渐近紧分析改进 (1,2)-TSP 的近似比</title>
+      <link>https://modelscope.cn/papers/2612.22863</link>
+      <guid isPermaLink="false">modelscope-2612.22863</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <description>⭐4.4 影响力400 | 理论计算机科学、组合优化、近似算法、图论、旅行商问题
+本文研究了边权仅为 1 或 2 的特殊旅行商问题 (1,2)-TSP。作者证明了 k-Opt 局部搜索算法在该问题上的近似比上界为 11/10 + O(1/log(k))，该渐近上界与已知的 11/10 下界相匹配，从而确立了 k-Opt 在 (1,2)-TSP 上的渐近最优近似比。对于任意给定的 ε&gt;0，选取足够大的常数 k 即可得到多项式时间的 (11/10+ε)-近似算法，优于此前已知的最佳近似比 8/7。</description>
     </item>
     <item>
-      <title>A fourth order MUSCL scheme based on polynomial reconstructions｜基于多项式重构的四阶MUSCL格式</title>
-      <link>https://modelscope.cn/papers/2612.18247</link>
-      <guid isPermaLink="false">modelscope-2612.18247</guid>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-      <description>⭐4.3 影响力350 | 计算流体力学、数值分析、偏微分方程数值解、可压缩流动模拟
-本文提出了一种用于可压缩Navier-Stokes方程的四阶MUSCL格式（M432）。该格式在光滑流动区域通过特征空间中基于面的多项式重构过程实现四阶精度，并在激波和接触间断附近使用多斜率MUSCL方法作为二阶骨架方法。论文引入了新的光滑性指示器函数，根据局部马赫数动态调整阈值，逐波切换高阶与低阶重构，从而在保证稳定性的同时最大化精度。该方法避免了传统WENO格式中计算代价高昂的权重计算过程，是一种更轻量的高阶替代方案。</description>
+      <title>Explicit Lower Bounds on Multiplicative Complexity｜乘法复杂度的显式下界</title>
+      <link>https://modelscope.cn/papers/2612.22834</link>
+      <guid isPermaLink="false">modelscope-2612.22834</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <description>⭐4.7 影响力430 | 理论计算机科学、计算复杂性、布尔电路、电路下界
+本文研究了布尔函数的乘法复杂度（即在允许任意仿射操作的前提下，计算该函数所需的最少二元AND门数量）。作者证明了对于k-方向仿射分散器（k-directional affine disperser），其单输出布尔函数的乘法复杂度下界为(3/2)n - k，从而打破了自1987年以来近四十年未被突破的n-1下界障碍。结合Li和Zhong构造的O(log n)-方向仿射分散器，得到了P类中显式单输出函数族f_n的乘法复杂度下界为(3/2)n - O(log n)。此外，通过结合Boyar和Find的输出消除论证，将多输出函数F_n的显式下界从2n-3提升至(5/2)n - O(log n)。论文还披露了使用GPT-6.2 Astra、Claude Opus 5.5和Gemini Neon等AI模型辅助方法生成、证明推导与写作。</description>
     </item>
     <item>
-      <title>Management-Driven AI Agent Teams for Accelerating Computational Engineering Research｜管理驱动的AI智能体团队加速计算工程研究</title>
-      <link>https://modelscope.cn/papers/2612.18238</link>
-      <guid isPermaLink="false">modelscope-2612.18238</guid>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-      <description>⭐4.6 影响力430 | 人工智能、多智能体系统、计算工程、自动化机器学习、大语言模型应用
-本文提出了一种管理驱动的多智能体框架，利用大语言模型（LLM）智能体团队自主加速计算工程研究中的方法开发。该框架包含三个嵌套循环：超参数调优、方法开发和研究管理。专业智能体负责提出、实现和审查候选方法，而管理者智能体将研究管理模型转化为决策规则，用于选择研究方向、分配计算资源和决定停止时机。系统通过确定性编排器、事件溯源日志和四级记忆架构确保运行的可靠性与可追溯性，并防止LLM幻觉。在渗流分割、探地雷达正向建模代理和隧道衬砌物理信息神经网络（PINN）三个计算工程任务上，该冻结框架无需人工干预即可超越近期人类专家方法，且平均每次运行LLM成本仅约57美元。</description>
+      <title>The Three-Body Problem is Computationally Hard｜三体问题是计算困难的</title>
+      <link>https://modelscope.cn/papers/2612.22767</link>
+      <guid isPermaLink="false">modelscope-2612.22767</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <description>⭐4.9 影响力470 | 计算复杂性理论、理论计算机科学、数学物理、经典力学、动力系统
+本文证明了经典牛顿引力下的三体问题在标准计算模型中是PSPACE-hard的。作者通过将真量化布尔公式（TQBF）归约到三体问题，利用两个天体围绕第三个更重天体运行时的相互引力偏转来编码逻辑运算，从而证明：即使输入为有理数、轨迹保证无碰撞且预测时间为固定常数，也不存在多项式时间算法能够在指数级近似因子内预测任意两天体之间的距离。该证明借助AI辅助发现，并使用Lean定理证明器进行了形式化验证。</description>
     </item>
     <item>
-      <title>A Cycle-Consistent Generative Meta Learning Model Using Limited Data for Intelligent Fault Diagnosis｜基于有限数据的循环一致生成式元学习智能故障诊断模型</title>
-      <link>https://modelscope.cn/papers/2612.18241</link>
-      <guid isPermaLink="false">modelscope-2612.18241</guid>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-      <description>⭐4.2 影响力380 | 机器学习、故障诊断、生成对抗网络、元学习、小样本学习
-本文提出了CycleML-AC，一种面向小样本场景的智能故障诊断方法。该模型将Cycle-GAN与MAML（模型无关元学习）框架相结合，通过构建多个训练子集并在其上训练基础学习器，利用辅助分类器施加域一致性约束以解决生成样本学习不足的问题。此外，模型引入特征变换技术，将训练好的分类器提取的隐藏特征与原始特征融合，从而在仅有极少量故障样本的条件下实现高精度的旋转机械故障诊断。</description>
+      <title>Operator Language Model: a world model of PDEs with the precision of numerical solvers｜Operator Language Model：具有数值求解器精度的偏微分方程世界模型</title>
+      <link>https://modelscope.cn/papers/2612.22806</link>
+      <guid isPermaLink="false">modelscope-2612.22806</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <description>⭐4.8 影响力470 | 机器学习、科学计算、偏微分方程、物理信息神经网络、世界模型
+本文提出了 Operator Language Model（OLM），一个面向偏微分方程（PDEs）的世界模型。OLM 基于联合嵌入预测架构（JEPA），在算子隐空间中统一处理来自文本描述、稀疏测量或少样本示例的输入，覆盖从一维到三维的30个 PDE 族。通过结合经典数值求解器的精炼机制（rOLM），OLM 可将预测误差从百分之几降低至 10^{-11} 量级，达到求解器精度，同时推理速度远超前沿大语言模型智能体。此外，论文还引入了 OLM-EnKF 方法用于追踪随时间变化的控制方程，并在圆柱尾迹和活体小鼠脑脊液流动等真实实验数据上验证了模型的有效性。</description>
     </item>
     <item>
-      <title>CrashDefNet: Autoregressive Crash Prediction on Finite Element Meshes with Contact and Material State in the Loop｜CrashDefNet：基于有限元网格的自回归碰撞预测，融合接触与材料状态</title>
-      <link>https://modelscope.cn/papers/2612.18233</link>
-      <guid isPermaLink="false">modelscope-2612.18233</guid>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-      <description>⭐4.3 影响力350 | 机器学习、科学计算、图神经网络、碰撞仿真、有限元分析
-本文提出了 CrashDefNet，一个用于在有限元网格上进行学习式碰撞模拟的开源研究软件。该模型采用 MeshGraphNet-Transformer（MGN-T）架构，通过自回归方式逐步预测碰撞过程，并在每一步中根据预测位置重建接触边、引入解析极柱距离、将膜应力与弯曲应力及塑性应变作为材料状态反馈，同时将车辆建模为刚体。训练采用单步预测结合输入噪声注入与三步调度采样策略，有效解决了长序列自回归推演中的误差累积与发散问题。实验表明，在 OpenRadioss 保险杠横梁基准测试的全部14个测试运行中，模型在50步（100毫秒）推演内均未发散，且能正确预测车辆回弹行为。此外，论文详细评估了图处理的可扩展性，证明结合子图划分、激活检查点与 bfloat16 精度，可在单张16 GB GPU上处理高达240万节点的图。</description>
+      <title>Synthetic Outcome-Augmented Recursive Learning as a Checkpoint Ensemble: Optimal Weight Selection and Oracle Prediction｜合成结果增强递归学习作为检查点集成：最优权重选择与神谕预测</title>
+      <link>https://modelscope.cn/papers/2612.22799</link>
+      <guid isPermaLink="false">modelscope-2612.22799</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <description>⭐4.6 影响力430 | 统计学、机器学习、高维统计、集成学习、线性回归
+本文研究了递归学习（即在模型自身生成的合成数据上训练模型）的机制，提出合成结果增强的递归学习可被精确表示为沿原始梯度流训练路径的检查点带符号集成。基于该等价性，作者提出了AWARE（自适应加权合成结果增强递归集成）方法，通过凸留一法准则联合选择检查点权重，并恢复等效有限递归过程的阶段权重。理论分析证明了AWARE在固定网格和连续训练路径上的渐近预测最优性，并在模拟实验和ADNI真实数据集（DNA甲基化预测免疫细胞比例）中验证了其相较于单检查点选择和岭回归的显著优势。</description>
     </item>
     <item>
-      <title>Microcontroller-Based Automatic Winding System for Improved Accuracy and Productivity in Coil Manufacturing｜基于微控制器的自动绕线系统：提升线圈制造精度与生产效率</title>
-      <link>https://modelscope.cn/papers/2612.18242</link>
-      <guid isPermaLink="false">modelscope-2612.18242</guid>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-      <description>⭐3.8 影响力350 | 机器人学、嵌入式系统、自动化控制、电气工程、机电一体化
-本文提出了一种低成本的双轴自动绕线机（AWM）原型，用于小型变压器、电机和电感器的线圈制造。该系统基于 Arduino Mega 2560 微控制器和 CNC Shield，驱动两个 NEMA 17 步进电机实现主轴旋转与导线排线的同步运动。通过采用 Bresenham 型整数累加器算法，系统能够精确计算每层匝数与排线步数，确保绕线均匀且匝数准确。设备配备 4×4 矩阵键盘和 I2C 1602 LCD 作为人机交互界面，总硬件成本仅约 9790 BDT，适用于教学实验室和小批量生产场景。</description>
+      <title>Closing the Horizon Gaps in Sample-Efficient Offline Reinforcement Learning with Function Approximation｜弥合函数近似下样本高效离线强化学习中的视界差距</title>
+      <link>https://modelscope.cn/papers/2612.22753</link>
+      <guid isPermaLink="false">modelscope-2612.22753</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <description>⭐4.7 影响力430 | 机器学习、强化学习、离线强化学习、样本复杂度理论、马尔可夫决策过程
+本文研究了在函数近似条件下，离线强化学习的样本复杂度如何依赖于有效视界H。作者通过理论分析揭示了两个关键的视界差距：一是生成式数据访问与离线固定数据集之间的差距（H与H²），证明了该差距源于数据访问模式而非表示能力；二是拟合Q迭代（FQI）算法中最后迭代策略与非平稳逆序策略之间的差距（H⁴与H²），证明了该差距由贝尔曼目标漂移引起。论文为这些已知上界提供了匹配的下界，从而闭合了相关理论间隙。</description>
     </item>
     <item>
-      <title>SAFARI: Target-Adaptive Search over Functional Regions for Zero-Shot Object Navigation｜SAFARI：面向零样本目标导航的功能区域目标自适应搜索</title>
-      <link>https://modelscope.cn/papers/2612.18237</link>
-      <guid isPermaLink="false">modelscope-2612.18237</guid>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-      <description>⭐4.4 影响力400 | 机器人学、计算机视觉、目标导航、零样本学习、视觉语言模型
-本文提出SAFARI，一个用于零样本目标导航（ObjectNav）的框架，通过在功能区域上进行目标自适应搜索来提升导航性能。与现有方法仅在检测到目标候选后才优化视角不同，SAFARI将支持相同功能的邻近物体增量式地分组为“功能区域”，构建紧凑的局部功能上下文表示。该框架引入由视觉语言模型（VLM）引导的区域-边界推理策略，在稀疏决策点屏蔽与目标无关区域的边界，并选择相关区域中的物体进行近距离重观察，从而在显式检测前恢复可能被遗漏的目标。实验表明，SAFARI在HM3D-OVON、HM3D-v1和HM3D-v2三个基准上均取得了领先的SPL指标，并在其中两个基准上获得了最佳成功率。</description>
+      <title>The FIFO Queue Is in Common2｜FIFO 队列属于 Common2 类</title>
+      <link>https://modelscope.cn/papers/2612.22825</link>
+      <guid isPermaLink="false">modelscope-2612.22825</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <description>⭐5 影响力480 | 分布式计算、并发数据结构、共享内存算法、形式化验证
+本文解决了分布式计算领域一个悬而未决超过30年的开放性问题，证明了 FIFO 队列属于 Common2 类。作者构造了一种确定性的、无等待的、可线性化的 n 进程 FIFO 队列实现，仅使用寄存器和 test-and-set 位，且每次操作的步复杂度达到最优的 Θ(n)。此外，论文还给出了 Dequeue 操作在历史无关基对象下的 n-1 步下界，证明了索引队列的一致性数恰好为 3，并扩展至无界并发模型。所有主要定理均通过 Lean 4 进行了形式化验证，且核心数学论证由基于 Gemini 的内部工具辅助发现。</description>
     </item>
     <item>
-      <title>Optimal Joint State and Unknown Input Estimation for Linear Systems｜线性系统的最优联合状态与未知输入估计</title>
-      <link>https://modelscope.cn/papers/2612.18236</link>
-      <guid isPermaLink="false">modelscope-2612.18236</guid>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-      <description>⭐4.3 影响力400 | 控制理论、信号处理、状态估计、线性系统、随机系统
-本文针对随机离散时间线性时不变（LTI）系统，提出了一种同时估计内部状态和未知输入的最优方法。该方法基于Sundaram与Hadjicostis的最优状态估计器进行扩展，利用延迟左逆工具，允许通过更长的延迟来放宽对系统的条件要求。论文的主要贡献包括：实现状态与未知输入的同步延迟估计、处理过程噪声与测量噪声之间的潜在相关性、研究初始状态或输入未知时估计器的无偏性，以及证明无偏性和最小方差估计的收敛性分析。数值实验表明，所提方法在均方误差指标上优于现有基线方法。</description>
+      <title>Runtime Monitoring of Robot Behavior with Model-Checked Differentiable Ternary Logic Networks｜基于模型检验的可微分三元逻辑网络的机器人行为运行时监控</title>
+      <link>https://modelscope.cn/papers/2612.22822</link>
+      <guid isPermaLink="false">modelscope-2612.22822</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <description>⭐4.6 影响力430 | 机器人学、形式化验证、信号时序逻辑、运行时监控、可微分逻辑网络
+本文提出了一种用于机器人行为运行时监控的方法，将门控循环可微分三元逻辑网络（GR-DTLGN）与精确在线信号时序逻辑（STL）监控器相结合。该方法利用Kleene强三值逻辑构建复合监控器，通过覆盖门机制在精确监控器未决时由学习电路进行预测，并使用Z3 SMT求解器对有界模型检验和k-归纳法进行形式化验证，确保学习电路的行为符合规范。实验在四足机器人跑酷语料库和飞机防撞模拟器上验证了该方法的准确性、果断性及鲁棒性。</description>
     </item>
     <item>
-      <title>PTLUT-Fuse: Persistent State-Conditioned Lookup Dynamics for Efficient Infrared-Visible Video Fusion｜PTLUT-Fuse：用于高效红外-可见光视频融合的持久状态条件查找动态</title>
-      <link>https://modelscope.cn/papers/2612.18234</link>
-      <guid isPermaLink="false">modelscope-2612.18234</guid>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-      <description>⭐4.4 影响力400 | 计算机视觉、图像融合、视频处理、红外-可见光融合、查找表方法
-本文提出PTLUT-Fuse，一种轻量级（约0.027M可学习参数）、严格因果的红外-可见光视频融合框架。该框架通过固定宽度的空间状态递归总结已处理的视频前缀，并将其编码为Base Fusion LUT的连续坐标，使累积上下文能够选择主融合规则；同时引入Temporal Repair LUT与TrustGate空间控制器，对近期对齐偏差进行有界残差修正。模型仅依赖当前观测、前一持久状态和有限特征缓存进行逐帧处理，时序存储开销与序列长度无关，在多个数据集上实现了领先的融合质量、时序一致性与下游跟踪精度，且计算效率极高。</description>
+      <title>Playing to Their Strengths: Matching Task Objectives to Humanoid Motion-Tracker Capabilities｜发挥各自优势：将任务目标匹配至人形机器人运动跟踪器能力</title>
+      <link>https://modelscope.cn/papers/2612.22832</link>
+      <guid isPermaLink="false">modelscope-2612.22832</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <description>⭐4.6 影响力450 | 机器人学、人形机器人、运动控制、强化学习、多技能组合
+本文提出了 MATCHA（MAtching Task Objectives to the Capabilities of Humanoid Motion TrAckers）框架，旨在解决长视野人形机器人任务中需要多种不同能力（如精确手腕跟踪、全身物体交互、精准脚步放置等）的挑战。MATCHA 是一个学习到的调度器，能够在不重新训练的前提下，组合四个冻结的预训练运动跟踪器（SONIC、HERO-S、GAC、SceneBot）。用户或大语言模型代理只需指定全局、姿态、手腕和物体四个目标的非负权重，MATCHA 即可通过 Q 网络在 5 Hz 频率下同时选择最优跟踪器及参考动作的回退起始帧（最多回退 3 秒），以应对干扰和滞后。该方法在 IsaacSim 和 MuJoCo 仿真环境中显著优于单一跟踪器和多种基线方法，并在真实的 Unitree G1 人形机器人上成功完成了 30 次在线运行中的 </description>
     </item>
   </channel>
 </rss>

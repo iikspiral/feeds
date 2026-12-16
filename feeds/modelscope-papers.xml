@@ -4,86 +4,86 @@
     <title>ModelScope Papers</title>
     <link>https://modelscope.cn/papers</link>
     <description>魔搭社区论文雷达（自建，每 2 小时更新）</description>
-    <lastBuildDate>Wed, 16 Dec 2026 15:30:10 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 23:09:02 +0000</lastBuildDate>
     <item>
-      <title>DVFS for Small Language Model Inference on Mobile Edge Devices｜面向移动边缘设备小语言模型推理的DVFS动态电压频率调节技术</title>
-      <link>https://modelscope.cn/papers/2609.13153</link>
-      <guid isPermaLink="false">modelscope-2609.13153</guid>
-      <pubDate>Wed, 08 Jul 2026 00:00:00 +0000</pubDate>
-      <description>⭐4.4 影响力400 | 计算机体系结构、分布式计算、边缘计算、模型推理优化、动态电压频率调节
-本文提出了DVFSLM，一种专为移动边缘设备上小语言模型（SLM）推理设计的动态电压与频率调节（DVFS）系统。针对现有云端DVFS方案无法适应单GPU边缘设备、以及现有移动端DVFS缺乏亚秒级细粒度频率调节能力的问题，DVFSLM通过引入工作负载感知的功耗与延迟估计器，结合硬件性能计数器（HPC）元数据解析，解决了多处理器（GPU、CPU、EMC）协同执行时的硬件不透明性挑战。该系统作为内核与应用之间的轻量级中间件实现，在预填充阶段使用高频以最小化首字延迟，在解码阶段以50个token为决策窗口协调GPU和EMC频率，并将CPU固定在经验阈值频率，从而在满足可配置token生成截止期限的前提下最小化每token能耗。实验表明，DVFSLM自身仅消耗0.04 W功率，且在NVIDIA Jetson AGX Orin和Orin NX平台上显著优于内置调节器和最先进的学习方法GearDVFS。</description>
+      <title>Empirical Limits of Risk-Averse Reinforcement Learning versus Gas-Aware Routing in Deterministic DeFi Execution｜确定性 DeFi 执行中风险规避强化学习对比 Gas 感知路由的实证极限</title>
+      <link>https://modelscope.cn/papers/2611.27987</link>
+      <guid isPermaLink="false">modelscope-2611.27987</guid>
+      <pubDate>Mon, 18 May 2026 00:00:00 +0000</pubDate>
+      <description>⭐4.3 影响力400 | 强化学习、去中心化金融、算法交易、最优执行、最大可提取价值
+本文研究了在去中心化金融（DeFi）自动做市商（AMM）环境下的最优交易执行问题。作者构建了一个与 Gymnasium 兼容的马尔可夫决策过程（MDP），基于 Uniswap V2 恒定乘积机制和 EIP-1559 燃气费模型，并引入了受燃气成本阈值约束的最大可提取价值（MEV）三明治攻击对手。研究训练了一个结合 Rockafellar–Uryasev CVaR 惩罚和双头 Chow–Ghavamzadeh critic 的 PPO 智能体，并将其与包括 myopic gas-aware oracle 在内的四种解析基线进行对比。实验发现了一个可复现的规范博弈（reward-hacking）漏洞，修复后最强 PPO 变体仅能达到解析预言机 79% 的性能。研究表明，在具有确定性 AMM 力学的环境中，无模型 MLP 策略无法超越解析型 Gas 感知路由算法。</description>
     </item>
     <item>
-      <title>PhysMent: An Interactive Approach For LLM Reasoning In Physics Problems｜PhysMent：一种用于大语言模型物理问题推理的交互式方法</title>
-      <link>https://modelscope.cn/papers/2609.13152</link>
-      <guid isPermaLink="false">modelscope-2609.13152</guid>
-      <pubDate>Tue, 07 Jul 2026 00:00:00 +0000</pubDate>
-      <description>⭐4.5 影响力400 | 自然语言处理、计算机视觉、物理推理、智能体、基准测试
-本文提出了 PhysMent，这是首个通过持续多轮实验性对话与3D刚体物理模拟器（MuJoCo）交互来评估大语言模型（LLM）物理推理能力的基准。与提供所有信息的静态基准不同，PhysMent 要求模型通过调用26个模拟工具主动发现信息、施加力、查询物体状态并推进时间。该基准包含105个经典力学场景，涵盖13个难度-模态类别，并采用自定义的六维评分框架（正确性、效率、扎根性、动作有效性、推理多样性和泛化能力）对7个前沿模型进行了全面评估。</description>
+      <title>An Explainable Header-Centric Framework for Large-Scale Semantic Table Interpretation and Data Quality Assessment｜面向大规模语义表解释与数据质量评估的可解释表头中心框架</title>
+      <link>https://modelscope.cn/papers/2610.10541</link>
+      <guid isPermaLink="false">modelscope-2610.10541</guid>
+      <pubDate>Tue, 12 May 2026 00:00:00 +0000</pubDate>
+      <description>⭐4.1 影响力380 | 人工智能、自然语言处理、知识图谱、语义表解释、数据质量评估
+本文提出了一种可解释的、以表头为中心的元数据列类型标注（CTA）与数据质量评估（DQA）框架。该框架通过规范化、缩写扩展和词典匹配，将列标题映射到包含39种可解释类型的FinalFormat紧凑语义层，并利用SourceKeywords保留词元级可追溯性。每种分配的语义类型会激活基于数据质量问题（DQI）分类体系的预定义验证规则，从而生成单元格级的质量违规实例，并汇总为HeadersIQ数据源级质量指标。同时，框架包含一条并行的知识图谱映射路径，支持将表头对齐至DBpedia和Schema.org。在涵盖约120,000个表头列的多个异构基准测试中，该框架展现了广泛的实际覆盖率和噪声鲁棒性。</description>
     </item>
     <item>
-      <title>Adaptive AI: Energy Efficient Multi-exit TinyML on Intelligent Vision Systems at the Edge｜自适应AI：边缘智能视觉系统上高能效的多出口TinyML</title>
-      <link>https://modelscope.cn/papers/2609.11939</link>
-      <guid isPermaLink="false">modelscope-2609.11939</guid>
-      <pubDate>Tue, 07 Jul 2026 00:00:00 +0000</pubDate>
-      <description>⭐4.4 影响力400 | 计算机视觉、嵌入式系统、TinyML、边缘计算、图像分类
-本文提出了一种面向超低功耗（ULP）微控制器（MCU）的自适应多出口TinyML图像分类系统。作者基于MobileNetV2架构设计了四出口卷积神经网络，并采用基于置信度的动态提前退出机制，在ImageNet-100数据集上进行训练与评估。研究对比了并行训练与顺序训练两种策略，发现并行训练能显著提升浅层出口的准确率。该系统通过PyTorch训练、ONNX转换及GAPflow工具链部署于GreenWaves Technology GAP9片上系统（SoC），支持float16和int8量化推理。实验表明，相比单出口基线模型，该方法在仅损失约1%准确率的前提下，平均计算量减少41%，推理延迟降低29%，能耗节省24%；在阈值τ=0.9时甚至实现了准确率提升0.4%且延迟降低22%的优异表现，计算效率较现有最优方案提升两倍以上。</description>
+      <title>Neuromorphic Satellite Intelligence: A Formal Framework for Event-Driven Architectures, Spike-Based Algorithms, and Quantitative Energy-Accuracy Trade-offs｜神经形态卫星智能：面向事件驱动架构、脉冲算法及能量-精度权衡的形式化框架</title>
+      <link>https://modelscope.cn/papers/2610.12471</link>
+      <guid isPermaLink="false">modelscope-2610.12471</guid>
+      <pubDate>Mon, 11 May 2026 00:00:00 +0000</pubDate>
+      <description>⭐4.4 影响力380 | 神经形态计算、卫星星载处理、脉冲神经网络、低功耗人工智能、航天电子系统
+本文提出了一种面向卫星星载计算的神经形态智能形式化框架，旨在解决任务智能需求增长与严格功耗、质量及抗辐射预算之间的矛盾。核心贡献包括：（1）基于网络稀疏度、发放率、突触扇出和工艺节点的闭式数学能耗模型；（2）三种专为卫星负载设计的新型脉冲算法——用于姿态估计的Spiking Kalman-Complementary Filter (SKCF)、用于健康监控的Temporal Contrast Anomaly Detector (TCAD)以及用于认知链路的Spike-Based Adaptive Modulation and Coding (SAMC)；（3）结合Loihi 2和SpiNNaker等硅片实测数据构建的能量-精度-延迟(EAL)定量权衡曲面；（4）融合故障率模型的四种抗辐射神经形态架构分类体系；（5）具有可证明权重漂移界限的约束型Spike-Timing Dependent </description>
     </item>
     <item>
-      <title>Optimal Model Activation Policies for Inference Networks of Large Language Models｜面向大语言模型推理网络的最优模型激活策略</title>
-      <link>https://modelscope.cn/papers/2609.15992</link>
-      <guid isPermaLink="false">modelscope-2609.15992</guid>
-      <pubDate>Tue, 07 Jul 2026 00:00:00 +0000</pubDate>
-      <description>⭐4.4 影响力400 | 自然语言处理、大语言模型、模型路由、推理优化、成本效率
-本文提出了“推理网络”（inference networks）这一基于图的框架，其中节点代表不同的大语言模型（LLM），有向边表示条件模型激活。研究聚焦于链式拓扑结构，将最优模型激活问题形式化为在满足目标性能约束下最小化期望推理成本的优化问题。作者从理论上证明了最优激活策略具有阈值结构：对于生成任务采用单阈值策略，对于判别任务采用多阈值策略，仅依赖小模型的自置信度分数即可决定是否将查询推迟至更大模型处理，无需外部路由模型或额外训练数据。实验表明，该方法在文本分类和生成基准上可实现高达97%的成本降低，同时保持性能在预算范围内，显著优于FrugalGPT和HybridLLM等基线方法。</description>
+      <title>PEDAL: Open Infrastructure for Citable AI Prompts in STEM Education and Research｜PEDAL：面向STEM教育与研究中可引用AI提示词的开放基础设施</title>
+      <link>https://modelscope.cn/papers/2610.00001</link>
+      <guid isPermaLink="false">modelscope-2610.00001</guid>
+      <pubDate>Fri, 08 May 2026 00:00:00 +0000</pubDate>
+      <description>⭐4 影响力350 | 人工智能教育、数字图书馆、提示词工程、开放科学、同行评审
+本文提出了PEDAL（Pedagogical Evaluation, Design, &amp; Analysis Lab），一个将AI提示词转化为可引用、可复现的学术制品的开放研究平台。PEDAL实现了三层“实验室到归档”流水线，包括支持AI辅助提示词生成的编排层、基于LLM-as-a-Judge评估与Mann-Whitney U统计检验的实验室层，以及通过Zenodo分配DOI并支持多格式导出的公共归档层。平台内置Scholarly Sync 2（SS2）元数据框架，对Bloom分类法、DOK、SAMR等教育学分类进行编码。此外，论文还介绍了NExAIE扩展模块，通过42个提示词组成的评估矩阵将PEDAL应用于AI增强的同行评审，在保障隐私的同时实现评审过程的彻底透明化。</description>
     </item>
     <item>
-      <title>Hardware-Attributed Operator Profiling for PyTorch｜面向 PyTorch 的硬件归因算子性能分析</title>
-      <link>https://modelscope.cn/papers/2609.11938</link>
-      <guid isPermaLink="false">modelscope-2609.11938</guid>
-      <pubDate>Sat, 04 Jul 2026 00:00:00 +0000</pubDate>
-      <description>⭐4.4 影响力400 | 计算机系统架构、分布式计算、性能分析与优化、深度学习编译器、GPU 计算
-本文提出了 Operator Profiler，一个自动将 GPU 硬件计数器指标与 PyTorch 算子关联的性能分析流水线。该系统通过 CUPTI 相关性匹配、NVTX 时间区间树以及 Inductor 融合图增强三条互补路径，解决了框架级分析器缺乏硬件计数器、GPU 级分析器缺乏算子归因的“归因鸿沟”问题。同时引入调用顺序匹配算法以解决跨工具时钟域不兼容问题，并通过 GPU 时钟锁定保证时长比较的可复现性。在 GPT-2、SDPA Attention 和 LSTM 三个工作负载上，Operator Profiler 实现了超过 95% 的内核运行时归因覆盖率，并指导 FX 图优化取得了 1.76× 至 3.63× 的加速效果。</description>
+      <title>Beyond Marginals: A Multi-Dimensional Evaluation Framework for Multi-Table Synthetic Data Generation｜Beyond Marginals：面向多表合成数据生成的多维评估框架</title>
+      <link>https://modelscope.cn/papers/2610.06854</link>
+      <guid isPermaLink="false">modelscope-2610.06854</guid>
+      <pubDate>Tue, 28 Apr 2026 00:00:00 +0000</pubDate>
+      <description>⭐4.4 影响力430 | 数据库、机器学习、合成数据生成、数据评估、关系型数据
+本文提出了SynEval，一个面向多表（关系型）合成数据生成的六维评估框架。该框架是生成器无关的开源工具，能够自动推断模式并对真实与合成CSV数据进行多维度对比。六个评估维度包括：逐列保真度、多元结构保持、跨表完整性、机器学习效用、隐私保护和边缘情况鲁棒性。SynEval首次将条件分布检查、跨表基数验证和生产就绪的边缘情况测试整合到单一流水线中，并输出统一的加权质量分数及可视化报告，解决了现有单表评估方法在多表场景下忽略联合分布和关系完整性的问题。</description>
     </item>
     <item>
-      <title>Fed-Equilibrium Framework for Topological Pareto Control in Robust and Fair Clinical Federated Learning｜用于鲁棒公平临床联邦学习中拓扑Pareto控制的Fed-Equilibrium框架</title>
-      <link>https://modelscope.cn/papers/2609.11937</link>
-      <guid isPermaLink="false">modelscope-2609.11937</guid>
-      <pubDate>Fri, 03 Jul 2026 00:00:00 +0000</pubDate>
-      <description>⭐4.3 影响力400 | 联邦学习、医疗健康人工智能、自然语言处理、分布式计算、公平性优化
-本文提出了Fed-Equilibrium框架，旨在解决多中心临床联邦学习网络中因数据量极度不平衡导致的“知识主导”问题。该框架通过三层架构实现：第一层利用OMOP通用数据模型（CDM）对加拿大ATC编码与美国非结构化临床文本进行语义对齐与协调；第二层采用基于TinyLlama-1.1B的FedQLoRA参数高效微调架构；第三层实施两阶段梯度控制级联，包括几何质量保证（GQA）门控机制和拓扑Pareto控制（TPC）机制。TPC通过非线性敏感性分析寻找最优Pareto拐点，在保障多数节点性能的同时显著提升少数节点的收敛深度，从而实现鲁棒性与公平性的统一。</description>
+      <title>Refracted Light Interaction in Turbulent Bubbling Water (RLITBW): A Macroscopic Fluid-Optic Entropy Source｜湍流气泡水中折射光交互（RLITBW）：一种宏观流体-光学熵源</title>
+      <link>https://modelscope.cn/papers/2609.13147</link>
+      <guid isPermaLink="false">modelscope-2609.13147</guid>
+      <pubDate>Tue, 14 Apr 2026 00:00:00 +0000</pubDate>
+      <description>⭐4.1 影响力350 | 信息安全、随机数生成、物理不可克隆函数、混沌系统、物联网安全
+本文提出了RLITBW（Refracted Light Interaction in Turbulent Bubbling Water），一种基于宏观流体动力学与光学折射的低成本真随机数生成器（TRNG）。该系统利用气泵在透明容器中产生湍流气泡，通过光源照射并由BH1750光强传感器采集因气泡运动导致的动态折射光信号。原始16位采样数据经基于Toeplitz矩阵的通用哈希提取器压缩为256位种子，再通过ChaCha20流密码进行确定性扩展。实验表明，处理后的比特流通过了完整的NIST SP 800-22统计测试套件，并在CMA-ES、L-SHADE和SPSO等优化算法中成功替代传统PRNG，验证了其实用性。系统硬件成本极低（约60-72美元），适用于IoT安全等场景。</description>
     </item>
     <item>
-      <title>The Limits of Reference-Free Speech Quality Metrics as Evaluators and Rewards on Modern Text-to-Speech｜无参考语音质量指标作为现代文本转语音评估器与奖励信号的局限性</title>
-      <link>https://modelscope.cn/papers/2609.13150</link>
-      <guid isPermaLink="false">modelscope-2609.13150</guid>
-      <pubDate>Thu, 02 Jul 2026 00:00:00 +0000</pubDate>
-      <description>⭐4.5 影响力430 | 语音合成、语音质量评估、自然语言处理、机器学习
-本文系统评估了UTMOS、DNSMOS、SCOREQ等无参考语音质量预测指标在现代高质量文本转语音（TTS）系统中的有效性。研究构建了一个涵盖六个公开语料库的成对人类偏好基准，发现当音频存在明显伪影时，现有指标与人类判断高度一致；但在接近商业级质量的干净语音上，所有单一指标的准确率均退化至随机水平，甚至不如简单的“选择较长片段”基线。此外，论文通过强化学习实验证明，将单一指标作为奖励信号会导致严重的奖励黑客攻击（reward hacking），而使用未拟合的等权复合奖励则能有效抵抗此类问题并保持模型性能。</description>
+      <title>Tokka-Bench: Evaluating Tokenizers Across 100 Natural and 20 Programming Languages｜Tokka-Bench：跨100种自然语言与20种编程语言的Tokenizer评估基准</title>
+      <link>https://modelscope.cn/papers/2610.08794</link>
+      <guid isPermaLink="false">modelscope-2610.08794</guid>
+      <pubDate>Wed, 25 Mar 2026 00:00:00 +0000</pubDate>
+      <description>⭐4.2 影响力400 | 自然语言处理、人工智能、分词器评估、多语言处理、软件工程
+本文提出了Tokka-Bench，一个开源的多指标评估框架，用于在100种自然语言（涵盖30多种文字系统）和20种编程语言上对子词分词器（tokenizer）进行标准化比较。该框架通过语言感知的文本分割策略，计算五种互补指标：每Token字节数、唯一Token覆盖率、子词繁殖率、单词切分率和词汇表组成。研究对比了GPT-2、GPT-4、Llama 3.1、gpt-oss、Qwen3、Kimi K2和Gemma 3等七款基于BPE的分词器，揭示了不同代际分词器在多语言效率上的显著差异，并提供了可交互的Streamlit仪表板供社区使用。</description>
     </item>
     <item>
-      <title>One Simple Trick for Improving the Performance of Energy-Limited Local Inference and Training｜一个提升受限能耗本地推理与训练性能的简单技巧</title>
-      <link>https://modelscope.cn/papers/2609.11936</link>
-      <guid isPermaLink="false">modelscope-2609.11936</guid>
-      <pubDate>Thu, 02 Jul 2026 00:00:00 +0000</pubDate>
-      <description>⭐4.3 影响力430 | 机器学习、系统优化、能效管理、大语言模型、边缘计算
-本文提出了一种名为“分块”（chunking）的简单策略，用于改善在功耗和散热受限设备（如DGX Spark等消费级GPU）上进行大语言模型推理与训练时的性能。研究发现，当计算密集型操作（如矩阵乘法）与访存密集型操作（如交叉熵计算）交替执行时，会引发瞬时功耗尖峰，触发NVIDIA的动态电压频率调节（DVFS）机制导致降频。通过将工作负载分割为更小的块并以更高频率交替计算与访存操作，可以有效平滑功耗和温度波动，避免降频。实验表明，该方法在DGX Spark上可将端到端训练时间缩短高达20%，总能耗降低14%；在L40S数据中心GPU上也有1-2%的性能提升。</description>
+      <title>Adaptive Workflow Intelligence: A Cognitive Architecture for Context-Driven Enterprise Automation｜自适应工作流智能：面向上下文驱动企业自动化的认知架构</title>
+      <link>https://modelscope.cn/papers/2610.08793</link>
+      <guid isPermaLink="false">modelscope-2610.08793</guid>
+      <pubDate>Wed, 18 Mar 2026 00:00:00 +0000</pubDate>
+      <description>⭐4 影响力350 | 人工智能、多智能体系统、企业自动化、认知架构、强化学习
+本文提出了Adaptive Workflow Intelligence（AWI），一种面向企业自动化场景的认知架构。该架构基于感知-认知-行动-反思（PCAR）闭环，将反思作为持续策略演化的核心机制，通过比较预期与实际结果的差异来更新反思记忆和决策策略。AWI采用监督者-工作者多智能体层级结构，结合规则引擎、在线学习（如上下文赌博机）和可选的大语言模型推理，在严格的企业合规护栏约束下实现非平稳环境中的自适应决策。实验表明，AWI在模拟的延迟反馈与环境漂移场景中，能够在保持完全策略合规的同时显著加快恢复速度并降低行为振荡。</description>
     </item>
     <item>
-      <title>BudgetBench: A Budget-Tiered Protocol and Pilot Harness for Memory Strategy Evaluation in Local Large Language Model Agents｜BudgetBench：面向本地大语言模型智能体记忆策略评估的预算分层协议与试点工具</title>
-      <link>https://modelscope.cn/papers/2609.13149</link>
-      <guid isPermaLink="false">modelscope-2609.13149</guid>
-      <pubDate>Wed, 01 Jul 2026 00:00:00 +0000</pubDate>
-      <description>⭐4.2 影响力380 | 自然语言处理、大语言模型智能体、长上下文理解、基准测试、内存管理策略
-本文提出了 BudgetBench，一个用于评估本地大语言模型（LLM）智能体中内存管理策略的主动预算评估协议与参考实现。该框架将每次调用的输入 token 预算作为独立变量，在 2K、4K、8K、16K 和 32K 五个固定预算层级上扫描，同时保持模型、任务、采样器和解码参数不变，记录质量得分、预算利用率、延迟和预算违规率。BudgetBench 提供了可插拔的 MemoryStrategy 接口，支持截断、摘要缓冲区压缩、检索增强上下文选择等策略，并通过试点研究揭示了单预算评估中不可见的非单调质量曲线和预算合规失败问题。</description>
+      <title>A Bayesian Mirror Architecture for Emergent Consciousness: Circular Hierarchies, Self-Manifolds, and Hybrid Event-Self Binding｜用于涌现意识的贝叶斯镜像架构：循环层次结构、自流形与混合事件-自我绑定</title>
+      <link>https://modelscope.cn/papers/2610.08792</link>
+      <guid isPermaLink="false">modelscope-2610.08792</guid>
+      <pubDate>Sun, 22 Feb 2026 00:00:00 +0000</pubDate>
+      <description>⭐4.4 影响力400 | 机器学习、生成模型、最优传输、意识理论、神经符号系统
+本文提出了贝叶斯镜像架构（Bayesian Mirror Architecture, BMA），这是一个自指生成框架，将意识严格定义为具有循环自递归结构的系统的架构属性。BMA通过七个功能潜变量（感官事件、概念抽象、动作抽象、元抽象、自我潜变量、混合绑定和意图）构建离散时间生成模型，并利用强制结构闭合实现自我状态的重注入。学习过程被形式化为信念空间上的Wasserstein梯度流，以变分自由能最小化为唯一学习目标。论文引入了因果学习机制（CLR）作为环境可学习性的诊断指标，并通过Wasserstein ε-颈部识别信念盆地间的传输瓶颈，将“选择”解释为电导消失极限下的盆地延续。此外，还提出了结合神经路由器与符号语法库的神经符号语法以及基于Wasserstein距离的注意力机制。</description>
     </item>
     <item>
-      <title>R2+1: Integrated Vehicle Routing, Packet Routing, and Resource Allocation for Knowledge-Defined 5G/6G Multimedia Internet of Vehicles｜R[2+1]：面向知识定义的5G/6G多媒体车联网的集成车辆路由、数据包路由与资源分配框架</title>
-      <link>https://modelscope.cn/papers/2611.34946</link>
-      <guid isPermaLink="false">modelscope-2611.34946</guid>
-      <pubDate>Mon, 29 Jun 2026 00:00:00 +0000</pubDate>
-      <description>⭐4.3 影响力380 | 计算机网络、车联网、软件定义网络、知识定义网络、资源分配
-本文提出了R[2+1]框架，该框架在知识定义网络（KDN）范式下，利用机器学习技术将车辆路由、数据包路由和资源分配进行统一优化，以解决5G/6G多媒体车联网（IoV）中传统方法孤立处理上述问题所导致的拥塞和高延迟。架构包含基础设施层、数据平面、控制平面、知识平面和应用平面。知识平面采用归一化最小均方（NLMS）算法进行流量和资源需求预测；控制平面结合自适应PID控制器和虚拟网络功能（VNF）实现动态负载均衡、热管理与资源伸缩。实验基于Mininet-WiFi测试床验证，结果表明R[2+1]在吞吐量、延迟、能耗及用户体验质量（QoE）方面均显著优于现有基线方案。</description>
+      <title>Web Agent Agentic Reinforcement Learning Decision Model Under Multi-Cost and Failure Risk｜多成本与失败风险约束下的Web Agent智能体强化学习决策模型</title>
+      <link>https://modelscope.cn/papers/2610.23857</link>
+      <guid isPermaLink="false">modelscope-2610.23857</guid>
+      <pubDate>Mon, 12 Jan 2026 00:00:00 +0000</pubDate>
+      <description>⭐4.2 影响力380 | 强化学习、人工智能、Web Agent、约束优化、风险管理
+本文提出了一种在多成本与失败风险约束下的Web Agent智能体强化学习决策模型。该模型将网页访问、搜索请求和外部API调用统一纳入长期决策框架，基于约束马尔可夫决策过程（CMDP）进行建模。通过引入拉格朗日对偶优化机制处理请求数量、响应延迟和失败惩罚等多维成本预算约束，并将条件风险价值（CVaR）尾风险建模嵌入策略优化目标以抑制高失败概率路径的过度探索。实验采用参数共享的双通道Actor-Critic网络架构，在包含30至70个异构网站模板、800至1500个端到端网页任务的大规模环境中进行了验证，涵盖信息提取、价格比较、表单提交和跨页面导航等场景。结果表明，该方法在同等完成率下将单次成功成本降低了22%–31%，在高失败惩罚下将失败率降低了18%–26%，并在固定预算下将任务完成率提升了10%–16%。</description>
     </item>
   </channel>
 </rss>

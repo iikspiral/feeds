@@ -4,82 +4,82 @@
     <title>GitHub Trending Daily</title>
     <link>https://github.com/trending</link>
     <description>GitHub Trending（自建，带仓库描述，每 2 小时更新）</description>
-    <lastBuildDate>Thu, 17 Dec 2026 13:32:07 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 19:09:38 +0000</lastBuildDate>
     <item>
       <title>openai/plugins</title>
       <link>https://github.com/openai/plugins</link>
       <guid isPermaLink="false">trending-openai/plugins</guid>
-      <pubDate>Thu, 17 Dec 2026 13:32:07 +0000</pubDate>
+      <pubDate>Thu, 17 Dec 2026 19:09:38 +0000</pubDate>
       <description>1,238 stars today | OpenAI Plugins</description>
     </item>
     <item>
       <title>mattpocock/skills</title>
       <link>https://github.com/mattpocock/skills</link>
       <guid isPermaLink="false">trending-mattpocock/skills</guid>
-      <pubDate>Thu, 17 Dec 2026 13:32:07 +0000</pubDate>
+      <pubDate>Thu, 17 Dec 2026 19:09:38 +0000</pubDate>
       <description>1,341 stars today | Skills for Real Engineers. Straight from my .agents directory.</description>
     </item>
     <item>
       <title>shanraisshan/claude-code-best-practice</title>
       <link>https://github.com/shanraisshan/claude-code-best-practice</link>
       <guid isPermaLink="false">trending-shanraisshan/claude-code-best-practice</guid>
-      <pubDate>Thu, 17 Dec 2026 13:32:07 +0000</pubDate>
+      <pubDate>Thu, 17 Dec 2026 19:09:38 +0000</pubDate>
       <description>1,270 stars today | from vibe coding to agentic engineering - practice makes claude perfect</description>
     </item>
     <item>
       <title>google-gemini/gemini-skills</title>
       <link>https://github.com/google-gemini/gemini-skills</link>
       <guid isPermaLink="false">trending-google-gemini/gemini-skills</guid>
-      <pubDate>Thu, 17 Dec 2026 13:32:07 +0000</pubDate>
+      <pubDate>Thu, 17 Dec 2026 19:09:38 +0000</pubDate>
       <description>242 stars today | Skills for the Gemini API, SDK and model/agent interactions</description>
     </item>
     <item>
       <title>danieldaeschle/rusty-teams</title>
       <link>https://github.com/danieldaeschle/rusty-teams</link>
       <guid isPermaLink="false">trending-danieldaeschle/rusty-teams</guid>
-      <pubDate>Thu, 17 Dec 2026 13:32:07 +0000</pubDate>
+      <pubDate>Thu, 17 Dec 2026 19:09:38 +0000</pubDate>
       <description>669 stars today | A fast, native Microsoft Teams chat client.</description>
     </item>
     <item>
       <title>gofiber/fiber</title>
       <link>https://github.com/gofiber/fiber</link>
       <guid isPermaLink="false">trending-gofiber/fiber</guid>
-      <pubDate>Thu, 17 Dec 2026 13:32:07 +0000</pubDate>
+      <pubDate>Thu, 17 Dec 2026 19:09:38 +0000</pubDate>
       <description>388 stars today | go / ⚡️ Express inspired web framework written in Go</description>
     </item>
     <item>
       <title>commaai/openpilot</title>
       <link>https://github.com/commaai/openpilot</link>
       <guid isPermaLink="false">trending-commaai/openpilot</guid>
-      <pubDate>Thu, 17 Dec 2026 13:32:07 +0000</pubDate>
-      <description>359 stars today | is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.</description>
+      <pubDate>Thu, 17 Dec 2026 19:09:38 +0000</pubDate>
+      <description>264 stars today | is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.</description>
     </item>
     <item>
       <title>aquasecurity/trivy</title>
       <link>https://github.com/aquasecurity/trivy</link>
       <guid isPermaLink="false">trending-aquasecurity/trivy</guid>
-      <pubDate>Thu, 17 Dec 2026 13:32:07 +0000</pubDate>
+      <pubDate>Thu, 17 Dec 2026 19:09:38 +0000</pubDate>
       <description>366 stars today | Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more</description>
     </item>
     <item>
       <title>Zaneris/passenger</title>
       <link>https://github.com/Zaneris/passenger</link>
       <guid isPermaLink="false">trending-Zaneris/passenger</guid>
-      <pubDate>Thu, 17 Dec 2026 13:32:07 +0000</pubDate>
-      <description>388 stars today | An open-source IDE for C# and .NET, built with Avalonia, for Windows, macOS and Linux: a Roslyn-powered editor, its own debugger with Hot Reload, a CPU and memory profiler, XAML tooling for Avalonia and WPF, and an MCP server for coding agents.</description>
+      <pubDate>Thu, 17 Dec 2026 19:09:38 +0000</pubDate>
+      <description>388 stars today | A free, open-source IDE for C# and .NET on Windows, macOS and Linux: step back debugging, Hot Reload, a CPU and memory profiler, database tools, live XAML previews, Godot games, Aspire and containers, and tools your AI coding agent can use.</description>
     </item>
     <item>
       <title>BitterSecurity/Decepticon</title>
       <link>https://github.com/BitterSecurity/Decepticon</link>
       <guid isPermaLink="false">trending-BitterSecurity/Decepticon</guid>
-      <pubDate>Thu, 17 Dec 2026 13:32:07 +0000</pubDate>
+      <pubDate>Thu, 17 Dec 2026 19:09:38 +0000</pubDate>
       <description>1,432 stars today | Autonomous Hacking Agent for Red Team</description>
     </item>
     <item>
       <title>obra/superpowers</title>
       <link>https://github.com/obra/superpowers</link>
       <guid isPermaLink="false">trending-obra/superpowers</guid>
-      <pubDate>Thu, 17 Dec 2026 13:32:07 +0000</pubDate>
+      <pubDate>Thu, 17 Dec 2026 19:09:38 +0000</pubDate>
       <description>576 stars today | An agentic skills framework &amp; software development methodology that works.</description>
     </item>
   </channel>

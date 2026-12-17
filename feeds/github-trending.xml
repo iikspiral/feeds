@@ -4,90 +4,90 @@
     <title>GitHub Trending Daily</title>
     <link>https://github.com/trending</link>
     <description>GitHub Trending（自建，带仓库描述，每 2 小时更新）</description>
-    <lastBuildDate>Wed, 16 Dec 2026 23:09:03 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 06:13:36 +0000</lastBuildDate>
     <item>
       <title>openai/plugins</title>
       <link>https://github.com/openai/plugins</link>
       <guid isPermaLink="false">trending-openai/plugins</guid>
-      <pubDate>Wed, 16 Dec 2026 23:09:03 +0000</pubDate>
-      <description>621 stars today | OpenAI Plugins</description>
+      <pubDate>Thu, 17 Dec 2026 06:13:36 +0000</pubDate>
+      <description>620 stars today | OpenAI Plugins</description>
     </item>
     <item>
       <title>danieldaeschle/rusty-teams</title>
       <link>https://github.com/danieldaeschle/rusty-teams</link>
       <guid isPermaLink="false">trending-danieldaeschle/rusty-teams</guid>
-      <pubDate>Wed, 16 Dec 2026 23:09:03 +0000</pubDate>
-      <description>830 stars today | A fast, native Microsoft Teams chat client.</description>
+      <pubDate>Thu, 17 Dec 2026 06:13:36 +0000</pubDate>
+      <description>825 stars today | A fast, native Microsoft Teams chat client.</description>
     </item>
     <item>
       <title>heygen-com/hyperframes</title>
       <link>https://github.com/heygen-com/hyperframes</link>
       <guid isPermaLink="false">trending-heygen-com/hyperframes</guid>
-      <pubDate>Wed, 16 Dec 2026 23:09:03 +0000</pubDate>
-      <description>2,126 stars today | Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.</description>
+      <pubDate>Thu, 17 Dec 2026 06:13:36 +0000</pubDate>
+      <description>2,118 stars today | Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.</description>
     </item>
     <item>
       <title>shanraisshan/claude-code-best-practice</title>
       <link>https://github.com/shanraisshan/claude-code-best-practice</link>
       <guid isPermaLink="false">trending-shanraisshan/claude-code-best-practice</guid>
-      <pubDate>Wed, 16 Dec 2026 23:09:03 +0000</pubDate>
-      <description>899 stars today | from vibe coding to agentic engineering - practice makes claude perfect</description>
+      <pubDate>Thu, 17 Dec 2026 06:13:36 +0000</pubDate>
+      <description>753 stars today | from vibe coding to agentic engineering - practice makes claude perfect</description>
     </item>
     <item>
       <title>mattpocock/skills</title>
       <link>https://github.com/mattpocock/skills</link>
       <guid isPermaLink="false">trending-mattpocock/skills</guid>
-      <pubDate>Wed, 16 Dec 2026 23:09:03 +0000</pubDate>
+      <pubDate>Thu, 17 Dec 2026 06:13:36 +0000</pubDate>
       <description>1,313 stars today | Skills for Real Engineers. Straight from my .agents directory.</description>
     </item>
     <item>
       <title>BitterSecurity/Decepticon</title>
       <link>https://github.com/BitterSecurity/Decepticon</link>
       <guid isPermaLink="false">trending-BitterSecurity/Decepticon</guid>
-      <pubDate>Wed, 16 Dec 2026 23:09:03 +0000</pubDate>
-      <description>2,615 stars today | Autonomous Hacking Agent for Red Team</description>
+      <pubDate>Thu, 17 Dec 2026 06:13:36 +0000</pubDate>
+      <description>2,614 stars today | Autonomous Hacking Agent for Red Team</description>
     </item>
     <item>
       <title>Zaneris/passenger</title>
       <link>https://github.com/Zaneris/passenger</link>
       <guid isPermaLink="false">trending-Zaneris/passenger</guid>
-      <pubDate>Wed, 16 Dec 2026 23:09:03 +0000</pubDate>
-      <description>521 stars today | An open-source IDE for C# and .NET, built with Avalonia, for Windows, macOS and Linux: a Roslyn-powered editor, its own debugger with Hot Reload, a CPU and memory profiler, XAML tooling for Avalonia and WPF, and an MCP server for coding agents.</description>
+      <pubDate>Thu, 17 Dec 2026 06:13:36 +0000</pubDate>
+      <description>523 stars today | An open-source IDE for C# and .NET, built with Avalonia, for Windows, macOS and Linux: a Roslyn-powered editor, its own debugger with Hot Reload, a CPU and memory profiler, XAML tooling for Avalonia and WPF, and an MCP server for coding agents.</description>
     </item>
     <item>
       <title>horizon-rust/horizon</title>
       <link>https://github.com/horizon-rust/horizon</link>
       <guid isPermaLink="false">trending-horizon-rust/horizon</guid>
-      <pubDate>Wed, 16 Dec 2026 23:09:03 +0000</pubDate>
+      <pubDate>Thu, 17 Dec 2026 06:13:36 +0000</pubDate>
       <description>1,040 stars today | rust / Minecraft 26.3 rewritten in Rust.</description>
     </item>
     <item>
       <title>jamwithai/production-agentic-rag-course</title>
       <link>https://github.com/jamwithai/production-agentic-rag-course</link>
       <guid isPermaLink="false">trending-jamwithai/production-agentic-rag-course</guid>
-      <pubDate>Wed, 16 Dec 2026 23:09:03 +0000</pubDate>
-      <description>170 stars today | </description>
+      <pubDate>Thu, 17 Dec 2026 06:13:36 +0000</pubDate>
+      <description>173 stars today | </description>
     </item>
     <item>
       <title>vllm-project/vllm-ascend</title>
       <link>https://github.com/vllm-project/vllm-ascend</link>
       <guid isPermaLink="false">trending-vllm-project/vllm-ascend</guid>
-      <pubDate>Wed, 16 Dec 2026 23:09:03 +0000</pubDate>
+      <pubDate>Thu, 17 Dec 2026 06:13:36 +0000</pubDate>
       <description>6 stars today | Community maintained hardware plugin for vLLM on Huawei Ascend</description>
     </item>
     <item>
       <title>aquasecurity/trivy</title>
       <link>https://github.com/aquasecurity/trivy</link>
       <guid isPermaLink="false">trending-aquasecurity/trivy</guid>
-      <pubDate>Wed, 16 Dec 2026 23:09:03 +0000</pubDate>
-      <description>77 stars today | Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more</description>
+      <pubDate>Thu, 17 Dec 2026 06:13:36 +0000</pubDate>
+      <description>48 stars today | Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more</description>
     </item>
     <item>
       <title>gofiber/fiber</title>
       <link>https://github.com/gofiber/fiber</link>
       <guid isPermaLink="false">trending-gofiber/fiber</guid>
-      <pubDate>Wed, 16 Dec 2026 23:09:03 +0000</pubDate>
-      <description>124 stars today | go / ⚡️ Express inspired web framework written in Go</description>
+      <pubDate>Thu, 17 Dec 2026 06:13:36 +0000</pubDate>
+      <description>33 stars today | go / ⚡️ Express inspired web framework written in Go</description>
     </item>
   </channel>
 </rss>

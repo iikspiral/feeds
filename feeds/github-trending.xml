@@ -4,104 +4,97 @@
     <title>GitHub Trending Daily</title>
     <link>https://github.com/trending</link>
     <description>GitHub Trending（自建，带仓库描述，每 2 小时更新）</description>
-    <lastBuildDate>Sun, 20 Dec 2026 23:43:34 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 05:56:37 +0000</lastBuildDate>
     <item>
       <title>google/GNM</title>
       <link>https://github.com/google/GNM</link>
       <guid isPermaLink="false">trending-google/GNM</guid>
-      <pubDate>Sun, 20 Dec 2026 23:43:34 +0000</pubDate>
-      <description>1,241 stars today | An open ecosystem of parametric human models and perception stacks, starting with Head.</description>
+      <pubDate>Mon, 21 Dec 2026 05:56:37 +0000</pubDate>
+      <description>1,240 stars today | An open ecosystem of parametric human models and perception stacks, starting with Head.</description>
     </item>
     <item>
       <title>HiveForensics-AI/knolo-core</title>
       <link>https://github.com/HiveForensics-AI/knolo-core</link>
       <guid isPermaLink="false">trending-HiveForensics-AI/knolo-core</guid>
-      <pubDate>Sun, 20 Dec 2026 23:43:34 +0000</pubDate>
-      <description>326 stars today | The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.</description>
+      <pubDate>Mon, 21 Dec 2026 05:56:37 +0000</pubDate>
+      <description>327 stars today | The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.</description>
     </item>
     <item>
       <title>Leonxlnx/cinetic</title>
       <link>https://github.com/Leonxlnx/cinetic</link>
       <guid isPermaLink="false">trending-Leonxlnx/cinetic</guid>
-      <pubDate>Sun, 20 Dec 2026 23:43:34 +0000</pubDate>
-      <description>1,368 stars today | Cinematic launch films and motion design from code, directed by your coding agent.</description>
+      <pubDate>Mon, 21 Dec 2026 05:56:37 +0000</pubDate>
+      <description>1,369 stars today | Cinematic launch films and motion design from code, directed by your coding agent.</description>
     </item>
     <item>
       <title>ag-ui-protocol/ag-ui</title>
       <link>https://github.com/ag-ui-protocol/ag-ui</link>
       <guid isPermaLink="false">trending-ag-ui-protocol/ag-ui</guid>
-      <pubDate>Sun, 20 Dec 2026 23:43:34 +0000</pubDate>
-      <description>91 stars today | protocol / AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.</description>
+      <pubDate>Mon, 21 Dec 2026 05:56:37 +0000</pubDate>
+      <description>57 stars today | protocol / AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.</description>
     </item>
     <item>
       <title>1jehuang/jcode</title>
       <link>https://github.com/1jehuang/jcode</link>
       <guid isPermaLink="false">trending-1jehuang/jcode</guid>
-      <pubDate>Sun, 20 Dec 2026 23:43:34 +0000</pubDate>
+      <pubDate>Mon, 21 Dec 2026 05:56:37 +0000</pubDate>
       <description>180 stars today | High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows</description>
     </item>
     <item>
       <title>antirez/ds4</title>
       <link>https://github.com/antirez/ds4</link>
       <guid isPermaLink="false">trending-antirez/ds4</guid>
-      <pubDate>Sun, 20 Dec 2026 23:43:34 +0000</pubDate>
+      <pubDate>Mon, 21 Dec 2026 05:56:37 +0000</pubDate>
       <description>202 stars today | DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm</description>
     </item>
     <item>
       <title>sickn33/agentic-awesome-skills</title>
       <link>https://github.com/sickn33/agentic-awesome-skills</link>
       <guid isPermaLink="false">trending-sickn33/agentic-awesome-skills</guid>
-      <pubDate>Sun, 20 Dec 2026 23:43:34 +0000</pubDate>
+      <pubDate>Mon, 21 Dec 2026 05:56:37 +0000</pubDate>
       <description>613 stars today | 3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.</description>
     </item>
     <item>
       <title>google-research/harness2</title>
       <link>https://github.com/google-research/harness2</link>
       <guid isPermaLink="false">trending-google-research/harness2</guid>
-      <pubDate>Sun, 20 Dec 2026 23:43:34 +0000</pubDate>
-      <description>357 stars today | </description>
+      <pubDate>Mon, 21 Dec 2026 05:56:37 +0000</pubDate>
+      <description>352 stars today | </description>
     </item>
     <item>
       <title>SnailSploit/Claude-Red</title>
       <link>https://github.com/SnailSploit/Claude-Red</link>
       <guid isPermaLink="false">trending-SnailSploit/Claude-Red</guid>
-      <pubDate>Sun, 20 Dec 2026 23:43:34 +0000</pubDate>
-      <description>191 stars today | claude-red is a curated library of offensive security skills designed for the Claude skills system. Each skill is a structured SKILL.md file that primes Claude with expert-level methodology for a specific attack surface — from SQLi to shellcode, EDR evasion to exploit development.</description>
+      <pubDate>Mon, 21 Dec 2026 05:56:37 +0000</pubDate>
+      <description>188 stars today | claude-red is a curated library of offensive security skills designed for the Claude skills system. Each skill is a structured SKILL.md file that primes Claude with expert-level methodology for a specific attack surface — from SQLi to shellcode, EDR evasion to exploit development.</description>
     </item>
     <item>
       <title>fastrepl/anarlog</title>
       <link>https://github.com/fastrepl/anarlog</link>
       <guid isPermaLink="false">trending-fastrepl/anarlog</guid>
-      <pubDate>Sun, 20 Dec 2026 23:43:34 +0000</pubDate>
-      <description>532 stars today | Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK &amp; native Rust/GPUI alternative to Granola.</description>
+      <pubDate>Mon, 21 Dec 2026 05:56:37 +0000</pubDate>
+      <description>533 stars today | Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK &amp; native Rust/GPUI alternative to Granola.</description>
     </item>
     <item>
       <title>immich-app/immich</title>
       <link>https://github.com/immich-app/immich</link>
       <guid isPermaLink="false">trending-immich-app/immich</guid>
-      <pubDate>Sun, 20 Dec 2026 23:43:34 +0000</pubDate>
-      <description>684 stars today | app / High performance self-hosted photo and video management solution.</description>
+      <pubDate>Mon, 21 Dec 2026 05:56:37 +0000</pubDate>
+      <description>682 stars today | app / High performance self-hosted photo and video management solution.</description>
     </item>
     <item>
       <title>openhackai/OpenHack</title>
       <link>https://github.com/openhackai/OpenHack</link>
       <guid isPermaLink="false">trending-openhackai/OpenHack</guid>
-      <pubDate>Sun, 20 Dec 2026 23:43:34 +0000</pubDate>
-      <description>512 stars today | The #1 Open Source Pentest Harness</description>
-    </item>
-    <item>
-      <title>ZigZagBoi1/V14.00-v14.23-Research</title>
-      <link>https://github.com/ZigZagBoi1/V14.00-v14.23-Research</link>
-      <guid isPermaLink="false">trending-ZigZagBoi1/V14.00-v14.23-Research</guid>
-      <pubDate>Sun, 20 Dec 2026 23:43:34 +0000</pubDate>
-      <description>42 stars today | Open-source PS5 14.00 Kernal R/W V14.00-14.23 jailbreak research. Kernel R/W Is Complete. Clone it and build your own.</description>
+      <pubDate>Mon, 21 Dec 2026 05:56:37 +0000</pubDate>
+      <description>511 stars today | The #1 Open Source Pentest Harness</description>
     </item>
     <item>
       <title>debpalash/VoiceStudio</title>
       <link>https://github.com/debpalash/VoiceStudio</link>
       <guid isPermaLink="false">trending-debpalash/VoiceStudio</guid>
-      <pubDate>Sun, 20 Dec 2026 23:43:34 +0000</pubDate>
-      <description>656 stars today | is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription &amp; audiobook creation in 646 languages.</description>
+      <pubDate>Mon, 21 Dec 2026 05:56:37 +0000</pubDate>
+      <description>659 stars today | is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription &amp; audiobook creation in 646 languages.</description>
     </item>
   </channel>
 </rss>

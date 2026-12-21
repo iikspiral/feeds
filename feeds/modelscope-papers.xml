@@ -4,7 +4,23 @@
     <title>ModelScope Papers</title>
     <link>https://modelscope.cn/papers</link>
     <description>魔搭社区论文雷达（自建，每 2 小时更新）</description>
-    <lastBuildDate>Sun, 20 Dec 2026 23:43:33 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 05:56:36 +0000</lastBuildDate>
+    <item>
+      <title>WorldWalker: Embodied Navigation as a Subtask for General-Purpose Agents｜WorldWalker：将具身导航作为通用智能体子任务</title>
+      <link>https://modelscope.cn/papers/2612.30215</link>
+      <guid isPermaLink="false">modelscope-2612.30215</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+      <description>⭐4.6 影响力430 | 机器人学、具身智能、视觉语言导航、通用智能体、强化学习
+本文提出 WorldWalker，一种将具身导航作为通用智能体子任务的代理式微调方法。通过构建 WorldWalker-Harness（WWH），使基于视觉语言模型（VLM）的通用智能体能够自主编写和执行代码以完成物理世界中的导航任务。训练流程包括在交错图文轨迹上进行监督微调（SFT）、使用 GSPO 算法的大规模闭环强化学习（RL），以及通过在线策略蒸馏（OPD）将能力从 WorldWalker-122B 迁移至更轻量的 WorldWalker-35B。实验表明，该方法在四个导航基准上平均成功率达 83.4%，超越 GPT-6 Astra（79.2%），并在具身问答和代码修复任务中保持竞争力。</description>
+    </item>
+    <item>
+      <title>Web2LongTraj: Scaling Long-Horizon Agent Trajectories from Natural Web Corpora for Mid-Training｜Web2LongTraj：从自然网络语料库扩展长周期智能体轨迹用于中期训练</title>
+      <link>https://modelscope.cn/papers/2612.29491</link>
+      <guid isPermaLink="false">modelscope-2612.29491</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+      <description>⭐4.6 影响力430 | 人工智能、自然语言处理、智能体、大语言模型、数据工程
+本文提出了 Web2LongTraj，一种以语料库为先的流水线方法，旨在从自然网络记录中挖掘并构建长周期智能体轨迹数据。该方法通过筛选3.17亿条网络记录，利用 Agentic Readiness Scoring（ARS）评分、受限编译和观察审计三道门控机制，提取出115万条经过审计的短轨迹（SeedTraj）。随后，通过 AnchorStretch 算子在单任务内插入干扰项以拉伸依赖距离（最长达227K tokens），以及 ArtifactStitch 算子基于共享工件图将相关轨迹拼接为多任务会话，最终将19亿 token 的短轨迹池扩展为106亿 token 的长周期轨迹数据。在 Olmo-3-7B 和 Olmo-3-32B 模型上的中期训练实验表明，该完整方案在工具调用、多步交互、长程记忆和代码能力等8个基准上均取得显著提升，同时保持了通用能力。</description>
+    </item>
     <item>
       <title>Training Thermodynamic Language Models for Code by Semantic Mutational Learning｜通过语义突变学习训练用于代码的 Thermodynamic Language Models</title>
       <link>https://modelscope.cn/papers/2612.29391</link>
@@ -358,28 +374,20 @@ Metamorphysics（MMP）是由 NVIDIA 提出的 GPU 物理引擎，专为真实�
 本文研究了Andreev问题，即给定有限域上的列表集合，判断是否存在一个有界次数的多项式使得其在每个点的取值都落在对应列表中。作者解决了Johnson于1986年提出的开放问题，证明了在严格次数界下Andreev问题是NP完全的，且其计数版本是#P完全的。此外，本文还回答了Gupta和Saha的开放问题，证明了全长Nisan–Wigderson多项式族在非一致p-投影下是VNP完全的。论文引入了“可编程表”的概念，证明单个q×q表可以通过改变指定的“开关行”来表示所有大小不超过s的布尔电路，并给出了最优域大小的渐近界。</description>
     </item>
     <item>
-      <title>Entropy-Weighted Window Coverage for Auditing Language Model Watermarks｜用于审计语言模型水印的熵加权窗口覆盖方法</title>
-      <link>https://modelscope.cn/papers/2612.29372</link>
-      <guid isPermaLink="false">modelscope-2612.29372</guid>
-      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
-      <description>⭐4.4 影响力400 | 自然语言处理、人工智能安全、大语言模型水印、对抗攻击
-本文提出了一种名为 Cascaded Window-Entropy Cover（CWEC）的黑盒审计方法，用于评估滑动窗口语言模型水印（如 OpenAI 的 textGrain）的鲁棒性。CWEC 利用跨家族的代理模型估计下一个词的熵与惊奇度，通过贪心算法选择能最大化新覆盖代理熵并减去首词惊奇度惩罚的词进行替换，从而在不访问目标模型权重、分词器或密钥的情况下规避水印检测。理论分析证明了无惩罚目标的单调子模性及 (1-1/e) 近似保证，并在多个模型和水印方案上验证了 CWEC 显著优于随机选择、基于惊奇度或基于未加权覆盖的基线方法。</description>
-    </item>
-    <item>
-      <title>Verifying Invariance of ReLU Neural Network Control Systems via Constrained Zonotopes｜基于约束Zonotope的ReLU神经网络控制系统不变性验证</title>
-      <link>https://modelscope.cn/papers/2612.29361</link>
-      <guid isPermaLink="false">modelscope-2612.29361</guid>
-      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
-      <description>⭐4.4 影响力400 | 控制理论、安全验证、神经网络控制系统、可达性分析、优化
-本文提出了一种基于优化的方法，用于验证由ReLU前馈神经网络控制的离散时间线性系统的正向不变性。该方法直接在约束Zonotope（CZ）表示上操作，无需转换为其他集合类型。核心贡献包括：利用混合Zonotope（HZ）精确表示单步前向可达集；推导了CZ包含关系的精确混合整数线性规划（MILP）公式以及基于全局仿射映射的充分线性规划（LP）条件；构建了提升-投影（lift-and-project）层次结构以逐步逼近HZ凸包的CZ过近似；最终组合为一个可靠、完备且有限终止的正向不变性验证算法。实验在双积分器系统上验证了所提方法的计算效率与低保守性。</description>
-    </item>
-    <item>
       <title>Performance Analysis of Multi-RIS-assisted Integrated Sensing and Communication Networks｜多RIS辅助通感一体化网络的性能分析</title>
       <link>https://modelscope.cn/papers/2612.27306</link>
       <guid isPermaLink="false">modelscope-2612.27306</guid>
       <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
       <description>⭐4.3 影响力400 | 无线通信、通感一体化、可重构智能表面、随机几何、信号处理
 本文针对第六代（6G）通信中的通感一体化（ISAC）技术，提出了一种基于随机几何的分布式可重构智能表面（RIS）辅助ISAC网络分析框架。论文构建了以基站为中心的多RIS协同传输框架和基于接收功率阈值的LoS/NLoS感知关联策略，并提出了一种RIS干扰抑制（RIS-IS）方案以缓解非目标物体和邻近基站的感知干扰。通过推导RIS辅助用户和直传用户的定位Cramér-Rao下界（CRLB）闭式表达式，将感知定位误差引入通信覆盖概率分析中，揭示了感知与通信之间的耦合关系。数值结果表明，所提RIS-IS方案在5 dB SINR阈值下可将覆盖概率提升约29%，多RIS协同传输方案相比传统最近RIS关联模型可获得约26%的覆盖增益。</description>
+    </item>
+    <item>
+      <title>LQ-Molecule: Modeling all-atom biomolecular dynamics｜LQ-Molecule：全原子生物分子动力学建模</title>
+      <link>https://modelscope.cn/papers/2612.11317</link>
+      <guid isPermaLink="false">modelscope-2612.11317</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+      <description>⭐4.7 影响力420 | 计算生物学、分子动力学、深度学习、蛋白质结构预测、药物发现
+LQ-Molecule 是一个非马尔可夫时空扩散模型，用于蛋白质、非共价蛋白-配体复合物及核酸的全原子动力学模拟。该模型采用双轨训练架构（约568M参数），包含一个166M参数的静态编码器用于一次性计算化学拓扑结构，以及一个402M参数的主干网络，交替使用24个空间块和8个时间块，并结合力场引导的局部几何优化。通过多尺度 Prony 记忆机制和非因果时间注意力，LQ-Molecule 能够从单一结构生成数百纳秒的轨迹，无需外部平衡或多序列比对，同时支持前向模拟、无集体变量的端点桥接、稀疏轨迹重建和无速度条件回溯。在涵盖262个系统的五个匹配基准测试中，该模型在构象分布、时间相关性和局部几何方面均取得了领先的整体性能。</description>
     </item>
   </channel>
 </rss>

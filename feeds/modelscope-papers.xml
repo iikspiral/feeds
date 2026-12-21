@@ -4,7 +4,103 @@
     <title>ModelScope Papers</title>
     <link>https://modelscope.cn/papers</link>
     <description>魔搭社区论文雷达（自建，每 2 小时更新）</description>
-    <lastBuildDate>Mon, 21 Dec 2026 05:56:36 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 15:51:33 +0000</lastBuildDate>
+    <item>
+      <title>SOLO: Self-Supervised On-Policy RL from Offline Agent Interactions｜SOLO：基于离线智能体交互的自监督同策略强化学习</title>
+      <link>https://modelscope.cn/papers/2612.31328</link>
+      <guid isPermaLink="false">modelscope-2612.31328</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+      <description>⭐4.6 影响力450 | 机器学习、自然语言处理、强化学习、大语言模型智能体、自监督学习
+本文提出 SOLO 框架，旨在无需构建或模拟在线环境的情况下，仅利用离线记录的智能体交互轨迹进行同策略强化学习。其核心思想受 ELECTRA 判别式预训练启发，通过随机替换离线轨迹中的动作或观测来构造自监督任务，并利用精确匹配奖励和 DAPO/GRPO 等同策略 RL 算法训练大语言模型智能体在单步推理中识别这些替换。实验表明，SOLO 在 WebShop、Sokoban 和 Terminal-Bench 等多个基准上显著优于行为克隆和世界模型等离线基线方法，具备跨难度泛化能力，能有效避免灾难性遗忘，并可作为后续在线 RL 的高效初始化检查点。</description>
+    </item>
+    <item>
+      <title>Accounting for Seed Noise in Language Model Pretraining: From Checkpoint Spread to Proxy Recipe Rankings｜语言模型预训练中种子噪声的考量：从检查点分布到代理配方排名</title>
+      <link>https://modelscope.cn/papers/2612.30317</link>
+      <guid isPermaLink="false">modelscope-2612.30317</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+      <description>⭐4.4 影响力400 | 机器学习、自然语言处理、语言模型预训练、实验设计与统计分析、模型评估
+本文系统研究了小规模语言模型预训练中随机种子噪声对配方选择与架构决策的影响。作者将分析边界、双向方差分解和依赖多重检验理论整合为统一评估框架，依次回答三个问题：单次运行的检查点分布能否估计跨种子方差、多种子实验必须变化哪些随机源、以及少种子代理排名何时能可靠迁移至目标规模。研究结合四个公开多种子套件与一个自建的54次运行20M参数交叉控制网格，发现检查点分布代理在离散准确率上低估噪声1.5至1.8倍、在对数困惑度上高估1.1至7倍；单源实验无法识别全源方差下界；并提出去卷积可分性指标SNR_sep配合Welch检验实现无需目标规模运行的可靠配方筛选。</description>
+    </item>
+    <item>
+      <title>Weight Averaging Silently Drops Exclusive Knowledge: Retention and Allocation in Language Model Merging｜权重平均静默丢弃独有知识：语言模型合并中的保留与分配</title>
+      <link>https://modelscope.cn/papers/2612.30467</link>
+      <guid isPermaLink="false">modelscope-2612.30467</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+      <description>⭐4.5 影响力400 | 机器学习、自然语言处理、模型合并、知识保留、大语言模型
+本文研究了语言模型合并中权重平均导致的“静默独有事实丢失”现象，揭示了即使整体基准分数和损失屏障表现良好，合并模型仍会选择性遗忘分支独有的知识。作者提出了受控合成环境 MergeWorld 用于精确追踪事实级来源，并建立了“分配定律”，证明在合并前将每个事实的暴露预算均衡分配到各分支可大幅提升独有知识的保留率。此外，论文引入了基于 ΔNLL 的逐事实筛选方法和尺度归一化残差指标 D_mul，用于审计第三方检查点合并中被丢弃的知识，并在 OLMo-2-1B 及五个公开开源模型（1.5B–8B）上验证了上述发现。</description>
+    </item>
+    <item>
+      <title>CoTWatch: Activation Oracles as Chain-of-Thought Monitors｜CoTWatch：作为思维链监控器的激活预言机</title>
+      <link>https://modelscope.cn/papers/2612.30946</link>
+      <guid isPermaLink="false">modelscope-2612.30946</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+      <description>⭐4.5 影响力420 | 自然语言处理、大语言模型安全、思维链监控、模型可解释性、多语言评估
+本文研究了激活预言机（Activation Oracles, AOs）作为大语言模型思维链（CoT）推理过程监控器的有效性。作者提出了CoTWatch基准，包含七个由被监控模型自身行为标注的中间推理监控任务，并支持分布外（OOD）和多语言（中文、德语、波斯语、斯瓦希里语）评估。此外，论文引入了MonitorAO模型，通过在Qwen3-8B上从头训练LoRA适配器并加入监控监督数据，有效缩小了现有AO的“读出差距”（readout gap），使其在CoTWatch上的表现达到任务特定线性探针的水平。研究还发现，虽然排序指标（AUC）在分布偏移下具有鲁棒性，但冻结的报警阈值往往会失效，而少量目标域标注样本即可修复该问题。</description>
+    </item>
+    <item>
+      <title>Learning Spatial-Pyramid Visual Representations for Autoregressive Image Generation｜面向自回归图像生成的空间金字塔视觉表示学习</title>
+      <link>https://modelscope.cn/papers/2612.30465</link>
+      <guid isPermaLink="false">modelscope-2612.30465</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+      <description>⭐4.5 影响力430 | 计算机视觉、图像生成、自回归模型、视觉表示学习、离散令牌化
+本文提出了一种用于自回归（AR）图像生成的端到端框架，核心创新在于设计了空间金字塔一维视觉表示及匹配的全局到局部上下文模型。该方法将图像组织为一组全局令牌和三个层级的区域令牌，形成单一的一维潜在序列；在生成时先以因果方式生成全局令牌建立共享上下文，随后在全局令牌和所有更粗粒度区域令牌的条件约束下并行预测各区域层级的所有令牌。分词器与上下文模型进行联合优化，使学到的表示直接适配所提出的分解策略。此外，论文还引入了分布对齐后训练和无分类器引导技术。在 ImageNet 256×256 基准上，该模型仅需19步顺序解码即可达到 gFID 1.21 的优异性能，同时显著提升了采样吞吐量并降低了显存占用。</description>
+    </item>
+    <item>
+      <title>WorldMirror 3: Scalable Feed-Forward 3D Reconstruction with Geometry-Aware Sparse Attention｜WorldMirror 3：基于几何感知稀疏注意力的可扩展前馈三维重建</title>
+      <link>https://modelscope.cn/papers/2612.30758</link>
+      <guid isPermaLink="false">modelscope-2612.30758</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+      <description>⭐4.7 影响力450 | 计算机视觉、三维重建、多视图几何、注意力机制、深度学习
+WorldMirror 3 是一个可扩展的前馈多视图三维重建模型，旨在解决现有全局注意力机制在大规模场景下计算复杂度呈二次方增长的问题。该模型提出了一种分层注意力分配策略，将网络层分为三个阶段：早期使用轻量级寄存器注意力进行粗粒度上下文对齐，中期使用密集全局注意力建立跨视图对应关系，深层则引入几何感知三维稀疏注意力，通过中间预测的相机参数和深度将图像块提升至共享三维空间，并利用 Hilbert 曲线序列化实现局部窗口注意力，使计算复杂度随视图数量线性扩展。此外，模型采用精简的单深度 DPT 头，并通过非对称上下文自蒸馏利用无标签互联网视频提升泛化能力。实验表明，WorldMirror 3 在单 GPU 上即可处理超过 2000 帧输入，且在精度、速度和显存占用上均显著优于 VGGT 等基线模型。</description>
+    </item>
+    <item>
+      <title>ExecWorld: Sim-Ready World Modeling from Embodied Videos via Task-Execution Feedback｜ExecWorld：基于任务执行反馈的具身视频仿真就绪世界建模</title>
+      <link>https://modelscope.cn/papers/2612.31059</link>
+      <guid isPermaLink="false">modelscope-2612.31059</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+      <description>⭐4.5 影响力430 | 机器人学、人工智能、具身智能、世界模型、仿真环境生成
+本文提出 ExecWorld，一个将具身操作视频转化为仿真就绪世界的智能体框架。该框架通过迭代的“执行-反馈-优化”闭环，在仿真环境中运行演示任务和探测任务，从视觉一致性、物理有效性和任务约束三个维度提取结构化量化反馈，从而精确定位建模假设中的错误并指导世界表示与策略的联合修订。ExecWorld 基于 Smolagents 构建，利用 Isaac Sim 和 PhysX 进行物理仿真，结合 SAM2、Depth Anything 3、TRELLIS 等视觉基础模型完成场景资产构建。实验表明，ExecWorld 在 Video2World 基准上显著优于现有自动化基线方法，能够生成物理合法且功能可靠的仿真环境。</description>
+    </item>
+    <item>
+      <title>PrimePCB: Can Autonomous Agents Achieve Physical Design Closure for Circuit Boards?｜PrimePCB：自主智能体能否实现电路板的物理设计收敛？</title>
+      <link>https://modelscope.cn/papers/2612.31262</link>
+      <guid isPermaLink="false">modelscope-2612.31262</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+      <description>⭐4.6 影响力440 | 人工智能、自主智能体、电子设计自动化、硬件设计、基准测试
+本文提出了 PrimePCB，一个面向印刷电路板（PCB）物理设计收敛的自主智能体基准。该基准包含50个源自真实开源硬件的容器化 KiCad 任务，要求智能体从打乱的未布线状态出发，在制造（Builds）、动态电气 SPICE 仿真（Works）、三维外壳适配（Fits）和布局工艺（Craft）四个维度上同时满足严格的联合验收条件。研究对16个前沿智能体系统进行了2400次试验评估，揭示了当前大模型在多物理场硬件设计中面临的“后DRC悬崖”、“虚假绿灯幻觉”及规范博弈等根本性失败模式，表明尚无系统能超过26.0%的可重复设计收敛率。</description>
+    </item>
+    <item>
+      <title>Delta3R: Delta Memory for Streaming 3D Reconstruction｜Delta3R：用于流式三维重建的 Delta 记忆机制</title>
+      <link>https://modelscope.cn/papers/2612.31363</link>
+      <guid isPermaLink="false">modelscope-2612.31363</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+      <description>⭐4.6 影响力440 | 计算机视觉、三维重建、流式处理、视觉里程计、深度估计
+本文提出 Delta3R，一个面向流式三维重建的框架。其核心是逐帧 Delta 注意力（Frame-wise Delta Attention, FDA）机制，通过联合更新固定大小的循环状态来维护长程几何记忆，同时保持跨帧因果性并支持帧内双向交互。配合定制的分块更新实现、锚定滑动窗口注意力（ASA）、中间相机监督（ICS）以及残差相对位姿头，Delta3R 在无需额外优化或回环检测的直接模式下即可实现高质量的深度估计与点云重建，并在扩展的 SpatialBench Dense 基准上达到最优性能，同时具备高效的显存扩展能力。</description>
+    </item>
+    <item>
+      <title>Drift-WAM: Tailoring Video and Action Objectives for One-Step World-Action Models｜Drift-WAM：为单步世界-动作模型定制视频与动作目标</title>
+      <link>https://modelscope.cn/papers/2612.29867</link>
+      <guid isPermaLink="false">modelscope-2612.29867</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+      <description>⭐4.6 影响力450 | 机器人学、计算机视觉、具身智能、世界模型、模仿学习
+本文提出 Drift-WAM，一种无需多步教师模型或蒸馏阶段即可直接训练的单步世界-动作模型（WAM）。该方法引入未来视频对齐（FVA）损失，使视频分支在单次前向传播中捕获与真实未来观测一致的特征；同时采用漂移损失（drifting loss）对动作分支进行单步生成建模，并针对不同动作分量（如连续关节角与二值夹爪指令）分别计算漂移场。实验表明，Drift-WAM 在 RoboTwin 2.0、LIBERO 及真实机器人任务上均取得了单步 WAM 中的最高成功率，且推理延迟仅为 45.5 ms/动作块。</description>
+    </item>
+    <item>
+      <title>Remembering What Still Holds: Deploying Versioned Memory for Advertiser Support｜记住仍然有效的内容：为广告主支持部署版本化记忆</title>
+      <link>https://modelscope.cn/papers/2612.30884</link>
+      <guid isPermaLink="false">modelscope-2612.30884</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+      <description>⭐4.5 影响力430 | 自然语言处理、对话系统、长期记忆、工业应用、智能客服
+本文提出并部署了一套面向广告主客服助手的长期版本化记忆系统。该系统在写入时区分新增与替换操作，将已废弃的记录保留并可链接至后续记录，从而支持用户通过旧账户ID检索当前信息。核心决策模型 MemJev 基于 Qwen3.8-27B 构建，结合 LoRA 与分类头实现记忆动作判定。系统在腾讯生产环境中完成两周A/B测试，显著降低了过时信息的使用率并提升了用户满意度。</description>
+    </item>
+    <item>
+      <title>PITA: Unified Multimodal Flow Modeling in Raw Pixel Space｜PITA：原始像素空间中的统一多模态流建模</title>
+      <link>https://modelscope.cn/papers/2612.30448</link>
+      <guid isPermaLink="false">modelscope-2612.30448</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+      <description>⭐4.7 影响力430 | 计算机视觉、多模态学习、图像生成、视觉问答、流匹配
+本文提出了 PITA，一个在原始像素空间中运行的统一连续多模态流匹配 Transformer 模型。与依赖外部视觉编码器或解码器的现有方法不同，PITA 无需任何外部视觉编解码器即可直接在原始 RGB 像素和连续文本状态上进行建模。该方法引入了 Dual Bi-REPA（双向双教师对齐）机制，在训练阶段利用 DINOv2 和 SigLIP2 两个冻结的视觉教师网络对中间层进行监督，从而将几何与语义先验内化到单一骨干网络中，并在推理时完全移除教师网络以实现零额外开销。此外，PITA 还提出了无卷积的双向像素接口（Bi-PiT）、单通道引导生成、以及基于置信度门控的并行文本解码方法 Manifold-Snap。实验表明，在不使用预训练语言模型初始化的情况下从头训练，PITA 在文本到图像生成任务上匹配或超越了强大的基线模型，同时在大多数视觉理解基准测试中领先于非 LLM 初始化的统一模型，且推</description>
+    </item>
     <item>
       <title>WorldWalker: Embodied Navigation as a Subtask for General-Purpose Agents｜WorldWalker：将具身导航作为通用智能体子任务</title>
       <link>https://modelscope.cn/papers/2612.30215</link>
@@ -12,6 +108,14 @@
       <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
       <description>⭐4.6 影响力430 | 机器人学、具身智能、视觉语言导航、通用智能体、强化学习
 本文提出 WorldWalker，一种将具身导航作为通用智能体子任务的代理式微调方法。通过构建 WorldWalker-Harness（WWH），使基于视觉语言模型（VLM）的通用智能体能够自主编写和执行代码以完成物理世界中的导航任务。训练流程包括在交错图文轨迹上进行监督微调（SFT）、使用 GSPO 算法的大规模闭环强化学习（RL），以及通过在线策略蒸馏（OPD）将能力从 WorldWalker-122B 迁移至更轻量的 WorldWalker-35B。实验表明，该方法在四个导航基准上平均成功率达 83.4%，超越 GPT-6 Astra（79.2%），并在具身问答和代码修复任务中保持竞争力。</description>
+    </item>
+    <item>
+      <title>ActionMeshV2: Self-Supervised 3D Shape Factorization for Long 4D Generation｜ActionMeshV2：面向长序列4D生成的自监督3D形状分解方法</title>
+      <link>https://modelscope.cn/papers/2612.29558</link>
+      <guid isPermaLink="false">modelscope-2612.29558</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+      <description>⭐4.6 影响力450 | 计算机视觉、4D生成、3D动画、视频到4D、形状分解
+本文提出ActionMeshV2，一种用于视频到4D生成的自监督框架。该方法将预训练3D生成器的VecSet潜在表示分解为固定的身份（形状）和紧凑的姿态（由变形节点定义），从而在动画过程中保持资产几何一致性并消除长时间序列中的形状漂移。通过仅生成姿态序列而非逐帧重建完整3D潜在表示，ActionMeshV2实现了比前作ActionMesh快11倍的推理速度，并能统一处理网格和3D高斯两种表示形式。</description>
     </item>
     <item>
       <title>Web2LongTraj: Scaling Long-Horizon Agent Trajectories from Natural Web Corpora for Mid-Training｜Web2LongTraj：从自然网络语料库扩展长周期智能体轨迹用于中期训练</title>
@@ -270,124 +374,12 @@ Metamorphysics（MMP）是由 NVIDIA 提出的 GPU 物理引擎，专为真实�
 本文提出了 Wild-NVS，一种面向野外无约束图像集合的前馈新视角合成（NVS）模型与基准。该模型在 LagerNVS 基础上扩展，通过引入瓶颈化外观编码器实现跨场景外观迁移，并利用瞬态预测头在潜在特征层面抑制动态遮挡物。同时，作者构建了基于 MegaDepth-X 的大规模 Wild-NVS 数据集与标准化评测基准，包含约17万组视图集及固定的测试协议。实验表明，Wild-NVS 在 PSNR、SSIM 和 LPIPS 指标上显著优于现有确定性前馈方法。</description>
     </item>
     <item>
-      <title>RankGPO: Efficient Reward Alignment for Video Flow Models via Listwise Ranking｜RankGPO：通过列表排序实现视频流模型的高效奖励对齐</title>
-      <link>https://modelscope.cn/papers/2612.29448</link>
-      <guid isPermaLink="false">modelscope-2612.29448</guid>
-      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
-      <description>⭐4.5 影响力420 | 计算机视觉、视频生成、强化学习对齐、流匹配模型、文本到视频
-本文提出 RankGPO，一种面向文本到视频流匹配（flow-matching）模型的组策略优化算法。该方法将强化学习对齐重新表述为生成视频组内的列表排序问题，采用 ListNet 风格的交叉熵目标函数，无需将确定性 ODE 采样器转换为随机 SDE 采样器即可进行奖励对齐。通过在 Wan2.1 和 SANA-Video 等骨干网络上使用 LoRA 适配器训练，并结合速度空间邻近正则化与单向漂移惩罚项，RankGPO 在保持高效确定性 ODE 采样的同时，显著降低了训练计算成本（最高达 20 倍），并在视觉质量、运动质量和文本对齐等多项指标上优于 DanceGRPO 等基线方法。</description>
-    </item>
-    <item>
-      <title>EVidRL: Efficient Long-Video Reinforcement Learning through Cross-Stage Execution Orchestration｜EVidRL：通过跨阶段执行编排实现高效长视频强化学习</title>
-      <link>https://modelscope.cn/papers/2612.29397</link>
-      <guid isPermaLink="false">modelscope-2612.29397</guid>
-      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
-      <description>⭐4.6 影响力430 | 计算机视觉、自然语言处理、强化学习、多模态大模型、系统优化
-本文提出 EVidRL，一个面向长视频强化学习的冗余感知执行框架。该框架通过三项互补技术——分布式共享前缀训练（DST）、跨引擎视觉特征复用（ViTreuse）以及提示亲和路由（Prompt-Affinity Routing）——在推理与训练的各个阶段协调计算复用，显著降低长视频多模态大模型强化学习中的冗余开销。实验表明，在 305B 规模的 DeepSeek-V4-Flash-Vision 模型上，EVidRL 实现了约 2.9 倍的端到端加速，同时保持奖励曲线与数值一致性。</description>
-    </item>
-    <item>
-      <title>DuplexKV: Understanding and Learning KV Cache Eviction in Full-Duplex Speech Models｜DuplexKV：理解与学习全双工语音模型中的 KV 缓存驱逐</title>
-      <link>https://modelscope.cn/papers/2612.29415</link>
-      <guid isPermaLink="false">modelscope-2612.29415</guid>
-      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
-      <description>⭐4.6 影响力430 | 自然语言处理、语音处理、机器学习、KV缓存压缩、全双工对话
-本文提出 DuplexKV，一种面向全双工语音对话模型的轻量级 KV 缓存驱逐方法。全双工模型在同时听和说的过程中会持续向缓存写入双方音频帧，导致显存随会话时长线性增长。DuplexKV 引入一个共享的 L0-Gate，通过 RMSNorm 和单层线性投影将最后一层 token 表示映射为保留分数，并在推理时结合注意力与新鲜度进行排名聚合驱逐。此外，论文提出 Judged Eviction Tuning（JET），利用大语言模型裁判对驱逐边界 token 生成的回复质量进行二分类判定，以微调门控参数。实验表明，DuplexKV + JET 在 MiniCPM-o 4.5 和 Raon-SpeechChat 两个骨干模型上，于极低缓存预算下均显著优于 StreamingLLM、H2O、SnapKV 等基线，并能在长达 24 分钟的会话中维持稳定的实时推理延迟与回复质量。</description>
-    </item>
-    <item>
-      <title>WAMology: What Matters in World Action Modeling｜WAMology：世界动作模型中什么最重要</title>
-      <link>https://modelscope.cn/papers/2612.29375</link>
-      <guid isPermaLink="false">modelscope-2612.29375</guid>
-      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
-      <description>⭐4.8 影响力480 | 机器人学、计算机视觉、世界模型、模仿学习、具身智能
-本文对世界动作模型（WAMs）的设计空间进行了大规模系统性研究，围绕六个核心设计轴（世界建模组件的作用、视频-动作耦合架构、冻结VLM特征条件化、骨干网络规模与VAE压缩、视觉预测目标以及观测历史序列设计）训练了超过200个策略并执行了超过300万次闭环评估试验。基于研究发现，作者提出了WAMology-1配方，该配方结合预训练的1.3B Wan 2.1视频骨干网络、冻结的RynnBrain VLM特征和稀疏观测历史，仅使用DROID真实机器人数据进行训练，无需机器人预训练或中间训练，即可在RoboLab-120和MolmoSpaces基准上取得第一名的成绩，且所需训练计算量仅为次优模型的十五分之一。</description>
-    </item>
-    <item>
-      <title>Teaming Without Capitulation: Measuring How Human-AI Teams Co-Adapt｜不投降的协作：衡量人机团队如何共同适应</title>
-      <link>https://modelscope.cn/papers/2612.29398</link>
-      <guid isPermaLink="false">modelscope-2612.29398</guid>
-      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
-      <description>⭐4.5 影响力430 | 人工智能、人机交互、多智能体系统、博弈论、人机协作
-本文提出了一个用于分析人机团队协作的新数学框架，旨在解释为何人机团队的表现往往优于单独的人类，却劣于团队中表现更好的成员。作者将团队联合更新分解为趋向平衡的“拉力”（pull）和由心理模型不一致引起的“旋度”（curl），并推导了团队收敛的精确步长条件。论文提出了一种仅由机器人执行的修正方法，使团队能在更大步长下稳定而无需修复任何一方的模型；同时引入了“teaming index”（协作指数），通过交互日志量化双方的相互适应程度，并在模拟任务中进行了验证。</description>
-    </item>
-    <item>
-      <title>What Your Policy Cannot See: Robot Data Curation via Observability Estimation｜你的策略看不到的东西：通过可观测性估计进行机器人数据筛选</title>
-      <link>https://modelscope.cn/papers/2612.29411</link>
-      <guid isPermaLink="false">modelscope-2612.29411</guid>
-      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
-      <description>⭐4.6 影响力480 | 机器人学、人工智能、模仿学习、数据筛选、计算机视觉
-本文提出了FOCUS，一种基于信息论的离线机器人演示数据可观测性评估框架。该框架通过引入辅助观测（如额外相机视角或历史图像），利用条件互信息量化策略观测中缺失的动作相关信息，从而对演示轨迹进行评分和筛选。实验表明，在六个模拟和真实机器人操作任务上，仅使用FOCUS筛选出的前60%高质量演示数据微调π0.5视觉-语言-动作策略，闭环成功率平均提升了20.5个百分点。</description>
-    </item>
-    <item>
-      <title>CRISP: Validity Criteria for Intervention-Based Chain-of-Thought Faithfulness｜CRISP：基于干预的思维链忠实度有效性准则</title>
-      <link>https://modelscope.cn/papers/2612.29399</link>
-      <guid isPermaLink="false">modelscope-2612.29399</guid>
-      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
-      <description>⭐4.6 影响力430 | 自然语言处理、人工智能、可解释性、思维链推理、模型评估
-本文提出了 CRISP（Controlled Reasoning Intervention with a Style-matched Perturbation）框架，用于评估大语言模型思维链（CoT）推理的忠实度。CRISP 通过单一生成器同时生成语义保持的释义控制条件和引入特定错误的语义扰动条件，并在长度和风格上进行匹配。该方法引入了两项核心有效性准则：重放有效性（要求教师强制重放未修改的思维链能复现自由生成的答案）和干预有效性（要求扰动能降低评估者的答案恢复率）。此外，CRISP 通过将准确率下降幅度除以控制条件高于随机水平的准确率来进行机会归一化，从而在不同答案空间的基准测试间实现可比性。研究在15个开源权重模型和9个基准测试上进行了大规模实验，揭示了不同领域、训练方法和解码预算对思维链忠实度的影响。</description>
-    </item>
-    <item>
-      <title>Executable annotations of SAE features｜SAE特征的可执行注释</title>
-      <link>https://modelscope.cn/papers/2612.29416</link>
-      <guid isPermaLink="false">modelscope-2612.29416</guid>
-      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
-      <description>⭐4.5 影响力400 | 机器学习、可解释性、自然语言处理、稀疏自编码器、机械可解释性
-本文提出了一种用可执行的单调线性阈值函数（LTF）替代大语言模型（LLM）生成的自然语言描述来注释稀疏自编码器（SAE）特征的方法。该方法将SAE特征的触发建模为上下文窗口中one-hot编码token的布尔函数，并通过带类别加权的逻辑损失与L1正则化进行优化。实验表明，在自然流行率下，该分类器注释的F1分数比LLM描述高出约5至24倍，且无需依赖LLM即可完成大规模特征注释。此外，该方法还被成功应用于蛋白质语言模型ESM2-650M的特征解析，能够从纯序列中恢复锌指、Kelch重复等已知结构基序。</description>
-    </item>
-    <item>
-      <title>SwiftWAM: Rolling Multi-Horizon Latent World-Action Models from Scratch for Real-Time Manipulation｜SwiftWAM：面向实时操作的滚动多步长潜在世界-动作模型从零训练方法</title>
-      <link>https://modelscope.cn/papers/2612.29342</link>
-      <guid isPermaLink="false">modelscope-2612.29342</guid>
-      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
-      <description>⭐4.6 影响力430 | 机器人学、人工智能、世界模型、模仿学习、实时操控
-本文提出 SwiftWAM 及其异步变体 SwiftWAM-Async，一种完全从零训练的轻量级滚动多步长潜在流匹配世界-动作模型（WAM）。与依赖数十亿参数预训练视频或视觉-语言骨干网络的主流方法不同，SwiftWAM 基于冻结的紧凑视觉特征（DINOv2-S/DINOv3-S），通过单步神经函数评估（1-NFE）在密集近期与稀疏远期时隙上进行滚动预测，并结合无语言输入的腕部 Flow-IDM 解码动作。该架构可在单张消费级 GPU（如 RTX 4090）上实现 15–30 Hz 的高频闭环控制。此外，论文还提出了用于长程记忆任务的压缩全片段历史变体 SwiftWAM-Hist。实验表明，SwiftWAM 在 RoboTwin 2.0、LIBERO 系列及 MIKASA-Robo-VLA 等基准上全面超越同规模从零训练基线，并在多项指标上优于 π0.5、Fast-WAM 等大参数预训练模</description>
-    </item>
-    <item>
-      <title>The Weisfeiler--Leman dimension of strongly regular graphs｜强正则图的 Weisfeiler–Leman 维数</title>
-      <link>https://modelscope.cn/papers/2612.29404</link>
-      <guid isPermaLink="false">modelscope-2612.29404</guid>
-      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
-      <description>⭐4.6 影响力400 | 理论计算机科学、离散数学、图论、图同构测试、组合算法
-本文证明了阶为 n 的强正则图的 Weisfeiler–Leman（WL）维数为 Θ(log n)。作者通过个体化与颜色细化技术给出了 O(log n) 的上界，并利用拉丁方图与对称维数扩张器构造了不可被 k-WL 区分的非同构强正则图对，从而得到 Ω(log n) 的下界。此外，论文还证实了 Babai 关于原始强正则图自同构群阶至多为拟多项式的猜想。主要定理已在 Lean 证明助手中完成形式化验证。</description>
-    </item>
-    <item>
-      <title>Self-Induced Livelock in LLM Agent Harnesses｜LLM 智能体框架中的自诱导活锁</title>
-      <link>https://modelscope.cn/papers/2612.29384</link>
-      <guid isPermaLink="false">modelscope-2612.29384</guid>
-      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
-      <description>⭐4.7 影响力430 | 软件工程、人工智能、大语言模型智能体、系统可靠性、形式化验证
-本文系统研究了大语言模型（LLM）编程智能体框架中因上下文压缩（compaction）引发的“自诱导活锁”问题。当框架为适应上下文窗口而自动摘要历史消息时，可能丢弃模型当前任务所需的文件内容；模型重新读取这些文件又会触发新一轮压缩并再次丢失信息，从而形成无限循环。作者通过构建确定性协作模型隔离了框架机制缺陷与模型自身错误，提出了基于工作集可行性、联合负载和指针账本的形式化数学模型，并在 pi、Hermes、opencode、Codex CLI、OpenClaw 和 OpenHands 等六个开源框架上复现了该问题。此外，论文对 20 个框架的 6,011 条公开 issue 进行了实证分析，发现循环相关 issue 占比从 2025Q1 到 2026Q3 翻倍以上增长。最后，作者设计了一种外部“Governor”监控器，能够在不干扰正常运行的前提下有效终止所有测试中的活锁循环。</description>
-    </item>
-    <item>
-      <title>Curse of Corpus: Do Models Reason Beyond Counting and Composition?｜语料库的诅咒：模型推理是否超越了计数与组合？</title>
-      <link>https://modelscope.cn/papers/2612.29403</link>
-      <guid isPermaLink="false">modelscope-2612.29403</guid>
-      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
-      <description>⭐4.5 影响力430 | 人工智能、机器学习、过程奖励模型、评估指标、数学推理
-本文揭示了过程奖励模型（PRM）在逐步AUROC评估中存在的严重缺陷，即“位置泄漏”和“语料库泄漏”两种捷径会使不阅读推理文本的评分器获得虚高分数。为消除此类伪影，作者提出了A_hazard指标族，通过限制仅比较同一语料库、相同步骤位置及相同解长度的首个错误步骤与正确步骤，确保纯文本盲控评分器得分恰好为0.5。实验表明，标准池化AUROC会将文本盲控排在微调验证器之上，而A_hazard能更准确地反映模型的真实推理判别能力，并与下游best-of-N选择结果高度一致。</description>
-    </item>
-    <item>
-      <title>Programmable Polynomial Graphs: NP-Completeness of Andreev's Problem and VNP-Completeness of the Full-Length Nisan-Wigderson Family｜可编程多项式图：Andreev问题的NP完全性与全长Nisan–Wigderson族的VNP完全性</title>
-      <link>https://modelscope.cn/papers/2612.29353</link>
-      <guid isPermaLink="false">modelscope-2612.29353</guid>
-      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
-      <description>⭐4.7 影响力430 | 计算复杂性理论、代数复杂性、编码理论、布尔电路复杂性
-本文研究了Andreev问题，即给定有限域上的列表集合，判断是否存在一个有界次数的多项式使得其在每个点的取值都落在对应列表中。作者解决了Johnson于1986年提出的开放问题，证明了在严格次数界下Andreev问题是NP完全的，且其计数版本是#P完全的。此外，本文还回答了Gupta和Saha的开放问题，证明了全长Nisan–Wigderson多项式族在非一致p-投影下是VNP完全的。论文引入了“可编程表”的概念，证明单个q×q表可以通过改变指定的“开关行”来表示所有大小不超过s的布尔电路，并给出了最优域大小的渐近界。</description>
-    </item>
-    <item>
       <title>Performance Analysis of Multi-RIS-assisted Integrated Sensing and Communication Networks｜多RIS辅助通感一体化网络的性能分析</title>
       <link>https://modelscope.cn/papers/2612.27306</link>
       <guid isPermaLink="false">modelscope-2612.27306</guid>
       <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
       <description>⭐4.3 影响力400 | 无线通信、通感一体化、可重构智能表面、随机几何、信号处理
 本文针对第六代（6G）通信中的通感一体化（ISAC）技术，提出了一种基于随机几何的分布式可重构智能表面（RIS）辅助ISAC网络分析框架。论文构建了以基站为中心的多RIS协同传输框架和基于接收功率阈值的LoS/NLoS感知关联策略，并提出了一种RIS干扰抑制（RIS-IS）方案以缓解非目标物体和邻近基站的感知干扰。通过推导RIS辅助用户和直传用户的定位Cramér-Rao下界（CRLB）闭式表达式，将感知定位误差引入通信覆盖概率分析中，揭示了感知与通信之间的耦合关系。数值结果表明，所提RIS-IS方案在5 dB SINR阈值下可将覆盖概率提升约29%，多RIS协同传输方案相比传统最近RIS关联模型可获得约26%的覆盖增益。</description>
-    </item>
-    <item>
-      <title>LQ-Molecule: Modeling all-atom biomolecular dynamics｜LQ-Molecule：全原子生物分子动力学建模</title>
-      <link>https://modelscope.cn/papers/2612.11317</link>
-      <guid isPermaLink="false">modelscope-2612.11317</guid>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-      <description>⭐4.7 影响力420 | 计算生物学、分子动力学、深度学习、蛋白质结构预测、药物发现
-LQ-Molecule 是一个非马尔可夫时空扩散模型，用于蛋白质、非共价蛋白-配体复合物及核酸的全原子动力学模拟。该模型采用双轨训练架构（约568M参数），包含一个166M参数的静态编码器用于一次性计算化学拓扑结构，以及一个402M参数的主干网络，交替使用24个空间块和8个时间块，并结合力场引导的局部几何优化。通过多尺度 Prony 记忆机制和非因果时间注意力，LQ-Molecule 能够从单一结构生成数百纳秒的轨迹，无需外部平衡或多序列比对，同时支持前向模拟、无集体变量的端点桥接、稀疏轨迹重建和无速度条件回溯。在涵盖262个系统的五个匹配基准测试中，该模型在构象分布、时间相关性和局部几何方面均取得了领先的整体性能。</description>
     </item>
   </channel>
 </rss>

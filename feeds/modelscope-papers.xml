@@ -4,7 +4,15 @@
     <title>ModelScope Papers</title>
     <link>https://modelscope.cn/papers</link>
     <description>魔搭社区论文雷达（自建，每 2 小时更新）</description>
-    <lastBuildDate>Mon, 21 Dec 2026 15:51:33 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 23:08:38 +0000</lastBuildDate>
+    <item>
+      <title>jina-embeddings-v5.1-omni: Improving Embeddings Across Tasks and Modalities｜jina-embeddings-v5.1-omni：跨任务与跨模态改进嵌入表示</title>
+      <link>https://modelscope.cn/papers/2612.31221</link>
+      <guid isPermaLink="false">modelscope-2612.31221</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+      <description>⭐4.5 影响力430 | 自然语言处理、多模态学习、表示学习、信息检索、嵌入模型
+本文提出了 jina-embeddings-v5.1-omni-nano（0.95B参数）和 jina-embeddings-v5.1-omni-small（1.56B参数）两个全模态嵌入模型，支持文本、图像、文档、视频和音频。模型基于前代 jina-embeddings-v5-omni 进行分阶段持续训练，通过冻结共享基础权重并针对检索、文本匹配、聚类和分类四个任务分别训练适配器，结合文档选择性自蒸馏、监督对比学习与标签锚定对比损失等技术，在缓解灾难性遗忘的同时显著提升了非文档图像、视频、音频及非检索任务的性能。模型支持 Matryoshka 维度截断与低比特量化，并以 CC BY-NC 4.0 许可证开放权重。</description>
+    </item>
     <item>
       <title>SOLO: Self-Supervised On-Policy RL from Offline Agent Interactions｜SOLO：基于离线智能体交互的自监督同策略强化学习</title>
       <link>https://modelscope.cn/papers/2612.31328</link>
@@ -108,6 +116,22 @@ WorldMirror 3 是一个可扩展的前馈多视图三维重建模型，旨在解
       <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
       <description>⭐4.6 影响力430 | 机器人学、具身智能、视觉语言导航、通用智能体、强化学习
 本文提出 WorldWalker，一种将具身导航作为通用智能体子任务的代理式微调方法。通过构建 WorldWalker-Harness（WWH），使基于视觉语言模型（VLM）的通用智能体能够自主编写和执行代码以完成物理世界中的导航任务。训练流程包括在交错图文轨迹上进行监督微调（SFT）、使用 GSPO 算法的大规模闭环强化学习（RL），以及通过在线策略蒸馏（OPD）将能力从 WorldWalker-122B 迁移至更轻量的 WorldWalker-35B。实验表明，该方法在四个导航基准上平均成功率达 83.4%，超越 GPT-6 Astra（79.2%），并在具身问答和代码修复任务中保持竞争力。</description>
+    </item>
+    <item>
+      <title>Division-Free Resultants, All-Density Modular Subset-Sum, and Algebraic Syzygies on Elliptic Curves｜无除法结式、全密度模子集和与椭圆曲线上的代数合冲</title>
+      <link>https://modelscope.cn/papers/2612.29654</link>
+      <guid isPermaLink="false">modelscope-2612.29654</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+      <description>⭐4.5 影响力350 | 密码学、符号计算、计算复杂性、代数几何、形式化验证
+本文提出了六类经机器验证的代数与算法突破，涵盖交换环上无除法结式计算、任意密度模子集和问题、椭圆曲线 Semaev 求和张量秩压缩、倍点塔 Hilbert 函数、Hasse-二项式矩零化测度以及 Thue-Morse 序列极值性质。核心贡献包括：利用 Grassmann-Plücker 合冲在任意交换环上以12次乘法零除法计算三次结式；提出深度3八臂共享核循环弧 Voronoi 合并器，在所有密度下以低于 2^{0.3400n} 的时间和低于 2^{0.2500n} 的空间求解模子集和问题；将 secp256k1 曲线上 Semaev 多项式的张量秩从 5^m 降至 5·3^{m-1}，并将256 GiB的轨道多项式评估压缩至84.26 KiB。所有结果均通过 Lean 4.37.0 进行了零公理形式化验证。</description>
+    </item>
+    <item>
+      <title>Amnesic Orchestration: Multi-Model Agentic Mathematical Discovery on Small Token Budgets｜Amnesic Orchestration：小 Token 预算下的多模型智能体数学发现</title>
+      <link>https://modelscope.cn/papers/2612.29781</link>
+      <guid isPermaLink="false">modelscope-2612.29781</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+      <description>⭐4.4 影响力380 | 人工智能、多智能体系统、自动定理证明、数学发现、强化学习
+本文提出 Amnesic Orchestration（遗忘式编排）方法，通过 LABRAT 与 ChatSnap 工具实现跨多个大语言模型家族的协作式数学发现。该方法引入 Context Shedding（上下文剥离）机制，在每次智能体会话交接时丢弃 96.7% 的对话散文，仅保留 1.8k token 的零 LLM Carry 种子，从而避免长上下文会话中的“框架锁定”停滞现象。系统采用双波次流水线、八卡透镜牌组以及多环可执行验证器，并结合 Lean 4.37.0 内核进行形式化证明。实验在代数、零知识电路、指数级子集和及量化市场强化学习等领域取得了多项突破，包括将三次结式的乘法次数从 15 降至 12，并生成 2,032 个经 Lean 4 验证的定理。</description>
     </item>
     <item>
       <title>ActionMeshV2: Self-Supervised 3D Shape Factorization for Long 4D Generation｜ActionMeshV2：面向长序列4D生成的自监督3D形状分解方法</title>
@@ -348,30 +372,6 @@ Metamorphysics（MMP）是由 NVIDIA 提出的 GPU 物理引擎，专为真实�
       <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
       <description>⭐4.6 影响力450 | 统计学、信息论、非参数估计、混合模型、经验贝叶斯
 本文建立了一维高斯混合模型和泊松混合模型中非参数最大似然估计器（NPMLE）的局部自适应性质。研究表明，在无需预先知道目标区间的情况下，NPMLE 能够在任意固定有界区间上实现平方 Hellinger 风险的近参数收敛速率，且该结果对所有混合分布一致成立。论文通过引入新的泛函不等式控制边界效应，结合经验过程论证，证明了 NPMLE 的局部自适应性，并将该理论应用于 Fisher 物种问题，构造了一种免调参的插件估计器，达到了近乎最优的风险界。</description>
-    </item>
-    <item>
-      <title>Hybrid Analytic Differentiability for Physics Simulation｜面向物理仿真的混合解析可微分性</title>
-      <link>https://modelscope.cn/papers/2612.29429</link>
-      <guid isPermaLink="false">modelscope-2612.29429</guid>
-      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
-      <description>⭐4.6 影响力450 | 机器人学、物理仿真、可微分编程、强化学习、机器学习
-本文提出了一种名为“混合解析可微分性”（hybrid analytic differentiability）的方法，用于计算完整 MuJoCo 仿真步的精确梯度。该方法结合了隐式微分、自动微分和自定义解析导数，在不修改前向动力学代码和公式的前提下，为基于 NVIDIA Warp 框架的 GPU 批处理重写版本 MuJoCo Warp 实现了高效的可选择反向传播。其核心优势在于仅需一次线性求解即可复用前向牛顿求解器的 Hessian 矩阵，且内存开销不随求解器迭代次数增长。实验在初始值问题、轨迹优化和系统辨识等16个任务上验证了方法的有效性，并在性能上显著优于基于 JAX 的 MJX 实现。</description>
-    </item>
-    <item>
-      <title>CrowdDirector: Controllable Multi-Human Motion Generation via Sparse Social Coordination｜CrowdDirector：基于稀疏社交协调的可控多人运动生成</title>
-      <link>https://modelscope.cn/papers/2612.29413</link>
-      <guid isPermaLink="false">modelscope-2612.29413</guid>
-      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
-      <description>⭐4.6 影响力450 | 计算机视觉、人体运动生成、多智能体交互、扩散模型、3D动画
-本文提出 CrowdDirector，一个用于可控多人3D运动生成的分层生成框架。其核心思想是将全局社交协调与局部身体运动解耦：第一阶段 SocialDiT（社交扩散Transformer）通过交替使用时间注意力与社交注意力，联合生成所有人的紧凑根节点、头部和手腕轨迹；第二阶段 BodyDiT 利用上述轨迹及从 SocialDiT 提取的社交隐变量，独立并行地为每个人生成精细的全身 SMPL-X 运动。该框架支持个体/场景文本描述、关系指令（如距离、注视对齐、相对朝向）以及人群规模等多种条件控制，在 Embody3D 数据集上的文本到运动生成、运动预测、社交控制和人群扩展等任务中均取得了领先性能，并能高效扩展至128人的大规模人群。</description>
-    </item>
-    <item>
-      <title>Feed-forward Novel View Synthesis using Latent Representations for In-the-Wild Images｜基于潜在表示的野外图像前馈新视角合成 Wild-NVS</title>
-      <link>https://modelscope.cn/papers/2612.29443</link>
-      <guid isPermaLink="false">modelscope-2612.29443</guid>
-      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
-      <description>⭐4.5 影响力430 | 计算机视觉、新视角合成、三维重建、图像生成
-本文提出了 Wild-NVS，一种面向野外无约束图像集合的前馈新视角合成（NVS）模型与基准。该模型在 LagerNVS 基础上扩展，通过引入瓶颈化外观编码器实现跨场景外观迁移，并利用瞬态预测头在潜在特征层面抑制动态遮挡物。同时，作者构建了基于 MegaDepth-X 的大规模 Wild-NVS 数据集与标准化评测基准，包含约17万组视图集及固定的测试协议。实验表明，Wild-NVS 在 PSNR、SSIM 和 LPIPS 指标上显著优于现有确定性前馈方法。</description>
     </item>
     <item>
       <title>Performance Analysis of Multi-RIS-assisted Integrated Sensing and Communication Networks｜多RIS辅助通感一体化网络的性能分析</title>

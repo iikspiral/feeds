@@ -4,7 +4,23 @@
     <title>ModelScope Papers</title>
     <link>https://modelscope.cn/papers</link>
     <description>魔搭社区论文雷达（自建，每 2 小时更新）</description>
-    <lastBuildDate>Tue, 22 Dec 2026 15:58:51 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 21:35:33 +0000</lastBuildDate>
+    <item>
+      <title>Intellect-4｜INTELLECT-4：面向长时运行智能体任务的混合专家模型后训练</title>
+      <link>https://modelscope.cn/papers/2612.35428</link>
+      <guid isPermaLink="false">modelscope-2612.35428</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <description>⭐4.7 影响力430 | 自然语言处理、强化学习、智能体系统、混合专家模型、软件工程
+INTELLECT-4 是由 Prime Intellect 团队发布的 284B 参数混合专家（MoE）模型，基于 DeepSeek-V4-Flash-Base 进行后训练，专为长时间运行的智能体任务设计。该工作提出了一套统一的后训练基础设施 prime-rl，涵盖数据生成、监督微调（SFT）、异步强化学习（RL）与评估全流程。在 RL 阶段，系统支持超过 20,000 个并发智能体回滚，单次回滚可持续长达 48 小时。推理端基于 vLLM 扩展了双向 KV 缓存传输与投机解码，实现约 99% 的提示词重用率与 3.37 倍的输出吞吐提升。训练端采用 FSDP2、自定义 Mega MoE 内核及 MXFP8 量化感知训练。在 14 项智能体基准测试中，INTELLECT-4 在其中 13 项上超越了同源基座后训练的 DeepSeek-V4-Flash-0731，并在六个开源权重模型中综合</description>
+    </item>
+    <item>
+      <title>OmegaLoop: Towards Scalable Deep Looping in Language Models｜OmegaLoop：面向语言模型的可扩展深度循环</title>
+      <link>https://modelscope.cn/papers/2612.35519</link>
+      <guid isPermaLink="false">modelscope-2612.35519</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <description>⭐4.6 影响力430 | 自然语言处理、大语言模型、混合专家模型、投机解码、高效推理
+本文提出 OmegaLoop，一种用于训练循环大语言模型的统一方法。该方法基于前奏-核心-尾声（prelude-core-coda）架构，引入跨循环残差更新（CLR）以防止状态崩溃，并采用随机循环训练策略在每个批次中同时监督所有支持的深度。此外，论文提出了激进投机解码（ASD）利用浅层循环作为早期验证器实现无损加速，以及移位残差并行（SRP）解码将多循环计算批处理为单次调用以消除线性延迟增长。在 4.8B 参数的 MoE 模型上，OmegaLoop 实现了随循环深度单调递增的预测质量，并在下游任务和长上下文基准上取得显著提升。</description>
+    </item>
     <item>
       <title>Simulated annealing and non-reconstruction for general spin systems on random regular graphs｜随机正则图上一般自旋系统的模拟退火与非重构</title>
       <link>https://modelscope.cn/papers/2612.35408</link>
@@ -364,22 +380,6 @@ MoMaInf 是一个用于构建和运行具身智能体标准化仿真沙盒的闭
       <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
       <description>⭐4.3 影响力380 | 计算机视觉、遥感、合成孔径雷达、船舶分类、域泛化
 本文研究在船舶关闭AIS应答器（即“暗船”）的情况下，利用Sentinel-1合成孔径雷达（SAR）影像进行货船与油轮二分类任务。论文量化了当船舶长度仅能粗略测量至约10米时，CNN图像特征相对于纯长度基线所带来的性能增益，并揭示了跨海域泛化中的捷径学习问题（如模型将停泊状态误判为油轮）。研究采用ResNet-18架构，在美国多个训练区域、严格留出的纽约和切萨皮克测试区域以及丹麦水域进行了评估，同时对比了Umbra和Capella的1米高分辨率影像表现。作者还发布了一个包含港口标志、可见性标志及距离海岸线信息的公开芯片数据集，并提出了按区域留出、按船舶去重划分等更严谨的评估实践。</description>
-    </item>
-    <item>
-      <title>FlowCloth: Real-Time Cloth State Estimation for Robotic Manipulation via Conditional Flow Matching｜FlowCloth：基于条件流匹配的机器人操作实时布料状态估计</title>
-      <link>https://modelscope.cn/papers/2612.35292</link>
-      <guid isPermaLink="false">modelscope-2612.35292</guid>
-      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
-      <description>⭐4.4 影响力400 | 机器人学、计算机视觉、布料状态估计、可变形物体操作、三维重建
-FlowCloth 是一种用于机器人布料操作的实时布料状态估计方法，采用条件流匹配（Conditional Flow Matching）技术，仅需4个 Euler 积分步即可从部分点云预测完整的布料网格。相比使用相同架构和数据的100步扩散模型，FlowCloth 速度快25倍且精度更高。论文还引入了1.1万个 MuJoCo 模拟桌面折叠状态来补充 TRTM 数据集，并提出“观测浮雕”（observation relief）与“尺寸感知模板”（size-aware template）以消除真实平坦布料上的虚假折叠估计。在40次真实折叠实验中，FlowCloth 的 Chamfer 距离为5.8 mm，端到端运行速度达12.7 FPS；其仅预测轮廓的变体 FlowCloth-C 可达23 FPS，并在机器人抓取与放置任务中实现了100%的抓取成功率和90%的放置成功率。</description>
-    </item>
-    <item>
-      <title>RoaDSaVe: A Robust Lane Detection Method Based on Validity Borrowing From Reliable Lines｜RoaDSaVe：一种基于可靠车道线有效性借用的鲁棒车道检测方法</title>
-      <link>https://modelscope.cn/papers/2612.35290</link>
-      <guid isPermaLink="false">modelscope-2612.35290</guid>
-      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
-      <description>⭐4.2 影响力380 | 计算机视觉、自动驾驶、车道线检测、语义分割、图像传感器
-本文提出了RoaDSaVe方法，用于解决复杂场景下的车道线检测问题。该方法包含三个核心模块：场景感知模块利用ResNet34和改进的FPN网络结合语义与空间特征进行可行驶区域和车道线的初步分割；物理推理模块通过鸟瞰图投影和优化成本函数拟合车道线参数并评估其有效性；有效性影响模块则通过高斯刺激机制，使高置信度的有效车道线为受阴影、磨损等局部挑战影响的潜在点提供有效性支持，从而在不依赖时序信息的情况下提升困难区域的检测率。实验表明该方法在多个公开数据集上取得了优异性能。</description>
     </item>
     <item>
       <title>Recognition of Link Complements in Doubly Exponential Time｜双重指数时间内链环补的识别</title>

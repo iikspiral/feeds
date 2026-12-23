@@ -4,146 +4,153 @@
     <title>GitHub Trending Daily</title>
     <link>https://github.com/trending</link>
     <description>GitHub Trending（自建，带仓库描述，每 2 小时更新）</description>
-    <lastBuildDate>Tue, 22 Dec 2026 21:35:35 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 02:38:35 +0000</lastBuildDate>
     <item>
       <title>NVIDIA/NOCA</title>
       <link>https://github.com/NVIDIA/NOCA</link>
       <guid isPermaLink="false">trending-NVIDIA/NOCA</guid>
-      <pubDate>Tue, 22 Dec 2026 21:35:35 +0000</pubDate>
-      <description>2,494 stars today | Open Computer Agent ( ): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.</description>
+      <pubDate>Wed, 23 Dec 2026 02:38:35 +0000</pubDate>
+      <description>2,518 stars today | Open Computer Agent ( ): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.</description>
     </item>
     <item>
       <title>google/GNM</title>
       <link>https://github.com/google/GNM</link>
       <guid isPermaLink="false">trending-google/GNM</guid>
-      <pubDate>Tue, 22 Dec 2026 21:35:35 +0000</pubDate>
-      <description>2,300 stars today | An open ecosystem of parametric human models and perception stacks, starting with Head.</description>
+      <pubDate>Wed, 23 Dec 2026 02:38:35 +0000</pubDate>
+      <description>2,312 stars today | An open ecosystem of parametric human models and perception stacks, starting with Head.</description>
     </item>
     <item>
       <title>deepseek-ai/3FS</title>
       <link>https://github.com/deepseek-ai/3FS</link>
       <guid isPermaLink="false">trending-deepseek-ai/3FS</guid>
-      <pubDate>Tue, 22 Dec 2026 21:35:35 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 02:38:35 +0000</pubDate>
       <description>568 stars today | A high-performance distributed file system designed to address the challenges of AI training and inference workloads.</description>
     </item>
     <item>
       <title>kalil0321/reverse-api-engineer</title>
       <link>https://github.com/kalil0321/reverse-api-engineer</link>
       <guid isPermaLink="false">trending-kalil0321/reverse-api-engineer</guid>
-      <pubDate>Tue, 22 Dec 2026 21:35:35 +0000</pubDate>
-      <description>457 stars today | Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.</description>
+      <pubDate>Wed, 23 Dec 2026 02:38:35 +0000</pubDate>
+      <description>324 stars today | Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.</description>
     </item>
     <item>
       <title>google/skills</title>
       <link>https://github.com/google/skills</link>
       <guid isPermaLink="false">trending-google/skills</guid>
-      <pubDate>Tue, 22 Dec 2026 21:35:35 +0000</pubDate>
-      <description>109 stars today | Agent Skills for Google products and technologies</description>
+      <pubDate>Wed, 23 Dec 2026 02:38:35 +0000</pubDate>
+      <description>117 stars today | Agent Skills for Google products and technologies</description>
+    </item>
+    <item>
+      <title>sickn33/agentic-awesome-skills</title>
+      <link>https://github.com/sickn33/agentic-awesome-skills</link>
+      <guid isPermaLink="false">trending-sickn33/agentic-awesome-skills</guid>
+      <pubDate>Wed, 23 Dec 2026 02:38:35 +0000</pubDate>
+      <description>828 stars today | 3,913+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.</description>
     </item>
     <item>
       <title>HKUDS/Vibe-Trading</title>
       <link>https://github.com/HKUDS/Vibe-Trading</link>
       <guid isPermaLink="false">trending-HKUDS/Vibe-Trading</guid>
-      <pubDate>Tue, 22 Dec 2026 21:35:35 +0000</pubDate>
-      <description>829 stars today | " : Your Personal Trading Agent"</description>
+      <pubDate>Wed, 23 Dec 2026 02:38:35 +0000</pubDate>
+      <description>838 stars today | " : Your Personal Trading Agent"</description>
     </item>
     <item>
       <title>NVIDIA/garak</title>
       <link>https://github.com/NVIDIA/garak</link>
       <guid isPermaLink="false">trending-NVIDIA/garak</guid>
-      <pubDate>Tue, 22 Dec 2026 21:35:35 +0000</pubDate>
-      <description>1,024 stars today | the LLM vulnerability scanner</description>
+      <pubDate>Wed, 23 Dec 2026 02:38:35 +0000</pubDate>
+      <description>1,025 stars today | the LLM vulnerability scanner</description>
     </item>
     <item>
       <title>google-research/harness2</title>
       <link>https://github.com/google-research/harness2</link>
       <guid isPermaLink="false">trending-google-research/harness2</guid>
-      <pubDate>Tue, 22 Dec 2026 21:35:35 +0000</pubDate>
-      <description>516 stars today | </description>
+      <pubDate>Wed, 23 Dec 2026 02:38:35 +0000</pubDate>
+      <description>510 stars today | </description>
     </item>
     <item>
       <title>alibaba/open-code-review</title>
       <link>https://github.com/alibaba/open-code-review</link>
       <guid isPermaLink="false">trending-alibaba/open-code-review</guid>
-      <pubDate>Tue, 22 Dec 2026 21:35:35 +0000</pubDate>
-      <description>55 stars today | Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI &amp; Anthropic compatible.</description>
+      <pubDate>Wed, 23 Dec 2026 02:38:35 +0000</pubDate>
+      <description>63 stars today | Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI &amp; Anthropic compatible.</description>
     </item>
     <item>
       <title>openhackai/OpenHack</title>
       <link>https://github.com/openhackai/OpenHack</link>
       <guid isPermaLink="false">trending-openhackai/OpenHack</guid>
-      <pubDate>Tue, 22 Dec 2026 21:35:35 +0000</pubDate>
-      <description>1,088 stars today | The #1 Open Source Pentest Harness</description>
+      <pubDate>Wed, 23 Dec 2026 02:38:35 +0000</pubDate>
+      <description>1,089 stars today | The #1 Open Source Pentest Harness</description>
     </item>
     <item>
       <title>MengTo/Skills</title>
       <link>https://github.com/MengTo/Skills</link>
       <guid isPermaLink="false">trending-MengTo/Skills</guid>
-      <pubDate>Tue, 22 Dec 2026 21:35:35 +0000</pubDate>
-      <description>918 stars today | Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.</description>
+      <pubDate>Wed, 23 Dec 2026 02:38:35 +0000</pubDate>
+      <description>920 stars today | Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.</description>
     </item>
     <item>
       <title>1jehuang/jcode</title>
       <link>https://github.com/1jehuang/jcode</link>
       <guid isPermaLink="false">trending-1jehuang/jcode</guid>
-      <pubDate>Tue, 22 Dec 2026 21:35:35 +0000</pubDate>
-      <description>336 stars today | High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows</description>
+      <pubDate>Wed, 23 Dec 2026 02:38:35 +0000</pubDate>
+      <description>338 stars today | High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows</description>
     </item>
     <item>
       <title>twbs/bootstrap</title>
       <link>https://github.com/twbs/bootstrap</link>
       <guid isPermaLink="false">trending-twbs/bootstrap</guid>
-      <pubDate>Tue, 22 Dec 2026 21:35:35 +0000</pubDate>
-      <description>16 stars today | The most popular HTML, CSS, and JavaScript framework for developing responsive, mobile first projects on the web.</description>
+      <pubDate>Wed, 23 Dec 2026 02:38:35 +0000</pubDate>
+      <description>22 stars today | The most popular HTML, CSS, and JavaScript framework for developing responsive, mobile first projects on the web.</description>
     </item>
     <item>
       <title>nextlevelbuilder/ui-ux-pro-max-skill</title>
       <link>https://github.com/nextlevelbuilder/ui-ux-pro-max-skill</link>
       <guid isPermaLink="false">trending-nextlevelbuilder/ui-ux-pro-max-skill</guid>
-      <pubDate>Tue, 22 Dec 2026 21:35:35 +0000</pubDate>
-      <description>415 stars today | An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.</description>
+      <pubDate>Wed, 23 Dec 2026 02:38:35 +0000</pubDate>
+      <description>432 stars today | An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.</description>
     </item>
     <item>
       <title>fastrepl/anarlog</title>
       <link>https://github.com/fastrepl/anarlog</link>
       <guid isPermaLink="false">trending-fastrepl/anarlog</guid>
-      <pubDate>Tue, 22 Dec 2026 21:35:35 +0000</pubDate>
-      <description>803 stars today | Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK &amp; native Rust/GPUI alternative to Granola.</description>
+      <pubDate>Wed, 23 Dec 2026 02:38:35 +0000</pubDate>
+      <description>802 stars today | Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK &amp; native Rust/GPUI alternative to Granola.</description>
     </item>
     <item>
       <title>earendil-works/pi</title>
       <link>https://github.com/earendil-works/pi</link>
       <guid isPermaLink="false">trending-earendil-works/pi</guid>
-      <pubDate>Tue, 22 Dec 2026 21:35:35 +0000</pubDate>
-      <description>310 stars today | AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI</description>
+      <pubDate>Wed, 23 Dec 2026 02:38:35 +0000</pubDate>
+      <description>321 stars today | AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI</description>
     </item>
     <item>
       <title>Jakubantalik/transitions.dev</title>
       <link>https://github.com/Jakubantalik/transitions.dev</link>
       <guid isPermaLink="false">trending-Jakubantalik/transitions.dev</guid>
-      <pubDate>Tue, 22 Dec 2026 21:35:35 +0000</pubDate>
-      <description>110 stars today | UI motion agent, a library of 43+ crafted transitions, a skill that fits your workflow.</description>
+      <pubDate>Wed, 23 Dec 2026 02:38:35 +0000</pubDate>
+      <description>127 stars today | UI motion agent, a library of 43+ crafted transitions, a skill that fits your workflow.</description>
     </item>
     <item>
       <title>vitejs/vite</title>
       <link>https://github.com/vitejs/vite</link>
       <guid isPermaLink="false">trending-vitejs/vite</guid>
-      <pubDate>Tue, 22 Dec 2026 21:35:35 +0000</pubDate>
-      <description>32 stars today | js / Next generation frontend tooling. It's fast!</description>
+      <pubDate>Wed, 23 Dec 2026 02:38:35 +0000</pubDate>
+      <description>42 stars today | js / Next generation frontend tooling. It's fast!</description>
     </item>
     <item>
       <title>Leonxlnx/cinetic</title>
       <link>https://github.com/Leonxlnx/cinetic</link>
       <guid isPermaLink="false">trending-Leonxlnx/cinetic</guid>
-      <pubDate>Tue, 22 Dec 2026 21:35:35 +0000</pubDate>
-      <description>1,932 stars today | Cinematic launch films and motion design from code, directed by your coding agent.</description>
+      <pubDate>Wed, 23 Dec 2026 02:38:35 +0000</pubDate>
+      <description>1,949 stars today | Cinematic launch films and motion design from code, directed by your coding agent.</description>
     </item>
     <item>
       <title>hacksider/Deep-Live-Cam</title>
       <link>https://github.com/hacksider/Deep-Live-Cam</link>
       <guid isPermaLink="false">trending-hacksider/Deep-Live-Cam</guid>
-      <pubDate>Tue, 22 Dec 2026 21:35:35 +0000</pubDate>
-      <description>412 stars today | real time face swap and one-click video deepfake with only a single image</description>
+      <pubDate>Wed, 23 Dec 2026 02:38:35 +0000</pubDate>
+      <description>417 stars today | real time face swap and one-click video deepfake with only a single image</description>
     </item>
   </channel>
 </rss>

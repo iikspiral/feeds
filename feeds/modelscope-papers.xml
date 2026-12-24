@@ -4,7 +4,7 @@
     <title>ModelScope Papers</title>
     <link>https://modelscope.cn/papers</link>
     <description>魔搭社区论文雷达（自建，每 2 小时更新）</description>
-    <lastBuildDate>Thu, 24 Dec 2026 09:01:29 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 17:22:13 +0000</lastBuildDate>
     <item>
       <title>Code2Object : Benchmarking and Harnessing Agentic 3D Code Generation｜Code2Object：智能体3D代码生成的基准测试与框架</title>
       <link>https://modelscope.cn/papers/2612.39734</link>
@@ -390,12 +390,12 @@ The Harness 是一个面向像素级操作（机器人操控与计算机使用�
 本文研究有限博弈中稳态学习如何在参与者变得耐心且长寿时从多个纳什均衡中进行选择。作者引入了“平衡学习极限”的概念，要求规划视界至少保持为预期寿命的固定正比例。在完美信息博弈中，若每个参与者在每条路径上最多行动一次，平衡学习将选择唯一的子博弈完美均衡结果。在信号博弈中，对于独立先验信念和几乎所有终端收益，平衡学习极限在结果上等价于新提出的“实验一致性均衡”（Experimentation-Consistent Equilibria, ECE）。论文精确刻画了接收者对离径信号的信念形成过程，并证明了Mertens稳定性是成为平衡学习极限结果的充分条件但非必要条件，而Kohlberg-Mertens稳定性既非充分也非必要。</description>
     </item>
     <item>
-      <title>Approximate Nash equilibria in zero-sum games via Heisenberg-scaling quantum estimation｜基于海森堡标度量子估计的零和博弈近似纳什均衡</title>
-      <link>https://modelscope.cn/papers/2612.39580</link>
-      <guid isPermaLink="false">modelscope-2612.39580</guid>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
-      <description>⭐4.6 影响力450 | 量子计算、博弈论、计算复杂性、优化算法、纳什均衡
-本文提出了一种混合经典-量子算法，用于计算有界项零和博弈中的近似纳什均衡。该算法利用量子期望值估计的海森堡标度（Heisenberg scaling），结合方差缩减的经典镜像下降优化方法，在选定的策略对（锚点）上调用量子均值估计程序来计算收益向量，并在多个经典内层迭代中复用该估计结果。对于维度为 n×m 的有界项博弈，该算法以 Õ((n+m)ε^{-4/3}) 次项查询复杂度计算出 ε-近似均衡，这是首个在保持亚线性 nm 复杂度的同时突破经典采样 ε^{-2} 精度依赖的项查询算法。此外，论文还证明了任何量子项预言机算法在最坏情况下需要 Ω(√(max(n,m)min(n,m,1/ε))) 次查询的下界。</description>
+      <title>Who Is on the Pitch Matters: Skill-Aware Intention Forecasting from Broadcast Tracking in Soccer｜场上球员很重要：基于足球广播追踪数据的技能感知意图预测</title>
+      <link>https://modelscope.cn/papers/2612.37769</link>
+      <guid isPermaLink="false">modelscope-2612.37769</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+      <description>⭐4.4 影响力380 | 体育分析、多智能体建模、意图预测、轨迹预测、机器学习
+本文提出了一种技能感知的足球运动员意图预测模型，利用2022年FIFA世界杯的广播追踪数据与事件数据，预测持球球员的动作类型、传球目标、传球高度及带球终点。与传统将球员视为可互换实体的方法不同，该模型通过从赛前俱乐部赛事中提取的球员技能描述符（如盘带率、空中对抗评级、期望控球价值等），在预测头中进行晚期融合，从而捕捉个体差异。研究还修正了广播追踪数据中因使用未来帧估计画面外球员位置而导致的数据泄露问题，并通过专业分析师对世界杯决赛决策的评估验证了模型的有效性。</description>
     </item>
     <item>
       <title>The Geometry of Forgetting Depends on the Optimizer: Effective Interference Spectra in Multimodal LLM Post-Training｜遗忘的几何结构取决于优化器：多模态大语言模型后训练中的有效干扰谱</title>

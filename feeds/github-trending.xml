@@ -4,132 +4,104 @@
     <title>GitHub Trending Daily</title>
     <link>https://github.com/trending</link>
     <description>GitHub Trending（自建，带仓库描述，每 2 小时更新）</description>
-    <lastBuildDate>Fri, 25 Dec 2026 06:34:19 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 15:50:59 +0000</lastBuildDate>
     <item>
-      <title>nextlevelbuilder/ui-ux-pro-max-skill</title>
-      <link>https://github.com/nextlevelbuilder/ui-ux-pro-max-skill</link>
-      <guid isPermaLink="false">trending-nextlevelbuilder/ui-ux-pro-max-skill</guid>
-      <pubDate>Fri, 25 Dec 2026 06:34:19 +0000</pubDate>
-      <description>1,251 stars today | An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.</description>
+      <title>ccch1mneyyy/dsh-Go</title>
+      <link>https://github.com/ccch1mneyyy/dsh-Go</link>
+      <guid isPermaLink="false">trending-ccch1mneyyy/dsh-Go</guid>
+      <pubDate>Fri, 25 Dec 2026 15:50:59 +0000</pubDate>
+      <description>2,386 stars today | dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。</description>
     </item>
     <item>
       <title>google-gemini/demolab</title>
       <link>https://github.com/google-gemini/demolab</link>
       <guid isPermaLink="false">trending-google-gemini/demolab</guid>
-      <pubDate>Fri, 25 Dec 2026 06:34:19 +0000</pubDate>
-      <description>560 stars today | Skills, prompts, and scripts used to build and reproduce Gemini model demos</description>
-    </item>
-    <item>
-      <title>google/skills</title>
-      <link>https://github.com/google/skills</link>
-      <guid isPermaLink="false">trending-google/skills</guid>
-      <pubDate>Fri, 25 Dec 2026 06:34:19 +0000</pubDate>
-      <description>267 stars today | Agent Skills for Google products and technologies</description>
-    </item>
-    <item>
-      <title>NVIDIA/NOCA</title>
-      <link>https://github.com/NVIDIA/NOCA</link>
-      <guid isPermaLink="false">trending-NVIDIA/NOCA</guid>
-      <pubDate>Fri, 25 Dec 2026 06:34:19 +0000</pubDate>
-      <description>1,669 stars today | Open Computer Agent ( ): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.</description>
-    </item>
-    <item>
-      <title>earendil-works/pi</title>
-      <link>https://github.com/earendil-works/pi</link>
-      <guid isPermaLink="false">trending-earendil-works/pi</guid>
-      <pubDate>Fri, 25 Dec 2026 06:34:19 +0000</pubDate>
-      <description>422 stars today | AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI</description>
-    </item>
-    <item>
-      <title>stablyai/orca</title>
-      <link>https://github.com/stablyai/orca</link>
-      <guid isPermaLink="false">trending-stablyai/orca</guid>
-      <pubDate>Fri, 25 Dec 2026 06:34:19 +0000</pubDate>
-      <description>3,035 stars today | Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.</description>
-    </item>
-    <item>
-      <title>kalil0321/reverse-api-engineer</title>
-      <link>https://github.com/kalil0321/reverse-api-engineer</link>
-      <guid isPermaLink="false">trending-kalil0321/reverse-api-engineer</guid>
-      <pubDate>Fri, 25 Dec 2026 06:34:19 +0000</pubDate>
-      <description>986 stars today | Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.</description>
-    </item>
-    <item>
-      <title>f/prompts.chat</title>
-      <link>https://github.com/f/prompts.chat</link>
-      <guid isPermaLink="false">trending-f/prompts.chat</guid>
-      <pubDate>Fri, 25 Dec 2026 06:34:19 +0000</pubDate>
-      <description>127 stars today | .k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts rom the community. Free and open source — sel -host or your organization with complete privacy.</description>
-    </item>
-    <item>
-      <title>hacksider/Deep-Live-Cam</title>
-      <link>https://github.com/hacksider/Deep-Live-Cam</link>
-      <guid isPermaLink="false">trending-hacksider/Deep-Live-Cam</guid>
-      <pubDate>Fri, 25 Dec 2026 06:34:19 +0000</pubDate>
-      <description>450 stars today | real time face swap and one-click video deepfake with only a single image</description>
+      <pubDate>Fri, 25 Dec 2026 15:50:59 +0000</pubDate>
+      <description>882 stars today | Skills, prompts, and scripts used to build and reproduce Gemini model demos</description>
     </item>
     <item>
       <title>alibaba/open-code-review</title>
       <link>https://github.com/alibaba/open-code-review</link>
       <guid isPermaLink="false">trending-alibaba/open-code-review</guid>
-      <pubDate>Fri, 25 Dec 2026 06:34:19 +0000</pubDate>
-      <description>444 stars today | Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI &amp; Anthropic compatible.</description>
+      <pubDate>Fri, 25 Dec 2026 15:50:59 +0000</pubDate>
+      <description>455 stars today | Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI &amp; Anthropic compatible.</description>
     </item>
     <item>
-      <title>BerriAI/litellm</title>
-      <link>https://github.com/BerriAI/litellm</link>
-      <guid isPermaLink="false">trending-BerriAI/litellm</guid>
-      <pubDate>Fri, 25 Dec 2026 06:34:19 +0000</pubDate>
-      <description>75 stars today | The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and logging [Bedrock, Azure, OpenAI, Anthropic, OpenAI, VertexAI, vLLM, Nvidia NIM]</description>
+      <title>mlflow/mlflow</title>
+      <link>https://github.com/mlflow/mlflow</link>
+      <guid isPermaLink="false">trending-mlflow/mlflow</guid>
+      <pubDate>Fri, 25 Dec 2026 15:50:59 +0000</pubDate>
+      <description>95 stars today | The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.</description>
     </item>
     <item>
-      <title>fastrepl/anarlog</title>
-      <link>https://github.com/fastrepl/anarlog</link>
-      <guid isPermaLink="false">trending-fastrepl/anarlog</guid>
-      <pubDate>Fri, 25 Dec 2026 06:34:19 +0000</pubDate>
-      <description>373 stars today | Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK &amp; native Rust/GPUI alternative to Granola.</description>
+      <title>nextlevelbuilder/ui-ux-pro-max-skill</title>
+      <link>https://github.com/nextlevelbuilder/ui-ux-pro-max-skill</link>
+      <guid isPermaLink="false">trending-nextlevelbuilder/ui-ux-pro-max-skill</guid>
+      <pubDate>Fri, 25 Dec 2026 15:50:59 +0000</pubDate>
+      <description>1,963 stars today | An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.</description>
     </item>
     <item>
-      <title>anthropics/skills</title>
-      <link>https://github.com/anthropics/skills</link>
-      <guid isPermaLink="false">trending-anthropics/skills</guid>
-      <pubDate>Fri, 25 Dec 2026 06:34:19 +0000</pubDate>
-      <description>414 stars today | Public repository for Agent Skills</description>
+      <title>kalil0321/reverse-api-engineer</title>
+      <link>https://github.com/kalil0321/reverse-api-engineer</link>
+      <guid isPermaLink="false">trending-kalil0321/reverse-api-engineer</guid>
+      <pubDate>Fri, 25 Dec 2026 15:50:59 +0000</pubDate>
+      <description>1,522 stars today | Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.</description>
     </item>
     <item>
-      <title>pingdotgg/t3code</title>
-      <link>https://github.com/pingdotgg/t3code</link>
-      <guid isPermaLink="false">trending-pingdotgg/t3code</guid>
-      <pubDate>Fri, 25 Dec 2026 06:34:19 +0000</pubDate>
-      <description>1,051 stars today | The best way to control Claude Code, Codex and more from any computer or phone</description>
+      <title>Gamer92000/echo-dot-assist</title>
+      <link>https://github.com/Gamer92000/echo-dot-assist</link>
+      <guid isPermaLink="false">trending-Gamer92000/echo-dot-assist</guid>
+      <pubDate>Fri, 25 Dec 2026 15:50:59 +0000</pubDate>
+      <description>293 stars today | Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.</description>
     </item>
     <item>
-      <title>anthropics/sandbox-runtime</title>
-      <link>https://github.com/anthropics/sandbox-runtime</link>
-      <guid isPermaLink="false">trending-anthropics/sandbox-runtime</guid>
-      <pubDate>Fri, 25 Dec 2026 06:34:19 +0000</pubDate>
-      <description>435 stars today | A lightweight sandboxing tool for enforcing filesystem and network restrictions on arbitrary processes at the OS level, without requiring a container.</description>
+      <title>ccch1mneyyy/dsh-TUI</title>
+      <link>https://github.com/ccch1mneyyy/dsh-TUI</link>
+      <guid isPermaLink="false">trending-ccch1mneyyy/dsh-TUI</guid>
+      <pubDate>Fri, 25 Dec 2026 15:50:59 +0000</pubDate>
+      <description>55 stars today | DSH's officially top-recommended TUI plugin — high performance, low overhead, cute pixel whale, smooth mouse interaction. One-command install via npm. / DSH 官方首推的 TUI 插件，高性能低占用，可爱像素鲸鱼，流畅鼠标交互，npm 一键安装</description>
     </item>
     <item>
       <title>pydantic/monty</title>
       <link>https://github.com/pydantic/monty</link>
       <guid isPermaLink="false">trending-pydantic/monty</guid>
-      <pubDate>Fri, 25 Dec 2026 06:34:19 +0000</pubDate>
-      <description>118 stars today | A secure Python sandbox, written in Rust, for code written by AI.</description>
+      <pubDate>Fri, 25 Dec 2026 15:50:59 +0000</pubDate>
+      <description>281 stars today | A secure Python sandbox, written in Rust, for code written by AI.</description>
     </item>
     <item>
-      <title>Thysrael/Horizon</title>
-      <link>https://github.com/Thysrael/Horizon</link>
-      <guid isPermaLink="false">trending-Thysrael/Horizon</guid>
-      <pubDate>Fri, 25 Dec 2026 06:34:19 +0000</pubDate>
-      <description>361 stars today | 📡 Your own AI-powered news radar. Generates daily briefings in English &amp; Chinese. | 用 AI 构建你专属的新闻雷达</description>
+      <title>armanlife/arman-vpn-client</title>
+      <link>https://github.com/armanlife/arman-vpn-client</link>
+      <guid isPermaLink="false">trending-armanlife/arman-vpn-client</guid>
+      <pubDate>Fri, 25 Dec 2026 15:50:59 +0000</pubDate>
+      <description>396 stars today | Unofficial Firefox VPN client for Android, Windows, macOS, and Linux. Works with your Mozilla account.</description>
     </item>
     <item>
-      <title>x119/OpenIHU</title>
-      <link>https://github.com/x119/OpenIHU</link>
-      <guid isPermaLink="false">trending-x119/OpenIHU</guid>
-      <pubDate>Fri, 25 Dec 2026 06:34:19 +0000</pubDate>
-      <description>37 stars today | Take control of your Volvo.</description>
+      <title>thesysdev/openui</title>
+      <link>https://github.com/thesysdev/openui</link>
+      <guid isPermaLink="false">trending-thesysdev/openui</guid>
+      <pubDate>Fri, 25 Dec 2026 15:50:59 +0000</pubDate>
+      <description>301 stars today | The Open Standard for Generative UI</description>
+    </item>
+    <item>
+      <title>BerriAI/litellm</title>
+      <link>https://github.com/BerriAI/litellm</link>
+      <guid isPermaLink="false">trending-BerriAI/litellm</guid>
+      <pubDate>Fri, 25 Dec 2026 15:50:59 +0000</pubDate>
+      <description>267 stars today | The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and logging [Bedrock, Azure, OpenAI, Anthropic, OpenAI, VertexAI, vLLM, Nvidia NIM]</description>
+    </item>
+    <item>
+      <title>0x0funky/agent-sprite-forge</title>
+      <link>https://github.com/0x0funky/agent-sprite-forge</link>
+      <guid isPermaLink="false">trending-0x0funky/agent-sprite-forge</guid>
+      <pubDate>Fri, 25 Dec 2026 15:50:59 +0000</pubDate>
+      <description>127 stars today | Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.</description>
+    </item>
+    <item>
+      <title>pingdotgg/t3code</title>
+      <link>https://github.com/pingdotgg/t3code</link>
+      <guid isPermaLink="false">trending-pingdotgg/t3code</guid>
+      <pubDate>Fri, 25 Dec 2026 15:50:59 +0000</pubDate>
+      <description>1,283 stars today | The best way to control Claude Code, Codex and more from any computer or phone</description>
     </item>
   </channel>
 </rss>

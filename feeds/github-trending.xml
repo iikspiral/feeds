@@ -4,111 +4,111 @@
     <title>GitHub Trending Daily</title>
     <link>https://github.com/trending</link>
     <description>GitHub Trending（自建，带仓库描述，每 2 小时更新）</description>
-    <lastBuildDate>Fri, 25 Dec 2026 21:23:41 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 02:27:12 +0000</lastBuildDate>
     <item>
       <title>Thysrael/Horizon</title>
       <link>https://github.com/Thysrael/Horizon</link>
       <guid isPermaLink="false">trending-Thysrael/Horizon</guid>
-      <pubDate>Fri, 25 Dec 2026 21:23:41 +0000</pubDate>
-      <description>1,026 stars today | 📡 Your own AI-powered news radar. Generates daily briefings in English &amp; Chinese. | 用 AI 构建你专属的新闻雷达</description>
+      <pubDate>Sat, 26 Dec 2026 02:27:12 +0000</pubDate>
+      <description>950 stars today | 📡 Your own AI-powered news radar. Generates daily briefings in English &amp; Chinese. | 用 AI 构建你专属的新闻雷达</description>
     </item>
     <item>
       <title>ccch1mneyyy/dsh-Go</title>
       <link>https://github.com/ccch1mneyyy/dsh-Go</link>
       <guid isPermaLink="false">trending-ccch1mneyyy/dsh-Go</guid>
-      <pubDate>Fri, 25 Dec 2026 21:23:41 +0000</pubDate>
-      <description>2,386 stars today | dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。</description>
+      <pubDate>Sat, 26 Dec 2026 02:27:12 +0000</pubDate>
+      <description>2,375 stars today | dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。</description>
     </item>
     <item>
       <title>google-gemini/demolab</title>
       <link>https://github.com/google-gemini/demolab</link>
       <guid isPermaLink="false">trending-google-gemini/demolab</guid>
-      <pubDate>Fri, 25 Dec 2026 21:23:41 +0000</pubDate>
-      <description>882 stars today | Skills, prompts, and scripts used to build and reproduce Gemini model demos</description>
+      <pubDate>Sat, 26 Dec 2026 02:27:12 +0000</pubDate>
+      <description>870 stars today | Skills, prompts, and scripts used to build and reproduce Gemini model demos</description>
     </item>
     <item>
       <title>alibaba/open-code-review</title>
       <link>https://github.com/alibaba/open-code-review</link>
       <guid isPermaLink="false">trending-alibaba/open-code-review</guid>
-      <pubDate>Fri, 25 Dec 2026 21:23:41 +0000</pubDate>
-      <description>455 stars today | Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI &amp; Anthropic compatible.</description>
+      <pubDate>Sat, 26 Dec 2026 02:27:12 +0000</pubDate>
+      <description>469 stars today | Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI &amp; Anthropic compatible.</description>
     </item>
     <item>
       <title>mlflow/mlflow</title>
       <link>https://github.com/mlflow/mlflow</link>
       <guid isPermaLink="false">trending-mlflow/mlflow</guid>
-      <pubDate>Fri, 25 Dec 2026 21:23:41 +0000</pubDate>
-      <description>95 stars today | The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.</description>
+      <pubDate>Sat, 26 Dec 2026 02:27:12 +0000</pubDate>
+      <description>69 stars today | The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.</description>
     </item>
     <item>
       <title>nextlevelbuilder/ui-ux-pro-max-skill</title>
       <link>https://github.com/nextlevelbuilder/ui-ux-pro-max-skill</link>
       <guid isPermaLink="false">trending-nextlevelbuilder/ui-ux-pro-max-skill</guid>
-      <pubDate>Fri, 25 Dec 2026 21:23:41 +0000</pubDate>
-      <description>1,963 stars today | An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.</description>
+      <pubDate>Sat, 26 Dec 2026 02:27:12 +0000</pubDate>
+      <description>1,962 stars today | An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.</description>
     </item>
     <item>
       <title>kalil0321/reverse-api-engineer</title>
       <link>https://github.com/kalil0321/reverse-api-engineer</link>
       <guid isPermaLink="false">trending-kalil0321/reverse-api-engineer</guid>
-      <pubDate>Fri, 25 Dec 2026 21:23:41 +0000</pubDate>
-      <description>1,522 stars today | Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.</description>
+      <pubDate>Sat, 26 Dec 2026 02:27:12 +0000</pubDate>
+      <description>1,504 stars today | Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.</description>
     </item>
     <item>
       <title>Gamer92000/echo-dot-assist</title>
       <link>https://github.com/Gamer92000/echo-dot-assist</link>
       <guid isPermaLink="false">trending-Gamer92000/echo-dot-assist</guid>
-      <pubDate>Fri, 25 Dec 2026 21:23:41 +0000</pubDate>
-      <description>293 stars today | Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.</description>
+      <pubDate>Sat, 26 Dec 2026 02:27:12 +0000</pubDate>
+      <description>281 stars today | Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.</description>
     </item>
     <item>
       <title>ccch1mneyyy/dsh-TUI</title>
       <link>https://github.com/ccch1mneyyy/dsh-TUI</link>
       <guid isPermaLink="false">trending-ccch1mneyyy/dsh-TUI</guid>
-      <pubDate>Fri, 25 Dec 2026 21:23:41 +0000</pubDate>
-      <description>55 stars today | DSH's officially top-recommended TUI plugin — high performance, low overhead, cute pixel whale, smooth mouse interaction. One-command install via npm. / DSH 官方首推的 TUI 插件，高性能低占用，可爱像素鲸鱼，流畅鼠标交互，npm 一键安装</description>
+      <pubDate>Sat, 26 Dec 2026 02:27:12 +0000</pubDate>
+      <description>83 stars today | DSH's officially top-recommended TUI plugin — high performance, low overhead, cute pixel whale, smooth mouse interaction. One-command install via npm. / DSH 官方首推的 TUI 插件，高性能低占用，可爱像素鲸鱼，流畅鼠标交互，npm 一键安装</description>
     </item>
     <item>
       <title>pydantic/monty</title>
       <link>https://github.com/pydantic/monty</link>
       <guid isPermaLink="false">trending-pydantic/monty</guid>
-      <pubDate>Fri, 25 Dec 2026 21:23:41 +0000</pubDate>
-      <description>281 stars today | A secure Python sandbox, written in Rust, for code written by AI.</description>
+      <pubDate>Sat, 26 Dec 2026 02:27:12 +0000</pubDate>
+      <description>294 stars today | A secure Python sandbox, written in Rust, for code written by AI.</description>
     </item>
     <item>
       <title>armanlife/arman-vpn-client</title>
       <link>https://github.com/armanlife/arman-vpn-client</link>
       <guid isPermaLink="false">trending-armanlife/arman-vpn-client</guid>
-      <pubDate>Fri, 25 Dec 2026 21:23:41 +0000</pubDate>
-      <description>396 stars today | Unofficial Firefox VPN client for Android, Windows, macOS, and Linux. Works with your Mozilla account.</description>
+      <pubDate>Sat, 26 Dec 2026 02:27:12 +0000</pubDate>
+      <description>340 stars today | Unofficial Firefox VPN client for Android, Windows, macOS, and Linux. Works with your Mozilla account.</description>
     </item>
     <item>
       <title>thesysdev/openui</title>
       <link>https://github.com/thesysdev/openui</link>
       <guid isPermaLink="false">trending-thesysdev/openui</guid>
-      <pubDate>Fri, 25 Dec 2026 21:23:41 +0000</pubDate>
-      <description>301 stars today | The Open Standard for Generative UI</description>
+      <pubDate>Sat, 26 Dec 2026 02:27:12 +0000</pubDate>
+      <description>354 stars today | The Open Standard for Generative UI</description>
     </item>
     <item>
       <title>BerriAI/litellm</title>
       <link>https://github.com/BerriAI/litellm</link>
       <guid isPermaLink="false">trending-BerriAI/litellm</guid>
-      <pubDate>Fri, 25 Dec 2026 21:23:41 +0000</pubDate>
-      <description>267 stars today | The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and logging [Bedrock, Azure, OpenAI, Anthropic, OpenAI, VertexAI, vLLM, Nvidia NIM]</description>
+      <pubDate>Sat, 26 Dec 2026 02:27:12 +0000</pubDate>
+      <description>271 stars today | The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and logging [Bedrock, Azure, OpenAI, Anthropic, OpenAI, VertexAI, vLLM, Nvidia NIM]</description>
     </item>
     <item>
       <title>0x0funky/agent-sprite-forge</title>
       <link>https://github.com/0x0funky/agent-sprite-forge</link>
       <guid isPermaLink="false">trending-0x0funky/agent-sprite-forge</guid>
-      <pubDate>Fri, 25 Dec 2026 21:23:41 +0000</pubDate>
-      <description>127 stars today | Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.</description>
+      <pubDate>Sat, 26 Dec 2026 02:27:12 +0000</pubDate>
+      <description>142 stars today | Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.</description>
     </item>
     <item>
       <title>pingdotgg/t3code</title>
       <link>https://github.com/pingdotgg/t3code</link>
       <guid isPermaLink="false">trending-pingdotgg/t3code</guid>
-      <pubDate>Fri, 25 Dec 2026 21:23:41 +0000</pubDate>
-      <description>1,283 stars today | The best way to control Claude Code, Codex and more from any computer or phone</description>
+      <pubDate>Sat, 26 Dec 2026 02:27:12 +0000</pubDate>
+      <description>1,281 stars today | The best way to control Claude Code, Codex and more from any computer or phone</description>
     </item>
   </channel>
 </rss>

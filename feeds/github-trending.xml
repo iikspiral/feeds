@@ -4,111 +4,104 @@
     <title>GitHub Trending Daily</title>
     <link>https://github.com/trending</link>
     <description>GitHub Trending（自建，带仓库描述，每 2 小时更新）</description>
-    <lastBuildDate>Sat, 26 Dec 2026 02:27:12 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 11:09:00 +0000</lastBuildDate>
     <item>
       <title>Thysrael/Horizon</title>
       <link>https://github.com/Thysrael/Horizon</link>
       <guid isPermaLink="false">trending-Thysrael/Horizon</guid>
-      <pubDate>Sat, 26 Dec 2026 02:27:12 +0000</pubDate>
+      <pubDate>Sat, 26 Dec 2026 11:09:00 +0000</pubDate>
       <description>950 stars today | 📡 Your own AI-powered news radar. Generates daily briefings in English &amp; Chinese. | 用 AI 构建你专属的新闻雷达</description>
-    </item>
-    <item>
-      <title>ccch1mneyyy/dsh-Go</title>
-      <link>https://github.com/ccch1mneyyy/dsh-Go</link>
-      <guid isPermaLink="false">trending-ccch1mneyyy/dsh-Go</guid>
-      <pubDate>Sat, 26 Dec 2026 02:27:12 +0000</pubDate>
-      <description>2,375 stars today | dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。</description>
-    </item>
-    <item>
-      <title>google-gemini/demolab</title>
-      <link>https://github.com/google-gemini/demolab</link>
-      <guid isPermaLink="false">trending-google-gemini/demolab</guid>
-      <pubDate>Sat, 26 Dec 2026 02:27:12 +0000</pubDate>
-      <description>870 stars today | Skills, prompts, and scripts used to build and reproduce Gemini model demos</description>
-    </item>
-    <item>
-      <title>alibaba/open-code-review</title>
-      <link>https://github.com/alibaba/open-code-review</link>
-      <guid isPermaLink="false">trending-alibaba/open-code-review</guid>
-      <pubDate>Sat, 26 Dec 2026 02:27:12 +0000</pubDate>
-      <description>469 stars today | Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI &amp; Anthropic compatible.</description>
-    </item>
-    <item>
-      <title>mlflow/mlflow</title>
-      <link>https://github.com/mlflow/mlflow</link>
-      <guid isPermaLink="false">trending-mlflow/mlflow</guid>
-      <pubDate>Sat, 26 Dec 2026 02:27:12 +0000</pubDate>
-      <description>69 stars today | The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.</description>
-    </item>
-    <item>
-      <title>nextlevelbuilder/ui-ux-pro-max-skill</title>
-      <link>https://github.com/nextlevelbuilder/ui-ux-pro-max-skill</link>
-      <guid isPermaLink="false">trending-nextlevelbuilder/ui-ux-pro-max-skill</guid>
-      <pubDate>Sat, 26 Dec 2026 02:27:12 +0000</pubDate>
-      <description>1,962 stars today | An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.</description>
-    </item>
-    <item>
-      <title>kalil0321/reverse-api-engineer</title>
-      <link>https://github.com/kalil0321/reverse-api-engineer</link>
-      <guid isPermaLink="false">trending-kalil0321/reverse-api-engineer</guid>
-      <pubDate>Sat, 26 Dec 2026 02:27:12 +0000</pubDate>
-      <description>1,504 stars today | Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.</description>
-    </item>
-    <item>
-      <title>Gamer92000/echo-dot-assist</title>
-      <link>https://github.com/Gamer92000/echo-dot-assist</link>
-      <guid isPermaLink="false">trending-Gamer92000/echo-dot-assist</guid>
-      <pubDate>Sat, 26 Dec 2026 02:27:12 +0000</pubDate>
-      <description>281 stars today | Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.</description>
-    </item>
-    <item>
-      <title>ccch1mneyyy/dsh-TUI</title>
-      <link>https://github.com/ccch1mneyyy/dsh-TUI</link>
-      <guid isPermaLink="false">trending-ccch1mneyyy/dsh-TUI</guid>
-      <pubDate>Sat, 26 Dec 2026 02:27:12 +0000</pubDate>
-      <description>83 stars today | DSH's officially top-recommended TUI plugin — high performance, low overhead, cute pixel whale, smooth mouse interaction. One-command install via npm. / DSH 官方首推的 TUI 插件，高性能低占用，可爱像素鲸鱼，流畅鼠标交互，npm 一键安装</description>
-    </item>
-    <item>
-      <title>pydantic/monty</title>
-      <link>https://github.com/pydantic/monty</link>
-      <guid isPermaLink="false">trending-pydantic/monty</guid>
-      <pubDate>Sat, 26 Dec 2026 02:27:12 +0000</pubDate>
-      <description>294 stars today | A secure Python sandbox, written in Rust, for code written by AI.</description>
-    </item>
-    <item>
-      <title>armanlife/arman-vpn-client</title>
-      <link>https://github.com/armanlife/arman-vpn-client</link>
-      <guid isPermaLink="false">trending-armanlife/arman-vpn-client</guid>
-      <pubDate>Sat, 26 Dec 2026 02:27:12 +0000</pubDate>
-      <description>340 stars today | Unofficial Firefox VPN client for Android, Windows, macOS, and Linux. Works with your Mozilla account.</description>
-    </item>
-    <item>
-      <title>thesysdev/openui</title>
-      <link>https://github.com/thesysdev/openui</link>
-      <guid isPermaLink="false">trending-thesysdev/openui</guid>
-      <pubDate>Sat, 26 Dec 2026 02:27:12 +0000</pubDate>
-      <description>354 stars today | The Open Standard for Generative UI</description>
-    </item>
-    <item>
-      <title>BerriAI/litellm</title>
-      <link>https://github.com/BerriAI/litellm</link>
-      <guid isPermaLink="false">trending-BerriAI/litellm</guid>
-      <pubDate>Sat, 26 Dec 2026 02:27:12 +0000</pubDate>
-      <description>271 stars today | The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and logging [Bedrock, Azure, OpenAI, Anthropic, OpenAI, VertexAI, vLLM, Nvidia NIM]</description>
     </item>
     <item>
       <title>0x0funky/agent-sprite-forge</title>
       <link>https://github.com/0x0funky/agent-sprite-forge</link>
       <guid isPermaLink="false">trending-0x0funky/agent-sprite-forge</guid>
-      <pubDate>Sat, 26 Dec 2026 02:27:12 +0000</pubDate>
+      <pubDate>Sat, 26 Dec 2026 11:09:00 +0000</pubDate>
       <description>142 stars today | Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.</description>
     </item>
     <item>
-      <title>pingdotgg/t3code</title>
-      <link>https://github.com/pingdotgg/t3code</link>
-      <guid isPermaLink="false">trending-pingdotgg/t3code</guid>
-      <pubDate>Sat, 26 Dec 2026 02:27:12 +0000</pubDate>
-      <description>1,281 stars today | The best way to control Claude Code, Codex and more from any computer or phone</description>
+      <title>nextlevelbuilder/ui-ux-pro-max-skill</title>
+      <link>https://github.com/nextlevelbuilder/ui-ux-pro-max-skill</link>
+      <guid isPermaLink="false">trending-nextlevelbuilder/ui-ux-pro-max-skill</guid>
+      <pubDate>Sat, 26 Dec 2026 11:09:00 +0000</pubDate>
+      <description>1,962 stars today | An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.</description>
+    </item>
+    <item>
+      <title>google/or-tools</title>
+      <link>https://github.com/google/or-tools</link>
+      <guid isPermaLink="false">trending-google/or-tools</guid>
+      <pubDate>Sat, 26 Dec 2026 11:09:00 +0000</pubDate>
+      <description>127 stars today | Google's Operations Research tools:</description>
+    </item>
+    <item>
+      <title>kalil0321/reverse-api-engineer</title>
+      <link>https://github.com/kalil0321/reverse-api-engineer</link>
+      <guid isPermaLink="false">trending-kalil0321/reverse-api-engineer</guid>
+      <pubDate>Sat, 26 Dec 2026 11:09:00 +0000</pubDate>
+      <description>1,504 stars today | Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.</description>
+    </item>
+    <item>
+      <title>anthropics/claude-code-action</title>
+      <link>https://github.com/anthropics/claude-code-action</link>
+      <guid isPermaLink="false">trending-anthropics/claude-code-action</guid>
+      <pubDate>Sat, 26 Dec 2026 11:09:00 +0000</pubDate>
+      <description>251 stars today | </description>
+    </item>
+    <item>
+      <title>thesysdev/openui</title>
+      <link>https://github.com/thesysdev/openui</link>
+      <guid isPermaLink="false">trending-thesysdev/openui</guid>
+      <pubDate>Sat, 26 Dec 2026 11:09:00 +0000</pubDate>
+      <description>354 stars today | The Open Standard for Generative UI</description>
+    </item>
+    <item>
+      <title>alibaba/open-code-review</title>
+      <link>https://github.com/alibaba/open-code-review</link>
+      <guid isPermaLink="false">trending-alibaba/open-code-review</guid>
+      <pubDate>Sat, 26 Dec 2026 11:09:00 +0000</pubDate>
+      <description>469 stars today | Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI &amp; Anthropic compatible.</description>
+    </item>
+    <item>
+      <title>google-gemini/demolab</title>
+      <link>https://github.com/google-gemini/demolab</link>
+      <guid isPermaLink="false">trending-google-gemini/demolab</guid>
+      <pubDate>Sat, 26 Dec 2026 11:09:00 +0000</pubDate>
+      <description>870 stars today | Skills, prompts, and scripts used to build and reproduce Gemini model demos</description>
+    </item>
+    <item>
+      <title>future-agi/future-agi</title>
+      <link>https://github.com/future-agi/future-agi</link>
+      <guid isPermaLink="false">trending-future-agi/future-agi</guid>
+      <pubDate>Sat, 26 Dec 2026 11:09:00 +0000</pubDate>
+      <description>1,180 stars today | Open-source, end-to-end platform for evaluating, observing, and improving LLM and AI agent applications. Tracing · Evals · Simulations · Datasets · Gateway · Guardrails. Self-hostable. Apache 2.0.</description>
+    </item>
+    <item>
+      <title>sergebulaev/linkedin-skills</title>
+      <link>https://github.com/sergebulaev/linkedin-skills</link>
+      <guid isPermaLink="false">trending-sergebulaev/linkedin-skills</guid>
+      <pubDate>Sat, 26 Dec 2026 11:09:00 +0000</pubDate>
+      <description>33 stars today | Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.</description>
+    </item>
+    <item>
+      <title>meta/astryx</title>
+      <link>https://github.com/meta/astryx</link>
+      <guid isPermaLink="false">trending-meta/astryx</guid>
+      <pubDate>Sat, 26 Dec 2026 11:09:00 +0000</pubDate>
+      <description>271 stars today | An open source design system that's fully customizable and agent ready</description>
+    </item>
+    <item>
+      <title>RxinnotRstar/Rxinns-video-museum</title>
+      <link>https://github.com/RxinnotRstar/Rxinns-video-museum</link>
+      <guid isPermaLink="false">trending-RxinnotRstar/Rxinns-video-museum</guid>
+      <pubDate>Sat, 26 Dec 2026 11:09:00 +0000</pubDate>
+      <description>1,526 stars today | 收录某些奇怪的视频。</description>
+    </item>
+    <item>
+      <title>opendatalab/MinerU</title>
+      <link>https://github.com/opendatalab/MinerU</link>
+      <guid isPermaLink="false">trending-opendatalab/MinerU</guid>
+      <pubDate>Sat, 26 Dec 2026 11:09:00 +0000</pubDate>
+      <description>51 stars today | Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.</description>
     </item>
   </channel>
 </rss>

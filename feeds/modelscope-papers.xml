@@ -4,7 +4,7 @@
     <title>ModelScope Papers</title>
     <link>https://modelscope.cn/papers</link>
     <description>魔搭社区论文雷达（自建，每 2 小时更新）</description>
-    <lastBuildDate>Mon, 28 Dec 2026 07:02:10 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 19:15:44 +0000</lastBuildDate>
     <item>
       <title>Classical Obfuscation of Quantum Channels｜量子信道的经典混淆</title>
       <link>https://modelscope.cn/papers/2612.41419</link>
@@ -390,20 +390,20 @@ DaCapo 是一个端到端、无需掩码和姿态的视频角色替换框架，�
 本文研究了联合嵌入预测架构（JEPA，如 LeJEPA）中雅可比对数体积评分（JEPA-SCORE）在分布外（OOD）检测时发生的“体积反转”现象。作者从理论上证明，JEPA 中高斯化目标与视图不变性目标之间的竞争会导致典型分布内样本获得最低体积分数，而 OOD 样本反而得分更高。论文通过合成数据、FashionMNIST、CIFAR-10 及 ImageNet-1K 上的大量实验验证了该理论，并指出 RankMe、协方差误差和线性探针准确率等常规诊断指标无法检测此局部体积错排问题。此外，核心数学定理已通过 Lean 4 进行了形式化验证。</description>
     </item>
     <item>
-      <title>On Dominant Eigenvectors of Toeplitz Covariance Matrices｜Toeplitz协方差矩阵的主特征向量研究</title>
-      <link>https://modelscope.cn/papers/2612.41330</link>
-      <guid isPermaLink="false">modelscope-2612.41330</guid>
-      <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
-      <description>⭐4.4 影响力400 | 信号处理、信息论、谱分析、Toeplitz矩阵、数学
-本文研究了由零均值宽平稳过程的N个连续样本构成的Hermitian Toeplitz协方差矩阵的主特征向量的渐近行为。与传统的循环近似（使用矩形包络的截断复指数，功率损失速率为N^{-1}）不同，本文证明了主特征向量实际上具有在两端消失的正弦包络，其功率损失速率仅为N^{-2}。作者提出了一种无需谱间隙假设的新证明方法，通过将权重向量利用陷波滤波器组分解为每个谱峰对应的基带分量，将问题转化为带有Dirichlet边界条件的振动弦方程。该理论结果被应用于最大输出幂特征滤波器设计、子空间方法、阵列处理以及能量受限探测信号和系统辨识最优输入设计等领域，并提供了闭式近优解。</description>
-    </item>
-    <item>
       <title>Adaptive Gradient Descent Breaks the Silver Rate｜自适应梯度下降突破 Silver Rate</title>
       <link>https://modelscope.cn/papers/2612.38130</link>
       <guid isPermaLink="false">modelscope-2612.38130</guid>
       <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
       <description>⭐4.7 影响力400 | 数学优化、凸优化、一阶方法、自适应梯度下降、收敛速率分析
 本文研究一阶优化中自适应梯度下降的最优收敛速率问题。针对光滑凸最小化，作者提出了一种确定性自适应步长策略，通过递归组合框架对 Silver Stepsize Schedule 进行自适应扰动，使最后一次迭代的目标误差界达到 O(T^{-51/40})，其中指数 51/40=1.275 严格大于预先确定的确定性调度最优指数 s=log_2(1+sqrt(2))≈1.2716，从而在自适应与预先确定的确定性梯度下降之间建立了最坏情况预言机复杂度的多项式分离。此外，论文还构造了在优化开始前采样的随机化预定调度，在期望意义下达到相同指数；并进一步将结果扩展至无需初始距离界的自适应策略、强凸函数的重启加速以及有限函数值评估预算下的收敛保证。</description>
+    </item>
+    <item>
+      <title>Learning Visual Locomotion with Cross-Modal Supervision｜基于跨模态监督的视觉运动学习</title>
+      <link>https://modelscope.cn/papers/2211.03785</link>
+      <guid isPermaLink="false">modelscope-2211.03785</guid>
+      <pubDate>Mon, 07 Nov 2022 00:00:00 +0000</pubDate>
+      <description>⭐4.7 影响力480 | 人工智能、机器人学、强化学习、视觉导航、持续学习
+本文提出了一种名为 Cross-Modal Supervision（CMS）的算法，用于训练仅依赖单目 RGB 相机和本体感觉的视觉行走策略。该方法首先在仿真中训练一个盲行走策略，随后在真实世界中利用本体感觉作为监督信号来训练视觉模块，从而预测前方地形几何信息。CMS 支持持续学习，能够在不到30分钟的真实世界数据内将楼梯攀爬成功率从约40%提升至100%，并在多种复杂地形上展现出优异的泛化与快速适应能力。</description>
     </item>
   </channel>
 </rss>

@@ -4,83 +4,83 @@
     <title>GitHub Trending Daily</title>
     <link>https://github.com/trending</link>
     <description>GitHub Trending（自建，带仓库描述，每 2 小时更新）</description>
-    <lastBuildDate>Tue, 29 Dec 2026 03:04:21 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 12:51:35 +0000</lastBuildDate>
     <item>
       <title>0x0funky/agent-sprite-forge</title>
       <link>https://github.com/0x0funky/agent-sprite-forge</link>
       <guid isPermaLink="false">trending-0x0funky/agent-sprite-forge</guid>
-      <pubDate>Tue, 29 Dec 2026 03:04:21 +0000</pubDate>
-      <description>1,492 stars today | Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.</description>
-    </item>
-    <item>
-      <title>Thysrael/Horizon</title>
-      <link>https://github.com/Thysrael/Horizon</link>
-      <guid isPermaLink="false">trending-Thysrael/Horizon</guid>
-      <pubDate>Tue, 29 Dec 2026 03:04:21 +0000</pubDate>
-      <description>1,853 stars today | 📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达</description>
-    </item>
-    <item>
-      <title>thisnick/agent-wechat</title>
-      <link>https://github.com/thisnick/agent-wechat</link>
-      <guid isPermaLink="false">trending-thisnick/agent-wechat</guid>
-      <pubDate>Tue, 29 Dec 2026 03:04:21 +0000</pubDate>
-      <description>841 stars today | Open source WeChat client alternative for desktop, CLI, API &amp; AI agents (OpenClaw) · 开源微信客户端</description>
+      <pubDate>Tue, 29 Dec 2026 12:51:35 +0000</pubDate>
+      <description>2,028 stars today | Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.</description>
     </item>
     <item>
       <title>BitterSecurity/Decepticon</title>
       <link>https://github.com/BitterSecurity/Decepticon</link>
       <guid isPermaLink="false">trending-BitterSecurity/Decepticon</guid>
-      <pubDate>Tue, 29 Dec 2026 03:04:21 +0000</pubDate>
-      <description>1,546 stars today | Autonomous Hacking Agent for Red Team</description>
+      <pubDate>Tue, 29 Dec 2026 12:51:35 +0000</pubDate>
+      <description>2,514 stars today | Autonomous Hacking Agent for Red Team</description>
     </item>
     <item>
-      <title>NVIDIA/warp</title>
-      <link>https://github.com/NVIDIA/warp</link>
-      <guid isPermaLink="false">trending-NVIDIA/warp</guid>
-      <pubDate>Tue, 29 Dec 2026 03:04:21 +0000</pubDate>
-      <description>680 stars today | A Python framework for GPU-accelerated simulation, robotics, and machine learning.</description>
+      <title>Thysrael/Horizon</title>
+      <link>https://github.com/Thysrael/Horizon</link>
+      <guid isPermaLink="false">trending-Thysrael/Horizon</guid>
+      <pubDate>Tue, 29 Dec 2026 12:51:35 +0000</pubDate>
+      <description>1,223 stars today | 📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达</description>
     </item>
     <item>
-      <title>lusor-ai/lusor</title>
-      <link>https://github.com/lusor-ai/lusor</link>
-      <guid isPermaLink="false">trending-lusor-ai/lusor</guid>
-      <pubDate>Tue, 29 Dec 2026 03:04:21 +0000</pubDate>
-      <description>920 stars today | ai / Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale.</description>
+      <title>thisnick/agent-wechat</title>
+      <link>https://github.com/thisnick/agent-wechat</link>
+      <guid isPermaLink="false">trending-thisnick/agent-wechat</guid>
+      <pubDate>Tue, 29 Dec 2026 12:51:35 +0000</pubDate>
+      <description>1,875 stars today | Open source WeChat client alternative for desktop, CLI, API &amp; AI agents (OpenClaw) · 开源微信客户端</description>
     </item>
     <item>
-      <title>google/or-tools</title>
-      <link>https://github.com/google/or-tools</link>
-      <guid isPermaLink="false">trending-google/or-tools</guid>
-      <pubDate>Tue, 29 Dec 2026 03:04:21 +0000</pubDate>
-      <description>605 stars today | Google's Operations Research tools:</description>
+      <title>shinyobjectz/raea</title>
+      <link>https://github.com/shinyobjectz/raea</link>
+      <guid isPermaLink="false">trending-shinyobjectz/raea</guid>
+      <pubDate>Tue, 29 Dec 2026 12:51:35 +0000</pubDate>
+      <description>222 stars today | Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games as React and TypeScript, rendered on your own GPU. Rust + Bevy, macOS, Linux and Windows.</description>
     </item>
     <item>
-      <title>yushui2022/Moltskin-Browser</title>
-      <link>https://github.com/yushui2022/Moltskin-Browser</link>
-      <guid isPermaLink="false">trending-yushui2022/Moltskin-Browser</guid>
-      <pubDate>Tue, 29 Dec 2026 03:04:21 +0000</pubDate>
-      <description>532 stars today | Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies &amp; local runtime for AI agents (Claude, GPT/Codex, Antigravity &amp; MCP).</description>
+      <title>infiniflow/ragflow</title>
+      <link>https://github.com/infiniflow/ragflow</link>
+      <guid isPermaLink="false">trending-infiniflow/ragflow</guid>
+      <pubDate>Tue, 29 Dec 2026 12:51:35 +0000</pubDate>
+      <description>273 stars today | RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.</description>
     </item>
     <item>
       <title>Panniantong/Agent-Reach</title>
       <link>https://github.com/Panniantong/Agent-Reach</link>
       <guid isPermaLink="false">trending-Panniantong/Agent-Reach</guid>
-      <pubDate>Tue, 29 Dec 2026 03:04:21 +0000</pubDate>
-      <description>2,232 stars today | Give your AI agent eyes to see the entire internet. Read &amp; search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.</description>
+      <pubDate>Tue, 29 Dec 2026 12:51:35 +0000</pubDate>
+      <description>1,682 stars today | Give your AI agent eyes to see the entire internet. Read &amp; search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.</description>
     </item>
     <item>
-      <title>opendatalab/MinerU</title>
-      <link>https://github.com/opendatalab/MinerU</link>
-      <guid isPermaLink="false">trending-opendatalab/MinerU</guid>
-      <pubDate>Tue, 29 Dec 2026 03:04:21 +0000</pubDate>
-      <description>1,071 stars today | Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.</description>
+      <title>mattpocock/skills</title>
+      <link>https://github.com/mattpocock/skills</link>
+      <guid isPermaLink="false">trending-mattpocock/skills</guid>
+      <pubDate>Tue, 29 Dec 2026 12:51:35 +0000</pubDate>
+      <description>1,073 stars today | Skills for Real Engineers. Straight from my .agents directory.</description>
     </item>
     <item>
-      <title>sergebulaev/linkedin-skills</title>
-      <link>https://github.com/sergebulaev/linkedin-skills</link>
-      <guid isPermaLink="false">trending-sergebulaev/linkedin-skills</guid>
-      <pubDate>Tue, 29 Dec 2026 03:04:21 +0000</pubDate>
-      <description>910 stars today | Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.</description>
+      <title>pbakaus/impeccable</title>
+      <link>https://github.com/pbakaus/impeccable</link>
+      <guid isPermaLink="false">trending-pbakaus/impeccable</guid>
+      <pubDate>Tue, 29 Dec 2026 12:51:35 +0000</pubDate>
+      <description>528 stars today | The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.</description>
+    </item>
+    <item>
+      <title>HeyPuter/everything</title>
+      <link>https://github.com/HeyPuter/everything</link>
+      <guid isPermaLink="false">trending-HeyPuter/everything</guid>
+      <pubDate>Tue, 29 Dec 2026 12:51:35 +0000</pubDate>
+      <description>2,380 stars today | We're rebuilding and open-sourcing the world’s software from scratch.</description>
+    </item>
+    <item>
+      <title>NousResearch/hermes-agent</title>
+      <link>https://github.com/NousResearch/hermes-agent</link>
+      <guid isPermaLink="false">trending-NousResearch/hermes-agent</guid>
+      <pubDate>Tue, 29 Dec 2026 12:51:35 +0000</pubDate>
+      <description>365 stars today | The agent that grows with you</description>
     </item>
   </channel>
 </rss>

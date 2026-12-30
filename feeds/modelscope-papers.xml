@@ -4,7 +4,7 @@
     <title>ModelScope Papers</title>
     <link>https://modelscope.cn/papers</link>
     <description>魔搭社区论文雷达（自建，每 2 小时更新）</description>
-    <lastBuildDate>Wed, 30 Dec 2026 12:01:55 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 19:45:40 +0000</lastBuildDate>
     <item>
       <title>Density of positive metric entropy in convex billiards｜凸台球中正度量熵的稠密性</title>
       <link>https://modelscope.cn/papers/2612.45986</link>
@@ -398,12 +398,12 @@ WorldBind 是一种用于长时程视频世界生成的混合记忆架构，通�
 本文提出了 Synthetic Corpus Callosum（合成胼胝体），一种生成式仿射中继方法，通过单一静态仿射映射 z_t = Wx_t + b 将一个冻结语言模型的早期层与另一个冻结语言模型的上层连接起来。该方法利用严格因果的跨分词器对齐和全词表前向 KL 散度蒸馏，使两个完全冻结、不同架构、不同分词器且规模高达 31B 参数的模型能够作为独立的自回归生成器进行复杂的多步推理。研究还证明了先前的 Plato’s Key 仅是该仿射族的单位置特例，并通过方向消融和低秩重嵌入实验提出了“世界秩猜想”（Rank of the World Conjecture），即共享的世界表征可以被线性嵌入到紧凑的、按任务分层的线性环境子空间中。</description>
     </item>
     <item>
-      <title>DyBenchEval: A Comprehensive Evaluation Suite for Measuring LLM-as-Dynamic-Benchmarker｜DyBenchEval：用于衡量 LLM-as-Dynamic-Benchmarker 的综合评估套件</title>
-      <link>https://modelscope.cn/papers/2612.47046</link>
-      <guid isPermaLink="false">modelscope-2612.47046</guid>
-      <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
-      <description>⭐4.3 影响力420 | 自然语言处理、大语言模型评估、动态基准测试、人工智能
-本文提出了 DyBenchEval，一个用于全面评估大语言模型作为动态基准测试器（LLM-as-Dynamic-Benchmarker）能力的评估套件。该套件包含一个覆盖4个领域和7种任务类型的多领域、多任务种子数据集（共1665条数据对），并提出了一种名为 Cross Data Filling 的数据增强方法以缓解稀缺领域的数据不足问题。同时，论文设计了连贯性、正确性和多样性三个维度的自动评估指标，并在11个主流开源与闭源大语言模型上进行了广泛实验，揭示了不同模型在动态基准测试中的显著差异与不足。</description>
+      <title>Astreon: Sensor-Agnostic Self-Supervised Learning for Multi-Band Astronomical Imaging｜Astreon：面向多波段天文成像的传感器无关自监督学习</title>
+      <link>https://modelscope.cn/papers/2612.45362</link>
+      <guid isPermaLink="false">modelscope-2612.45362</guid>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
+      <description>⭐4.3 影响力400 | 天文学、计算机视觉、自监督学习、基础模型、天文图像处理
+本文提出了Astreon，一个面向多波段天文成像的传感器无关自监督学习框架。该框架通过基于有效波长和滤波器标识进行条件化的共享分词器独立编码每个观测波段，并利用跨波段注意力机制融合可用测量值，从而适应不同望远镜在滤光片数量、中心波长和透射率上的差异以及不完整的波段覆盖。模型采用LeJEPA作为预训练目标，并辅以预测光度与结构属性的辅助任务。研究分别在地面光学数据（Rubin DP1）和空间光学/近红外数据（Roman WFI调试数据）上独立预训练了约2200万参数的Astreon-Rubin和Astreon-Roman模型，并在星系形态分类、物理属性估计和结构分割等下游任务中验证了其跨巡天泛化能力与缺失波段鲁棒性。</description>
     </item>
   </channel>
 </rss>

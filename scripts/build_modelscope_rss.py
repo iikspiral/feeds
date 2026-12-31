@@ -56,8 +56,11 @@ def main() -> None:
         link = escape(f"https://modelscope.cn/papers/{arxiv_id}")
         domain = str(p.get("ModelDomain") or "").strip()
         abstract = str(p.get("AbstractCn") or p.get("AbstractEn") or "").strip()
+        # CodeLink 是魔搭论文条目的代码仓库（通常为 GitHub）；摘要截断前先保留 URL
+        code_link = str(p.get("CodeLink") or "").strip()
+        repo_line = f"\n代码：{code_link}" if code_link else ""
         desc = escape(
-            f"⭐{p.get('Star', '-')} 影响力{p.get('ImpactScore', '-')} | {domain}\n{abstract[:400]}"
+            f"⭐{p.get('Star', '-')} 影响力{p.get('ImpactScore', '-')} | {domain}{repo_line}\n{abstract[:400]}"
         )
         date = format_datetime(pub) if pub else format_datetime(datetime.now(timezone.utc))
         items.append(
